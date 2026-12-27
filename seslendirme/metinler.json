@@ -1948,8 +1948,8 @@
   "okunan": "Sıfırıncı bölge, adalarımızdır: Gökçeada, Bozcaada ve ötekiler."
  },
  "blg-s": {
-  "ekran": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir: TA2AI/3.",
-  "okunan": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir: Tango Alfa İki Alfa İndia, kesme üç."
+  "ekran": "Başka bir bölgeye gidince işaretinizin sonuna o bölgenin rakamı eklenir: TA2AI/3.",
+  "okunan": "Başka bir bölgeye gidince, işaretinizin sonuna, o bölgenin rakamı eklenir. Tango Alfa İki Alfa İndia, kesme üç."
  },
  "blg-d": {
   "ekran": "Dünya haritasında Türkiye, CQ bölgesi 20’dedir. Contestte bu numara söylenir.",
@@ -1984,24 +1984,24 @@
   "okunan": "Çağrı işaretinin sonundaki ek, nereden konuştuğunuzu söyler."
  },
  "ek-p": {
-  "ekran": "TA2AI/P, “portable” diye söylenir. Taşınabilir istasyon: dağda, kampta, sahilde.",
-  "okunan": "Tango Alfa İki Alfa İndia, portıbıl, diye söylenir. Taşınabilir istasyondur: dağda, kampta, sahilde."
+  "ekran": "Dağda, kampta, sahilde taşınabilir istasyon kurduysanız sonuna “portable” dersiniz: /P.",
+  "okunan": "Dağda, kampta, sahilde taşınabilir istasyon kurduysanız, sonuna portıbıl dersiniz."
  },
  "ek-m": {
-  "ekran": "TA2AI/M, “mobile” diye söylenir. Araçtan konuşuyorsunuz demektir.",
-  "okunan": "Tango Alfa İki Alfa İndia, mobayl, diye söylenir. Araçtan konuşuyorsunuz demektir."
+  "ekran": "Araçtan konuşuyorsanız sonuna “mobile” dersiniz: /M.",
+  "okunan": "Araçtan konuşuyorsanız, sonuna mobayl dersiniz."
  },
  "ek-mm": {
-  "ekran": "TA2AI/MM, “maritime mobile” diye söylenir. Denizde, bir teknedesiniz demektir.",
-  "okunan": "Tango Alfa İki Alfa İndia, meritaym mobayl, diye söylenir. Denizde, bir teknedesiniz demektir."
+  "ekran": "Denizde, bir teknedeyseniz sonuna “maritime mobile” dersiniz: /MM.",
+  "okunan": "Denizde, bir teknedeyseniz, sonuna meritaym mobayl dersiniz."
  },
  "ek-am": {
-  "ekran": "TA2AI/AM, “aeronautical mobile” diye söylenir. Uçaktan konuşuyorsunuz demektir.",
-  "okunan": "Tango Alfa İki Alfa İndia, eronotikıl mobayl, diye söylenir. Uçaktan konuşuyorsunuz demektir."
+  "ekran": "Uçaktan konuşuyorsanız sonuna “aeronautical mobile” dersiniz: /AM.",
+  "okunan": "Uçaktan konuşuyorsanız, sonuna eronotikıl mobayl dersiniz."
  },
  "ek-dl": {
-  "ekran": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da DL/TA2AI olur.",
-  "okunan": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da, Delta Lima, kesme, Tango Alfa İki Alfa İndia olur."
+  "ekran": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da DL/TA2AI.",
+  "okunan": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da Delta Lima kesme Tango Alfa İki Alfa İndia."
  },
  "ek-q": {
   "ekran": "QRP, düşük güç demektir. Çağrı işaretinin eki değildir, sonuna yazılmaz.",
