@@ -1,0 +1,2010 @@
+{
+ "antenler-01": {
+  "ekran": "Dipol. En basit anten. Ortadan beslenen iki eşit tel. Yanlarına verir, uçlarına neredeyse hiç vermez.",
+  "okunan": "Dipol. En basit anten. Ortadan beslenen iki eşit tel. Yanlarına verir, uçlarına neredeyse hiç vermez."
+ },
+ "antenler-02": {
+  "ekran": "Vertical. Dik durur ve her yöne eşit verir. İyi çalışması için toprak ya da radyal tel ister.",
+  "okunan": "Vertikal. Dik durur ve her yöne eşit verir. İyi çalışması için toprak ya da radyal tel ister."
+ },
+ "antenler-03": {
+  "ekran": "Yagi. Gücü tek yöne toplar. Arkada uzun yansıtıcı, önde kısa yönlendirici vardır. Döndürülerek hedefe çevrilir.",
+  "okunan": "Yagi. Gücü tek yöne toplar. Arkada uzun yansıtıcı, önde kısa yönlendirici vardır. Döndürülerek hedefe çevrilir."
+ },
+ "antenler-04": {
+  "ekran": "Quad loop. Tam dalga boyunda telden kare halka. Her kenarı çeyrek dalgadır. Dipolden biraz daha kazançlıdır.",
+  "okunan": "Kuad lup. Tam dalga boyunda telden kare halka. Her kenarı çeyrek dalgadır. Dipolden biraz daha kazançlıdır."
+ },
+ "antenler-05": {
+  "ekran": "Delta loop. Quad’ın üçgen hâli. Tek bir yüksek nokta yettiği için kurması kolaydır.",
+  "okunan": "Delta lup. Kuadın üçgen hâli. Tek bir yüksek nokta yettiği için kurması kolaydır."
+ },
+ "antenler-06": {
+  "ekran": "LFA yagi. Beslenen elemanı uzun bir halka olan yagi türü. Temiz bir desen ve daha az gürültü hedefler.",
+  "okunan": "El ef ey yagi. Beslenen elemanı uzun bir halka olan yagi türü. Temiz bir desen ve daha az gürültü hedefler."
+ },
+ "antenler-07": {
+  "ekran": "End-fed. Tek ucundan beslenir, uçta empedans dönüştürücü ister. Üst bantlarda deseni yapraklara bölünür.",
+  "okunan": "End fed. Tek ucundan beslenir, uçta empedans dönüştürücü ister. Üst bantlarda deseni yapraklara bölünür."
+ },
+ "contest-01": {
+  "ekran": "Contest, kısa sürede en çok istasyonla görüşme yarışıdır. Her görüşmede rapor ve bölge numarası verilir: 59 20. Türkiye 20. bölgededir. Bir istasyon seçin.",
+  "okunan": "Kontest, kısa sürede en çok istasyonla görüşme yarışıdır. Her görüşmede rapor ve bölge numarası verilir: beş dokuz, yirmi. Türkiye yirminci bölgededir. Bir istasyon seçin."
+ },
+ "contest-02": {
+  "ekran": "Almanya: başka kıta, 3 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "Almanya: başka kıta, üç puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-03": {
+  "ekran": "Almanya: başka kıta, 3 puan. Bölge ve ülke aynı, çarpan artmaz.",
+  "okunan": "Almanya: başka kıta, üç puan. Bölge ve ülke aynı, çarpan artmaz."
+ },
+ "contest-04": {
+  "ekran": "Japonya: aynı kıta, 1 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "Japonya: aynı kıta, bir puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-05": {
+  "ekran": "ABD: başka kıta, 3 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "A be de: başka kıta, üç puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-06": {
+  "ekran": "Brezilya: başka kıta, 3 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "Brezilya: başka kıta, üç puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-07": {
+  "ekran": "Güney Afrika: başka kıta, 3 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "Güney Afrika: başka kıta, üç puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-08": {
+  "ekran": "Avustralya: başka kıta, 3 puan. Yeni bölge ve yeni ülke, çarpan 2 artar.",
+  "okunan": "Avustralya: başka kıta, üç puan. Yeni bölge ve yeni ülke, çarpan iki artar."
+ },
+ "contest-09": {
+  "ekran": "7 görüşme, 228 puan. Çarpan toplamı büyütür, bu yüzden contestçi yeni ülke arar.",
+  "okunan": "Yedi görüşme, iki yüz yirmi sekiz puan. Çarpan toplamı büyütür, bu yüzden kontestçi yeni ülke arar."
+ },
+ "dalgalar-01": {
+  "ekran": "Gündüz 20 metre bandı açık. Dalga iyonosferden sekip uzak ülkelere iner.",
+  "okunan": "Gündüz yirmi metre bandı açık. Dalga iyonosferden sekip uzak ülkelere iner."
+ },
+ "dalgalar-02": {
+  "ekran": "Gece iyonosfer zayıflar. 20 metre dalgası çoğu zaman geri dönmez, uzaya kaçar.",
+  "okunan": "Gece iyonosfer zayıflar. Yirmi metre dalgası çoğu zaman geri dönmez, uzaya kaçar."
+ },
+ "dalgalar-03": {
+  "ekran": "Gündüz 80 metre dalgasını alt katman yutar. Yalnızca yakın çevre duyar.",
+  "okunan": "Gündüz seksen metre dalgasını alt katman yutar. Yalnızca yakın çevre duyar."
+ },
+ "dalgalar-04": {
+  "ekran": "Gece yutan katman kaybolur. 80 metre artık uzağa seker.",
+  "okunan": "Gece yutan katman kaybolur. Seksen metre artık uzağa seker."
+ },
+ "dalgalar-05": {
+  "ekran": "2 metre genelde sekmez. Göz görüşündeki istasyona gider, gerisi uzaya çıkar.",
+  "okunan": "İki metre genelde sekmez. Göz görüşündeki istasyona gider, gerisi uzaya çıkar."
+ },
+ "frekanslar-01": {
+  "ekran": "80 metre bandı, 3,65 megahertz. Yarım dalga anten yaklaşık 39 metre.",
+  "okunan": "Seksen metre bandı, üç virgül altmış beş megahertz. Yarım dalga anten yaklaşık otuz dokuz metre."
+ },
+ "frekanslar-02": {
+  "ekran": "20 metre bandı, 14,2 megahertz. Yarım dalga anten yaklaşık 10 metre.",
+  "okunan": "Yirmi metre bandı, on dört virgül iki megahertz. Yarım dalga anten yaklaşık on metre."
+ },
+ "frekanslar-03": {
+  "ekran": "10 metre bandı, 28,5 megahertz. Yarım dalga anten yaklaşık 5 metre.",
+  "okunan": "On metre bandı, yirmi sekiz virgül beş megahertz. Yarım dalga anten yaklaşık beş metre."
+ },
+ "frekanslar-04": {
+  "ekran": "2 metre bandı, 145 megahertz. Yarım dalga anten yaklaşık 1 metre.",
+  "okunan": "İki metre bandı, yüz kırk beş megahertz. Yarım dalga anten yaklaşık bir metre."
+ },
+ "frekanslar-05": {
+  "ekran": "70 santim bandı, 435 megahertz. Yarım dalga anten yaklaşık 33 santim.",
+  "okunan": "Yetmiş santim bandı, dört yüz otuz beş megahertz. Yarım dalga anten yaklaşık otuz üç santim."
+ },
+ "frekanslar-06": {
+  "ekran": "80 metre, gecenin bandı. Gündüz yalnızca yakın çevre. Hava kararınca Avrupa, gece yarısından sonra daha ötesi açılır.",
+  "okunan": "Seksen metre, gecenin bandı. Gündüz yalnızca yakın çevre. Hava kararınca Avrupa, gece yarısından sonra daha ötesi açılır."
+ },
+ "frekanslar-07": {
+  "ekran": "40 metre, her saatin bandı. Gündüz yurt içi ve komşular, gece kıtalar arası. Günün her saatinde konuşacak biri bulunur.",
+  "okunan": "Kırk metre, her saatin bandı. Gündüz yurt içi ve komşular, gece kıtalar arası. Günün her saatinde konuşacak biri bulunur."
+ },
+ "frekanslar-08": {
+  "ekran": "20 metre, dünyanın bandı. Uzak mesafenin en güvenilir bandı. Sabahtan akşama bir yerler hep açıktır.",
+  "okunan": "Yirmi metre, dünyanın bandı. Uzak mesafenin en güvenilir bandı. Sabahtan akşama bir yerler hep açıktır."
+ },
+ "frekanslar-09": {
+  "ekran": "15 metre, güneşin bandı. Güneş yükselince açılır, batınca kapanır. Açıkken az güçle çok uzağa gider.",
+  "okunan": "On beş metre, güneşin bandı. Güneş yükselince açılır, batınca kapanır. Açıkken az güçle çok uzağa gider."
+ },
+ "frekanslar-10": {
+  "ekran": "10 metre, sürprizlerin bandı. Güneşin etkin olduğu yıllarda küçük antenle bütün dünya. Sakin yıllarda günlerce sessiz kalabilir.",
+  "okunan": "On metre, sürprizlerin bandı. Güneşin etkin olduğu yıllarda küçük antenle bütün dünya. Sakin yıllarda günlerce sessiz kalabilir."
+ },
+ "frekanslar-11": {
+  "ekran": "Amatör telsizcilerin kullandığı ilk sabit yörünge uydusu. 36.000 kilometre yukarıda, gökyüzünde hep aynı noktada durur.",
+  "okunan": "Amatör telsizcilerin kullandığı ilk sabit yörünge uydusu. Otuz altı bin kilometre yukarıda, gökyüzünde hep aynı noktada durur."
+ },
+ "frekanslar-12": {
+  "ekran": "Yerdeki istasyon uyduya 2,4 gigahertzten, küçük bir çanakla seslenir.",
+  "okunan": "Yerdeki istasyon uyduya iki virgül dört gigahertzten, küçük bir çanakla seslenir."
+ },
+ "frekanslar-13": {
+  "ekran": "Uydu duyduğunu 10,489 gigahertzten bütün bölgeye geri yollar. Sesiniz çeyrek saniye sonra size döner.",
+  "okunan": "Uydu duyduğunu on virgül dört yüz seksen dokuz gigahertzten bütün bölgeye geri yollar. Sesiniz çeyrek saniye sonra size döner."
+ },
+ "frekanslar-14": {
+  "ekran": "Tek sıçramada Brezilya’dan Tayland’a. Gece gündüz fark etmez, iyonosfere gerek kalmaz.",
+  "okunan": "Tek sıçramada Brezilya'dan Tayland'a. Gece gündüz fark etmez, iyonosfere gerek kalmaz."
+ },
+ "gorusme-01": {
+  "ekran": "CQ CQ, burası Tango Alfa İki Alfa India. CQ, “duyan var mı” demektir. Çağrı işareti karışmasın diye harf harf söylenir.",
+  "okunan": "Si kyu, si kyu. Burası Tango Alfa İki Alfa İndia. Si kyu, duyan var mı demektir. Çağrı işareti karışmasın diye harf harf söylenir."
+ },
+ "gorusme-02": {
+  "ekran": "TA2AI, burası TA2SA. Duyan istasyon önce sizi, sonra kendini söyler. TA Türkiye demektir, 2 bölgeyi gösterir.",
+  "okunan": "Tango Alfa İki Alfa İndia, burası Tango Alfa İki Siyera Alfa. Duyan istasyon önce sizi, sonra kendini söyler. Tango Alfa, Türkiye demektir. İki, bölgeyi gösterir."
+ },
+ "gorusme-03": {
+  "ekran": "TA2SA, raporun 59. Rapor sinyali anlatır. 5 çok anlaşılır, 9 çok güçlü demektir.",
+  "okunan": "Tango, Alfa, İki, Sierra, Alfa. Raporun beş dokuz. Rapor sinyali anlatır. Beş çok anlaşılır, dokuz çok güçlü demektir."
+ },
+ "gorusme-04": {
+  "ekran": "Senin raporun 57. Karşı taraf da sizi nasıl duyduğunu söyler. İki rapor tamamsa görüşme geçerlidir.",
+  "okunan": "Senin raporun beş yedi. Karşı taraf da sizi nasıl duyduğunu söyler. İki rapor tamamsa görüşme geçerlidir."
+ },
+ "gorusme-05": {
+  "ekran": "Teşekkürler TA2SA, 73. 73, “en iyi dileklerimle” demektir. Görüşme böyle kapanır.",
+  "okunan": "Teşekkürler Tango Alfa İki Sierra Alfa, yetmiş üç. Yetmiş üç, en iyi dileklerimle demektir. Görüşme böyle kapanır."
+ },
+ "gorusme-06": {
+  "ekran": "Kayıt defterine yazıldı. Saat her zaman UTC yazılır, böylece bütün dünyada aynı olur.",
+  "okunan": "Kayıt defterine yazıldı. Saat her zaman yu ti si yazılır, böylece bütün dünyada aynı olur."
+ },
+ "modlar-01": {
+  "ekran": "Mors: ses yok, yalnızca aç ve kapa. Zayıf sinyalde bile kulak onu ayırır.",
+  "okunan": "Mors: ses yok, yalnızca aç ve kapa. Zayıf sinyalde bile kulak onu ayırır."
+ },
+ "modlar-02": {
+  "ekran": "SSB: kısa dalgada konuşmanın yolu. Az yer kaplar, gücünü boşa harcamaz.",
+  "okunan": "Es es bi: kısa dalgada konuşmanın yolu. Az yer kaplar, gücünü boşa harcamaz."
+ },
+ "modlar-03": {
+  "ekran": "FM: el telsizlerinin temiz sesi. Dalganın yüksekliği değil, sıklığı değişir. Çok yer kaplar.",
+  "okunan": "Ef em: el telsizlerinin temiz sesi. Dalganın yüksekliği değil, sıklığı değişir. Çok yer kaplar."
+ },
+ "modlar-04": {
+  "ekran": "FT8: bilgisayarlar kısa notalarla yazışır. Kulağın seçemediği sinyali bile çözer.",
+  "okunan": "Ef ti sekiz: bilgisayarlar kısa notalarla yazışır. Kulağın seçemediği sinyali bile çözer."
+ },
+ "qsl-01": {
+  "ekran": "İki amatör konuştuktan sonra birbirine kart yollar. Kart, görüşmenin gerçekten yapıldığını belgeler.",
+  "okunan": "İki amatör konuştuktan sonra birbirine kart yollar. Kart, görüşmenin gerçekten yapıldığını belgeler."
+ },
+ "qsl-02": {
+  "ekran": "Ön yüzde çağrı işareti büyük yazılır. Resim, istasyonu ya da yaşanan yeri anlatır.",
+  "okunan": "Ön yüzde çağrı işareti büyük yazılır. Resim, istasyonu ya da yaşanan yeri anlatır."
+ },
+ "qsl-03": {
+  "ekran": "Arka yüzde görüşmenin kaydı durur: kiminle, ne zaman, hangi frekansta, hangi modda ve kaç raporla.",
+  "okunan": "Arka yüzde görüşmenin kaydı durur: kiminle, ne zaman, hangi frekansta, hangi modda ve kaç raporla."
+ },
+ "qsl-04": {
+  "ekran": "Kart postayla ya da derneklerin QSL bürosuyla gider. Bugün internetten onaylamak da yaygındır: LoTW ve eQSL gibi.",
+  "okunan": "Kart postayla ya da derneklerin kyu es el bürosuyla gider. Bugün internetten onaylamak da yaygındır: el o ti dabılyu ve i kyu es el gibi."
+ },
+ "roleler-01": {
+  "ekran": "El telsizinin dalgası dağa çarpar. Arkadaki istasyon sizi duymaz.",
+  "okunan": "El telsizinin dalgası dağa çarpar. Arkadaki istasyon sizi duymaz."
+ },
+ "roleler-02": {
+  "ekran": "Tepedeki röle zayıf sinyalinizi duyar. Siz ona alt frekanstan seslenirsiniz.",
+  "okunan": "Tepedeki röle zayıf sinyalinizi duyar. Siz ona alt frekanstan seslenirsiniz."
+ },
+ "roleler-03": {
+  "ekran": "Röle aynı anda, 600 kilohertz yukarıdan ve güçlü olarak yeniden yayar. Dağın iki yanı da duyar.",
+  "okunan": "Röle aynı anda, altı yüz kilohertz yukarıdan ve güçlü olarak yeniden yayar. Dağın iki yanı da duyar."
+ },
+ "swr-01": {
+  "ekran": "SWR, duran dalga oranı demektir. Telsizin gönderdiği gücün ne kadarının geri döndüğünü anlatır. 1 en iyisidir, sayı büyüdükçe geri dönen artar.",
+  "okunan": "Severe, duran dalga oranı demektir. Telsizin gönderdiği gücün ne kadarının geri döndüğünü anlatır. Bir en iyisidir, sayı büyüdükçe geri dönen artar."
+ },
+ "swr-02": {
+  "ekran": "SWR 1. Gücün tamamı antene geçer, geri dönen olmaz. Hedef budur, tam 1’i yakalamak ise zordur.",
+  "okunan": "Severe bir. Gücün tamamı antene geçer, geri dönen olmaz. Hedef budur, tam biri yakalamak ise zordur."
+ },
+ "swr-03": {
+  "ekran": "SWR 1,5. 100 wattın 96’sı antene geçer, 4’ü geri döner. Kayıp çok az, rahatça yayın yapılır.",
+  "okunan": "Severe bir buçuk. Yüz vatın doksan altısı antene geçer, dördü geri döner. Kayıp çok az, rahatça yayın yapılır."
+ },
+ "swr-04": {
+  "ekran": "SWR 2. 100 wattın 89’u antene geçer, 11’i geri döner. Yayın yapılır. Ama birçok telsiz artık gücünü kısmaya başlar.",
+  "okunan": "Severe iki. Yüz vatın seksen dokuzu antene geçer, on biri geri döner. Yayın yapılır. Ama birçok telsiz artık gücünü kısmaya başlar."
+ },
+ "swr-05": {
+  "ekran": "SWR 3. 100 wattın 75’i antene geçer, 25’i geri döner. Cihaz zorlanır. Yayından önce anteni ayarlayın.",
+  "okunan": "Severe üç. Yüz vatın yetmiş beşi antene geçer, yirmi beşi geri döner. Cihaz zorlanır. Yayından önce anteni ayarlayın."
+ },
+ "swr-06": {
+  "ekran": "SWR 10. 100 wattın 33’ü antene geçer, 67’si geri döner. Kablo kopuk ya da anten yanlış olabilir. Yayın yapmayın, cihaz zarar görebilir.",
+  "okunan": "Severe on. Yüz vatın otuz üçü antene geçer, altmış yedisi geri döner. Kablo kopuk ya da anten yanlış olabilir. Yayın yapmayın, cihaz zarar görebilir."
+ },
+ "bandplani-01": {
+  "ekran": "Band planı, her yayın türüne bandın içinde bir yer ayırır. Böylece ince sinyallerle geniş sesler birbirini ezmez.",
+  "okunan": "Band planı, her yayın türüne bandın içinde bir yer ayırır. Böylece ince sinyallerle geniş sesler birbirini ezmez."
+ },
+ "bandplani-02": {
+  "ekran": "Bandın başı morsundur. Mors sinyali çok incedir, 200 hertz yer yeter.",
+  "okunan": "Bandın başı morsundur. Mors sinyali çok incedir, iki yüz hertz yer yeter."
+ },
+ "bandplani-03": {
+  "ekran": "Sonra dijital modlar gelir. FT8 gibi dar sinyaller burada toplanır.",
+  "okunan": "Sonra dijital modlar gelir. ef ti sekiz gibi dar sinyaller burada toplanır."
+ },
+ "bandplani-04": {
+  "ekran": "Geri kalan geniş bölüm konuşmaya açıktır. SSB 2.700 hertz yer kaplar, bu yüzden en çok yeri o ister.",
+  "okunan": "Geri kalan geniş bölüm konuşmaya açıktır. Es es bi iki bin yedi yüz hertz yer kaplar, bu yüzden en çok yeri o ister."
+ },
+ "bandplani-05": {
+  "ekran": "İnce kırmızı çizgi, işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir.",
+  "okunan": "İnce kırmızı çizgi, işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir."
+ },
+ "bandplani-06": {
+  "ekran": "1927, Washington. Ülkeler amatörlere 160, 80, 40, 20 ve 10 metreyi ayırdı. Her bant, öncekinin yarısı kadar dalga boyundadır.",
+  "okunan": "Bin dokuz yüz yirmi yedi, Vaşington. Ülkeler amatörlere yüz altmış, seksen, kırk, yirmi ve on metreyi ayırdı. Her bant, öncekinin yarısı kadar dalga boyundadır."
+ },
+ "bandplani-07": {
+  "ekran": "1947, Atlantic City. 20 ile 10 metrenin arasına 15 metre bandı eklendi.",
+  "okunan": "Bin dokuz yüz kırk yedi, Atlantik Siti. yirmi ile on metrenin arasına on beş metre bandı eklendi."
+ },
+ "bandplani-08": {
+  "ekran": "1979, Cenevre. 30, 17 ve 12 metre açıldı. Bu üç bantta contest yapılmaz.",
+  "okunan": "Bin dokuz yüz yetmiş dokuz, Cenevre. Otuz, on yedi ve on iki metre açıldı. Bu üç bantta kontest yapılmaz."
+ },
+ "bandplani-09": {
+  "ekran": "2015, Cenevre. 60 metrede bütün dünya için çok dar bir yer açıldı. Güç sınırı düşüktür.",
+  "okunan": "İki bin on beş, Cenevre. Altmış metrede bütün dünya için çok dar bir yer açıldı. Güç sınırı düşüktür."
+ },
+ "bandplani-10": {
+  "ekran": "ITU, Birleşmiş Milletler’in haberleşme kuruluşudur. Hangi bandın amatörlere ait olduğuna ülkeler orada birlikte karar verir.",
+  "okunan": "İ te u, Birleşmiş Milletler'in haberleşme kuruluşudur. Hangi bandın amatörlere ait olduğuna ülkeler orada birlikte karar verir."
+ },
+ "bandplani-11": {
+  "ekran": "IARU, amatör telsizcilerin dünya birliğidir. Bandın içini bölümlere ayırır. Bu bir yasa değil, herkesin uyması beklenen bir düzendir.",
+  "okunan": "İ a er u, amatör telsizcilerin dünya birliğidir. Bandın içini bölümlere ayırır. Bu bir yasa değil, herkesin uyması beklenen bir düzendir."
+ },
+ "bandplani-12": {
+  "ekran": "BTK, Türkiye’de hangi bandın hangi güçle kullanılacağını belirler. Türkiye’den yayın yaparken son söz onundur.",
+  "okunan": "Be te ka, Türkiye'de hangi bandın hangi güçle kullanılacağını belirler. Türkiye'den yayın yaparken son söz onundur."
+ },
+ "contest-wpx-01": {
+  "ekran": "CQ WPX’te amaç, en çok farklı ön eki toplamaktır. Ön ek, çağrı işaretinin son rakamına kadar olan kısmıdır: TA2AI’nin ön eki TA2. Rapordan sonra sıra numarası verilir: 59 001. Bir istasyon seçin.",
+  "okunan": "Si kyu, dabılyu pi eks'te amaç, en çok farklı ön eki toplamaktır. Ön ek, çağrı işaretinin son rakamına kadar olan kısmıdır: Tango Alfa İki Alfa İndia'nın ön eki, Tango Alfa iki. Rapordan sonra sıra numarası verilir: beş dokuz, sıfır sıfır bir. Bir istasyon seçin."
+ },
+ "contest-wpx-02": {
+  "ekran": "Almanya, DL1: başka kıta, 3 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "Almanya, Delta Lima bir: başka kıta, üç puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-03": {
+  "ekran": "Almanya, DK5: başka kıta, 3 puan. Ülke aynı ama ön ek yeni, çarpan yine artar.",
+  "okunan": "Almanya, Delta Kilo beş: başka kıta, üç puan. Ülke aynı ama ön ek yeni, çarpan yine artar."
+ },
+ "contest-wpx-04": {
+  "ekran": "Japonya, JA1: aynı kıta, 1 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "Japonya, Culiyet Alfa bir: aynı kıta, bir puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-05": {
+  "ekran": "ABD, K2: başka kıta, 3 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "A be de, Kilo iki: başka kıta, üç puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-06": {
+  "ekran": "Brezilya, PY2: başka kıta, 3 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "Brezilya, Papa Yanki iki: başka kıta, üç puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-07": {
+  "ekran": "Güney Afrika, ZS6: başka kıta, 3 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "Güney Afrika, Zulu Sierra altı: başka kıta, üç puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-08": {
+  "ekran": "Avustralya, VK2: başka kıta, 3 puan. Yeni ön ek, çarpan 1 artar.",
+  "okunan": "Avustralya, Viktor Kilo iki: başka kıta, üç puan. Yeni ön ek, çarpan bir artar."
+ },
+ "contest-wpx-09": {
+  "ekran": "7 görüşme, 7 ön ek, 133 puan. WPX’te aynı ülke bile yeni çarpan getirebilir.",
+  "okunan": "Yedi görüşme, yedi ön ek, yüz otuz üç puan. Dabılyu pi eks'te aynı ülke bile yeni çarpan getirebilir."
+ },
+ "kategoriler-01": {
+  "ekran": "Tek operatör. Her işi bir kişi yapar, aynı anda tek sinyal verir. İster bütün bantlarda, ister tek bantta yarışır.",
+  "okunan": "Tek operatör. Her işi bir kişi yapar, aynı anda tek sinyal verir. İster bütün bantlarda, ister tek bantta yarışır."
+ },
+ "kategoriler-02": {
+  "ekran": "Multi-single. Ekip, tek ana sinyalle çalışır. CQ WW’de ikinci bir sinyal, başka bantta yalnızca yeni çarpan arar.",
+  "okunan": "Multi singıl. Ekip, tek ana sinyalle çalışır. Si kyu vörldvayt'ta ikinci bir sinyal, başka bantta yalnızca yeni çarpan arar."
+ },
+ "kategoriler-03": {
+  "ekran": "Multi-two. Ekip, aynı anda iki ayrı bantta iki sinyal verir.",
+  "okunan": "Multi tu. Ekip, aynı anda iki ayrı bantta iki sinyal verir."
+ },
+ "kategoriler-04": {
+  "ekran": "Multi-multi. Altı bandın hepsinde aynı anda çalışılır, her bantta tek sinyal. CQ WPX’te adı multi-unlimited olur.",
+  "okunan": "Multi multi. Altı bandın hepsinde aynı anda çalışılır, her bantta tek sinyal. Si kyu dabılyu pi eks'te adı multi anlimitıd olur."
+ },
+ "kategoriler-05": {
+  "ekran": "Dağıtık ekip. Altı bant yine birlikte çalışabilir, ama istasyonlar ayrı yerlerdedir. Hepsi aynı ülkede ve aynı CQ bölgesinde olmalıdır.",
+  "okunan": "Dağıtık ekip. Altı bant yine birlikte çalışabilir, ama istasyonlar ayrı yerlerdedir. Hepsi aynı ülkede ve aynı, si kyu bölgesinde olmalıdır."
+ },
+ "rst-01": {
+  "ekran": "RST, sinyali üç rakamla anlatır. Konuşurken ilk ikisi, morsta üçü birden söylenir.",
+  "okunan": "Ar es ti, sinyali üç rakamla anlatır. Konuşurken ilk ikisi, morsta üçü birden söylenir."
+ },
+ "rst-02": {
+  "ekran": "R, anlaşılırlıktır. 1 hiç anlaşılmaz, 5 mükemmel anlaşılır.",
+  "okunan": "Ar, anlaşılırlıktır. Bir hiç anlaşılmaz, beş mükemmel anlaşılır."
+ },
+ "rst-03": {
+  "ekran": "S, sinyalin gücüdür. 1 zor duyulur, 9 çok güçlüdür. Telsizin göstergesinden okunur.",
+  "okunan": "Es, sinyalin gücüdür. Bir zor duyulur, dokuz çok güçlüdür. Telsizin göstergesinden okunur."
+ },
+ "rst-04": {
+  "ekran": "T, mors tonunun temizliğidir. 1 çok hırıltılı, 9 tertemizdir.",
+  "okunan": "Ti, mors tonunun temizliğidir. Bir çok hırıltılı, dokuz tertemizdir."
+ },
+ "rst-05": {
+  "ekran": "Contestte herkes 599 verir. Mors uzun olmasın diye 9 yerine N gönderilir: 5NN.",
+  "okunan": "Kontestte herkes beş dokuz dokuz verir. Mors uzun olmasın diye dokuz yerine en gönderilir: beş, en, en."
+ },
+ "alfabe-01": {
+  "ekran": "Telsizde B, D, P ve T birbirine çok benzer. Parazitte hangisi olduğu anlaşılmaz.",
+  "okunan": "Telsizde be, de, pe ve te birbirine çok benzer. Parazitte hangisi olduğu anlaşılmaz."
+ },
+ "alfabe-02": {
+  "ekran": "Bu yüzden her harf bir kelimeyle söylenir. Yarısı duyulsa bile harf anlaşılır: Bravo, Delta, Papa, Tango.",
+  "okunan": "Bu yüzden her harf bir kelimeyle söylenir. Yarısı duyulsa bile harf anlaşılır: Bravo, Delta, Papa, Tango."
+ },
+ "alfabe-03": {
+  "ekran": "Yabancı istasyonla uluslararası alfabe kullanılır. Türkçe görüşmede millî alfabe de kullanılır: Bursa, Denizli, Pazar, Trabzon.",
+  "okunan": "Yabancı istasyonla uluslararası alfabe kullanılır. Türkçe görüşmede millî alfabe de kullanılır: Bursa, Denizli, Pazar, Trabzon."
+ },
+ "kodlar-01": {
+  "ekran": "Q kısaltmaları mors zamanından kalmadır. Uzun bir sözü üç harfe sığdırır, dil bilmeden de anlaşılır. Sonuna soru işareti gelirse soru olur.",
+  "okunan": "Kyu kısaltmaları mors zamanından kalmadır. Uzun bir sözü üç harfe sığdırır, dil bilmeden de anlaşılır. Sonuna soru işareti gelirse soru olur."
+ },
+ "kodlar-02": {
+  "ekran": "QSO. Görüşme.",
+  "okunan": "Kyu es o. Görüşme."
+ },
+ "kodlar-03": {
+  "ekran": "QTH. Bulunduğum yer.",
+  "okunan": "Kyu, ti, eyç. Bulunduğum yer."
+ },
+ "kodlar-04": {
+  "ekran": "QRZ. Beni kim çağırıyor?",
+  "okunan": "Kyu ar zet. Beni kim çağırıyor?"
+ },
+ "kodlar-05": {
+  "ekran": "QSL. Alındı, anlaşıldı. Görüşmeyi onaylayan karta da bu ad verilir.",
+  "okunan": "Kyu es el. Alındı, anlaşıldı. Görüşmeyi onaylayan karta da bu ad verilir."
+ },
+ "kodlar-06": {
+  "ekran": "QRM. Başka istasyonların sinyali karışıyor.",
+  "okunan": "Kyu ar em. Başka istasyonların sinyali karışıyor."
+ },
+ "kodlar-07": {
+  "ekran": "QRN. Atmosferden gelen parazit var. Yıldırım gibi doğal kaynaklardan gelir.",
+  "okunan": "Kyu ar en. Atmosferden gelen parazit var. Yıldırım gibi doğal kaynaklardan gelir."
+ },
+ "kodlar-08": {
+  "ekran": "QSB. Sinyal bir güçleniyor, bir sönüyor.",
+  "okunan": "Kyu es bi. Sinyal bir güçleniyor, bir sönüyor."
+ },
+ "kodlar-09": {
+  "ekran": "QSY. Başka frekansa geçiyorum.",
+  "okunan": "Kyu es vay. Başka frekansa geçiyorum."
+ },
+ "kodlar-10": {
+  "ekran": "QRP. Gücü azalt. En çok 5 wattla çalışmaya da QRP denir.",
+  "okunan": "Kyu ar pi. Gücü azalt. En çok beş vatla çalışmaya da kyu ar pi denir."
+ },
+ "kodlar-11": {
+  "ekran": "QRO. Gücü artır.",
+  "okunan": "Kyu ar o. Gücü artır."
+ },
+ "kodlar-12": {
+  "ekran": "QRS. Daha yavaş gönder.",
+  "okunan": "Kyu ar es. Daha yavaş gönder."
+ },
+ "kodlar-13": {
+  "ekran": "QRQ. Daha hızlı gönder.",
+  "okunan": "Kyu ar kyu. Daha hızlı gönder."
+ },
+ "kodlar-14": {
+  "ekran": "QRL. Meşgulüm, frekans dolu.",
+  "okunan": "Kyu ar el. Meşgulüm, frekans dolu."
+ },
+ "kodlar-15": {
+  "ekran": "QRV. Hazırım.",
+  "okunan": "Kyu ar vi. Hazırım."
+ },
+ "kodlar-16": {
+  "ekran": "QRX. Bekleyin, sizi yeniden çağıracağım.",
+  "okunan": "Kyu ar eks. Bekleyin, sizi yeniden çağıracağım."
+ },
+ "kodlar-17": {
+  "ekran": "QRT. Yayını bitiriyorum.",
+  "okunan": "Kyu ar ti. Yayını bitiriyorum."
+ },
+ "kodlar-18": {
+  "ekran": "QTR. Tam saat.",
+  "okunan": "Kyu, ti, ar. Tam saat."
+ },
+ "kodlar-19": {
+  "ekran": "QRG. Tam frekans.",
+  "okunan": "Kyu ar ci. Tam frekans."
+ },
+ "kodlar-20": {
+  "ekran": "QST. Bütün amatörlere duyuru, bülten.",
+  "okunan": "Kyu es ti. Bütün amatörlere duyuru, bülten."
+ },
+ "kodlar-21": {
+  "ekran": "QRU. Size iletecek başka bir şeyim yok.",
+  "okunan": "Kyu ar yu. Size iletecek başka bir şeyim yok."
+ },
+ "harf-00": {
+  "ekran": "Alfa",
+  "okunan": "Alfa."
+ },
+ "harf-01": {
+  "ekran": "Bravo",
+  "okunan": "Bravo."
+ },
+ "harf-02": {
+  "ekran": "Charlie",
+  "okunan": "Çarli."
+ },
+ "harf-03": {
+  "ekran": "Delta",
+  "okunan": "Delta."
+ },
+ "harf-04": {
+  "ekran": "Echo",
+  "okunan": "Eko."
+ },
+ "harf-05": {
+  "ekran": "Foxtrot",
+  "okunan": "Fokstrot."
+ },
+ "harf-06": {
+  "ekran": "Golf",
+  "okunan": "Golf."
+ },
+ "harf-07": {
+  "ekran": "Hotel",
+  "okunan": "Hotel."
+ },
+ "harf-08": {
+  "ekran": "India",
+  "okunan": "İndia."
+ },
+ "harf-09": {
+  "ekran": "Juliett",
+  "okunan": "Culiyet."
+ },
+ "harf-10": {
+  "ekran": "Kilo",
+  "okunan": "Kilo."
+ },
+ "harf-11": {
+  "ekran": "Lima",
+  "okunan": "Lima."
+ },
+ "harf-12": {
+  "ekran": "Mike",
+  "okunan": "Mayk."
+ },
+ "harf-13": {
+  "ekran": "November",
+  "okunan": "Novembır."
+ },
+ "harf-14": {
+  "ekran": "Oscar",
+  "okunan": "Oskar."
+ },
+ "harf-15": {
+  "ekran": "Papa",
+  "okunan": "Papa."
+ },
+ "harf-16": {
+  "ekran": "Quebec",
+  "okunan": "Kebek."
+ },
+ "harf-17": {
+  "ekran": "Romeo",
+  "okunan": "Romeo."
+ },
+ "harf-18": {
+  "ekran": "Sierra",
+  "okunan": "Siyera."
+ },
+ "harf-19": {
+  "ekran": "Tango",
+  "okunan": "Tango."
+ },
+ "harf-20": {
+  "ekran": "Uniform",
+  "okunan": "Yuniform."
+ },
+ "harf-21": {
+  "ekran": "Victor",
+  "okunan": "Viktor."
+ },
+ "harf-22": {
+  "ekran": "Whiskey",
+  "okunan": "Viski."
+ },
+ "harf-23": {
+  "ekran": "X-ray",
+  "okunan": "Eksrey."
+ },
+ "harf-24": {
+  "ekran": "Yankee",
+  "okunan": "Yanki."
+ },
+ "harf-25": {
+  "ekran": "Zulu",
+  "okunan": "Zulu!"
+ },
+ "harf-26": {
+  "ekran": "Ankara",
+  "okunan": "Ankara."
+ },
+ "harf-27": {
+  "ekran": "Bursa",
+  "okunan": "Bursa."
+ },
+ "harf-28": {
+  "ekran": "Ceyhan",
+  "okunan": "Ceyhan."
+ },
+ "harf-29": {
+  "ekran": "Çankırı",
+  "okunan": "Çankırı."
+ },
+ "harf-30": {
+  "ekran": "Denizli",
+  "okunan": "Denizli."
+ },
+ "harf-31": {
+  "ekran": "Edirne",
+  "okunan": "Edirne."
+ },
+ "harf-32": {
+  "ekran": "Fatsa",
+  "okunan": "Fatsa."
+ },
+ "harf-33": {
+  "ekran": "Giresun",
+  "okunan": "Giresun."
+ },
+ "harf-34": {
+  "ekran": "Yumuşak G",
+  "okunan": "Yumuşak G."
+ },
+ "harf-35": {
+  "ekran": "Hopa",
+  "okunan": "Hopa."
+ },
+ "harf-36": {
+  "ekran": "Isparta",
+  "okunan": "Isparta."
+ },
+ "harf-37": {
+  "ekran": "İzmir",
+  "okunan": "İzmir."
+ },
+ "harf-38": {
+  "ekran": "Jale",
+  "okunan": "Jale."
+ },
+ "harf-39": {
+  "ekran": "Kayseri",
+  "okunan": "Kayseri."
+ },
+ "harf-40": {
+  "ekran": "Lüleburgaz",
+  "okunan": "Lüleburgaz."
+ },
+ "harf-41": {
+  "ekran": "Manisa",
+  "okunan": "Manisa."
+ },
+ "harf-42": {
+  "ekran": "Nazilli",
+  "okunan": "Nazilli."
+ },
+ "harf-43": {
+  "ekran": "Ordu",
+  "okunan": "Ordu."
+ },
+ "harf-44": {
+  "ekran": "Ödemiş",
+  "okunan": "Ödemiş."
+ },
+ "harf-45": {
+  "ekran": "Pazar",
+  "okunan": "Pazar."
+ },
+ "harf-46": {
+  "ekran": "Rize",
+  "okunan": "Rize."
+ },
+ "harf-47": {
+  "ekran": "Samsun",
+  "okunan": "Samsun."
+ },
+ "harf-48": {
+  "ekran": "Şarköy",
+  "okunan": "Şarköy."
+ },
+ "harf-49": {
+  "ekran": "Trabzon",
+  "okunan": "Trabzon."
+ },
+ "harf-50": {
+  "ekran": "Urfa",
+  "okunan": "Urfa."
+ },
+ "harf-51": {
+  "ekran": "Ünye",
+  "okunan": "Ünye."
+ },
+ "harf-52": {
+  "ekran": "Van",
+  "okunan": "Van."
+ },
+ "harf-53": {
+  "ekran": "Yalova",
+  "okunan": "Yalova."
+ },
+ "harf-54": {
+  "ekran": "Zonguldak",
+  "okunan": "Zonguldak."
+ },
+ "harf-55": {
+  "ekran": "Sıfır",
+  "okunan": "Sıfır."
+ },
+ "harf-56": {
+  "ekran": "Bir",
+  "okunan": "Bir."
+ },
+ "harf-57": {
+  "ekran": "İki",
+  "okunan": "İki."
+ },
+ "harf-58": {
+  "ekran": "Üç",
+  "okunan": "Üç."
+ },
+ "harf-59": {
+  "ekran": "Dört",
+  "okunan": "Dört."
+ },
+ "harf-60": {
+  "ekran": "Beş",
+  "okunan": "Beş."
+ },
+ "harf-61": {
+  "ekran": "Altı",
+  "okunan": "Altı."
+ },
+ "harf-62": {
+  "ekran": "Yedi",
+  "okunan": "Yedi."
+ },
+ "harf-63": {
+  "ekran": "Sekiz",
+  "okunan": "Sekiz."
+ },
+ "harf-64": {
+  "ekran": "Dokuz",
+  "okunan": "Dokuz."
+ },
+ "harf-65": {
+  "ekran": "Kesme",
+  "okunan": "Kesme."
+ },
+ "belge-01": {
+  "ekran": "12 yaşını dolduran sınava başvurabilir. 18 yaşından küçükler, belge için ailesinden izin alır. Diploma ya da kurs şartı aranmaz.",
+  "okunan": "On iki yaşını dolduran sınava başvurabilir. On sekiz yaşından küçükler, belge için ailesinden izin alır. Diploma ya da kurs şartı aranmaz."
+ },
+ "belge-02": {
+  "ekran": "İki ayrı sınav vardır. A-B sınavında 75 puan A sınıfı, 60 puan B sınıfı getirir. C sınavında 60 puan yeter.",
+  "okunan": "İki ayrı sınav vardır. A be sınavında yetmiş beş puan A sınıfı, altmış puan be sınıfı getirir. Ce sınavında altmış puan yeter."
+ },
+ "belge-03": {
+  "ekran": "Kıyı Emniyeti’nin sitesine e-Devlet şifresiyle girin. Sınıfı ve ili seçin, fotoğrafınızı yükleyin, onayı bekleyin.",
+  "okunan": "Kıyı Emniyeti’nin sitesine e devlet şifresiyle girin. Sınıfı ve ili seçin, fotoğrafınızı yükleyin, onayı bekleyin."
+ },
+ "belge-04": {
+  "ekran": "Onay gelince elektronik sınavın ücretini 30 gün içinde yatırın. Süre geçerse başvuru iptal olur.",
+  "okunan": "Onay gelince elektronik sınavın ücretini otuz gün içinde yatırın. Süre geçerse başvuru iptal olur."
+ },
+ "belge-05": {
+  "ekran": "Sınav bilgisayar başında yapılır. 50 soru, 60 dakika. Yanlışlar doğruları götürmez.",
+  "okunan": "Sınav bilgisayar başında yapılır. Elli soru, altmış dakika. Yanlışlar doğruları götürmez."
+ },
+ "belge-06": {
+  "ekran": "Kazanınca belge ücretini yatırın ve e-Devlet’ten boştaki bir çağrı işaretini seçin. Rakamı, oturduğunuz yer belirler.",
+  "okunan": "Kazanınca belge ücretini yatırın ve e devletten boştaki bir çağrı işaretini seçin. Rakamı, oturduğunuz yer belirler."
+ },
+ "frekanslar-40m": {
+  "ekran": "40 metre bandı, 7,1 megahertz. Yarım dalga anten yaklaşık 20 metre.",
+  "okunan": "Kırk metre bandı, yedi virgül bir megahertz. Yarım dalga anten yaklaşık yirmi metre."
+ },
+ "dalgalar-2n": {
+  "ekran": "2 metre gece de sekmez. Uzağa ulaşmak için yüksek tepelerdeki röleler kullanılır.",
+  "okunan": "İki metre gece de sekmez. Uzağa ulaşmak için yüksek tepelerdeki röleler kullanılır."
+ },
+ "hazirlik-01": {
+  "ekran": "Haftalık listeden bir contest seçin. Konuşarak başlamak kolaydır, adında SSB yazanlara bakın.",
+  "okunan": "Haftalık listeden bir contest seçin. Konuşarak başlamak kolaydır, adında es es bi yazanlara bakın."
+ },
+ "hazirlik-02": {
+  "ekran": "Kuralında dört şeye bakın: hangi bantlar, kaç saat, ne söylenecek, log ne zamana kadar gönderilecek.",
+  "okunan": "Kuralında dört şeye bakın: hangi bantlar, kaç saat, ne söylenecek, log ne zamana kadar gönderilecek."
+ },
+ "hazirlik-03": {
+  "ekran": "Bir gün önce log programını kurun. Çağrı işaretinizi yazın, bir deneme kaydı yapıp silin.",
+  "okunan": "Bir gün önce log programını kurun. Çağrı işaretinizi yazın, bir deneme kaydı yapıp silin."
+ },
+ "hazirlik-04": {
+  "ekran": "Contest başlayınca hemen çağırmayın, önce dinleyin. Güçlü bir istasyon bulun, çağrısını ve ne söylediğini not edin.",
+  "okunan": "Contest başlayınca hemen çağırmayın, önce dinleyin. Güçlü bir istasyon bulun, çağrısını ve ne söylediğini not edin."
+ },
+ "hazirlik-05": {
+  "ekran": "İstasyon susunca çağrı işaretinizi bir kez söyleyin. Sizi duyunca raporunu verir, siz de kendinizinkini verirsiniz.",
+  "okunan": "İstasyon susunca çağrı işaretinizi bir kez söyleyin. Sizi duyunca raporunu verir, siz de kendinizinkini verirsiniz."
+ },
+ "hazirlik-06": {
+  "ekran": "Contest bitince log dosyanızı contestin sitesine yükleyin. Beş görüşme yapmış olsanız bile gönderin.",
+  "okunan": "Contest bitince log dosyanızı contestin sitesine yükleyin. Beş görüşme yapmış olsanız bile gönderin."
+ },
+ "frekanslar-160m": {
+  "ekran": "160 metre bandı, 1,83 megahertz. Yarım dalga anten yaklaşık 78 metre.",
+  "okunan": "Yüz altmış metre bandı, bir virgül seksen üç megahertz. Yarım dalga anten yaklaşık yetmiş sekiz metre."
+ },
+ "frekanslar-60m": {
+  "ekran": "60 metre bandı, 5,36 megahertz. Yarım dalga anten yaklaşık 27 metre.",
+  "okunan": "Altmış metre bandı, beş virgül otuz altı megahertz. Yarım dalga anten yaklaşık yirmi yedi metre."
+ },
+ "frekanslar-30m": {
+  "ekran": "30 metre bandı, 10,1 megahertz. Yarım dalga anten yaklaşık 14 metre.",
+  "okunan": "Otuz metre bandı, on virgül bir megahertz. Yarım dalga anten yaklaşık on dört metre."
+ },
+ "frekanslar-17m": {
+  "ekran": "17 metre bandı, 18,1 megahertz. Yarım dalga anten yaklaşık 8 metre.",
+  "okunan": "On yedi metre bandı, on sekiz virgül bir megahertz. Yarım dalga anten yaklaşık sekiz metre."
+ },
+ "frekanslar-15m": {
+  "ekran": "15 metre bandı, 21,2 megahertz. Yarım dalga anten yaklaşık 6,7 metre.",
+  "okunan": "On beş metre bandı, yirmi bir virgül iki megahertz. Yarım dalga anten yaklaşık altı virgül yedi metre."
+ },
+ "frekanslar-12m": {
+  "ekran": "12 metre bandı, 24,9 megahertz. Yarım dalga anten yaklaşık 5,7 metre.",
+  "okunan": "On iki metre bandı, yirmi dört virgül dokuz megahertz. Yarım dalga anten yaklaşık beş virgül yedi metre."
+ },
+ "frekanslar-6m": {
+  "ekran": "6 metre bandı, 50,2 megahertz. Yarım dalga anten yaklaşık 2,8 metre.",
+  "okunan": "Altı metre bandı, elli virgül iki megahertz. Yarım dalga anten yaklaşık iki virgül sekiz metre."
+ },
+ "frekanslar-bes160": {
+  "ekran": "160 metre, kış gecesinin bandı. Gündüz neredeyse susar. Uzun kış gecelerinde uzak ülkeler duyulur. Anteni çok büyüktür.",
+  "okunan": "Yüz altmış metre, kış gecesinin bandı. Gündüz neredeyse susar. Uzun kış gecelerinde uzak ülkeler duyulur. Anteni çok büyüktür."
+ },
+ "frekanslar-bes6": {
+  "ekran": "6 metre, sihirli bant. Çoğu zaman yalnızca yakın çevre duyulur. Yazın birden açılır, kısa süreliğine Avrupa gelir.",
+  "okunan": "Altı metre, sihirli bant. Çoğu zaman yalnızca yakın çevre duyulur. Yazın birden açılır, kısa süreliğine Avrupa gelir."
+ },
+ "siniflar-01": {
+  "ekran": "A sınıfı, bütün amatör bantlarda kendi istasyonundan konuşur. Kıtalar arası kısa dalga da ona açıktır.",
+  "okunan": "A sınıfı, bütün amatör bantlarda kendi istasyonundan konuşur. Kıtalar arası kısa dalga da ona açıktır."
+ },
+ "siniflar-02": {
+  "ekran": "B sınıfı, kendi istasyonundan 6 metre, 2 metre, 70 santim ve 23 santimde konuşur.",
+  "okunan": "Be sınıfı, kendi istasyonundan altı metre, iki metre, yetmiş santim ve yirmi üç santimde konuşur."
+ },
+ "siniflar-03": {
+  "ekran": "B sınıfı, kendi yaptığı en çok 5 wattlık cihazla 40 ve 10 metrede de konuşabilir.",
+  "okunan": "Be sınıfı, kendi yaptığı en çok beş vatlık cihazla kırk ve on metrede de konuşabilir."
+ },
+ "siniflar-04": {
+  "ekran": "C sınıfı, kendi istasyonundan 2 metre ve 70 santimde konuşur. Gücü en çok 5 watt.",
+  "okunan": "Ce sınıfı, kendi istasyonundan iki metre ve yetmiş santimde konuşur. Gücü en çok beş vattır."
+ },
+ "siniflar-05": {
+  "ekran": "B ve C sınıfı, bir A sınıfının ya da derneğin istasyonunda, sorumlu operatörün gözetiminde bütün bantlarda konuşabilir.",
+  "okunan": "Be ve ce sınıfı, bir A sınıfının ya da derneğin istasyonunda, sorumlu operatörün gözetiminde bütün bantlarda konuşabilir."
+ },
+ "mors-01": {
+  "ekran": "Mors iki sesten oluşur: kısa ve uzun. Uzun ses, kısanın üç katı sürer.",
+  "okunan": "Mors iki sesten oluşur: kısa ve uzun. Uzun ses, kısanın üç katı sürer."
+ },
+ "mors-02": {
+  "ekran": "Noktaları saymayın, melodiyi dinleyin. Her harfin kendi ezgisi vardır.",
+  "okunan": "Noktaları saymayın, melodiyi dinleyin. Her harfin kendi ezgisi vardır."
+ },
+ "mors-03": {
+  "ekran": "Boşluklar da önemlidir. Harfler arasında üç, kelimeler arasında yedi kısa ses kadar susulur.",
+  "okunan": "Boşluklar da önemlidir. Harfler arasında üç, kelimeler arasında yedi kısa ses kadar susulur."
+ },
+ "mors-04": {
+  "ekran": "Yalnızca iki harfle başlayın. Onları tanıyınca yenisini ekleyin. Günde on dakika yeter.",
+  "okunan": "Yalnızca iki harfle başlayın. Onları tanıyınca yenisini ekleyin. Günde on dakika yeter."
+ },
+ "modlar-lsb": {
+  "ekran": "LSB: sinyalin yalnızca alt yarısı yayınlanır. 160, 80 ve 40 metrede konuşma böyle yapılır.",
+  "okunan": "El es bi: sinyalin yalnızca alt yarısı yayınlanır. Yüz altmış, seksen ve kırk metrede konuşma böyle yapılır."
+ },
+ "modlar-usb": {
+  "ekran": "USB: sinyalin yalnızca üst yarısı yayınlanır. 20 metre ve daha kısa dalgalarda konuşma böyle yapılır.",
+  "okunan": "U es bi: sinyalin yalnızca üst yarısı yayınlanır. Yirmi metre ve daha kısa dalgalarda konuşma böyle yapılır."
+ },
+ "modlar-am": {
+  "ekran": "AM: sinyalin iki yarısı ve taşıyıcısı birlikte yayınlanır. En eski konuşma modudur, SSB’nin iki katı yer kaplar.",
+  "okunan": "A em: sinyalin iki yarısı ve taşıyıcısı birlikte yayınlanır. En eski konuşma modudur, es es binin iki katı yer kaplar."
+ },
+ "modlar-rtty": {
+  "ekran": "RTTY: iki nota arasında gidip gelerek yazı yollar. Daktilo günlerinden kalmadır, contestlerde hâlâ sevilir.",
+  "okunan": "Er ti ti vay: iki nota arasında gidip gelerek yazı yollar. Daktilo günlerinden kalmadır, kontestlerde hâlâ sevilir."
+ },
+ "modlar-ft4": {
+  "ekran": "FT4: FT8’in hızlı kardeşi. Her sıra 7,5 saniye sürer, contest için yapılmıştır.",
+  "okunan": "Ef ti dört: ef ti sekizin hızlı kardeşi. Her sıra yedi buçuk saniye sürer, kontest için yapılmıştır."
+ },
+ "modlar-sstv": {
+  "ekran": "SSTV: telsizle fotoğraf yollar. Resim notalara çevrilir, karşı tarafta satır satır iner.",
+  "okunan": "Es es ti vi: telsizle fotoğraf yollar. Resim notalara çevrilir, karşı tarafta satır satır iner."
+ },
+ "modlar-kgstv": {
+  "ekran": "KG-STV: resmi dijital parçalarla yollar. Eksik kalan parça olursa yalnızca o yeniden istenir.",
+  "okunan": "Key ci es ti vi: resmi dijital parçalarla yollar. Eksik kalan parça olursa yalnızca o yeniden istenir."
+ },
+ "cb-01": {
+  "ekran": "CB, halk bandı demektir. 27 megahertzte 40 kanaldır. Sınav ve belge istemez, onaylı bir cihaz yeter.",
+  "okunan": "Si bi, halk bandı demektir. Yirmi yedi megahertzte kırk kanaldır. Sınav ve belge istemez, onaylı bir cihaz yeter."
+ },
+ "cb-02": {
+  "ekran": "Araçtan araca birkaç kilometre konuşulur. Açık arazide ve yüksekte ses daha uzağa gider.",
+  "okunan": "Araçtan araca birkaç kilometre konuşulur. Açık arazide ve yüksekte ses daha uzağa gider."
+ },
+ "cb-03": {
+  "ekran": "Kanallar herkesindir. Önce dinleyin, kanal boşsa konuşun, sözünüzü kısa tutun.",
+  "okunan": "Kanallar herkesindir. Önce dinleyin, kanal boşsa konuşun, sözünüzü kısa tutun."
+ },
+ "cb-04": {
+  "ekran": "Güneş etkin olduğunda CB sinyali de gökyüzünden seker, başka ülkelerin sesleri duyulur.",
+  "okunan": "Güneş etkin olduğunda si bi sinyali de gökyüzünden seker, başka ülkelerin sesleri duyulur."
+ },
+ "cb-05": {
+  "ekran": "Amatör telsizcilikte çok sayıda bant, daha fazla güç ve kendi çağrı işaretiniz olur. Bunun için sınav kazanılır.",
+  "okunan": "Amatör telsizcilikte çok sayıda bant, daha fazla güç ve kendi çağrı işaretiniz olur. Bunun için sınav kazanılır."
+ },
+ "foxhunt-01": {
+  "ekran": "Foxhunt, tilki avı demektir. Tilki, saklanmış küçük bir vericidir. Avcılar onu yön anteniyle arar.",
+  "okunan": "Foks hant, tilki avı demektir. Tilki, saklanmış küçük bir vericidir. Avcılar onu yön anteniyle arar."
+ },
+ "foxhunt-02": {
+  "ekran": "Anteni yavaşça çevirin. Ses en güçlü olduğunda anten tilkiye bakıyordur.",
+  "okunan": "Anteni yavaşça çevirin. Ses en güçlü olduğunda anten tilkiye bakıyordur."
+ },
+ "foxhunt-03": {
+  "ekran": "Başka bir yere yürüyüp yeniden ölçün. Haritada iki çizginin kesiştiği yer, tilkinin yeridir.",
+  "okunan": "Başka bir yere yürüyüp yeniden ölçün. Haritada iki çizginin kesiştiği yer, tilkinin yeridir."
+ },
+ "foxhunt-04": {
+  "ekran": "Yaklaşınca sinyal her yönden güçlü gelir. O zaman araya zayıflatıcı takılır, yön yeniden belli olur.",
+  "okunan": "Yaklaşınca sinyal her yönden güçlü gelir. O zaman araya zayıflatıcı takılır, yön yeniden belli olur."
+ },
+ "foxhunt-05": {
+  "ekran": "Yarışlarda beş tilki sırayla birer dakika yayın yapar. Hepsini en kısa sürede bulan kazanır.",
+  "okunan": "Yarışlarda beş tilki sırayla birer dakika yayın yapar. Hepsini en kısa sürede bulan kazanır."
+ },
+ "swr-m1": {
+  "ekran": "SWR metre, telsizle antenin arasına girer. Telsizi TX yazan yere, anteni ANT yazan yere takın.",
+  "okunan": "Severe metre, telsizle antenin arasına girer. Telsizi ti eks yazan yere, anteni ant yazan yere takın."
+ },
+ "swr-m2": {
+  "ekran": "Gücünüze uygun kademeyi seçin. 100 wattlık telsiz için X100, el telsizi için X10.",
+  "okunan": "Gücünüze uygun kademeyi seçin. Yüz vatlık telsiz için çarpı yüz, el telsizi için çarpı on."
+ },
+ "swr-m3": {
+  "ekran": "Frekans boşsa kısa süre yayına basın. Bir ibre giden gücü, öteki dönen gücü gösterir.",
+  "okunan": "Frekans boşsa kısa süre yayına basın. Bir ibre giden gücü, öteki dönen gücü gösterir."
+ },
+ "swr-m4": {
+  "ekran": "SWR değerini iki ibrenin kesiştiği yerden okuyun. Kesişme sağa yakınsa SWR düşüktür, bu iyidir.",
+  "okunan": "Severe değerini iki ibrenin kesiştiği yerden okuyun. Kesişme sağa yakınsa severe düşüktür, bu iyidir."
+ },
+ "swr-m5": {
+  "ekran": "Kablolar ters takılırsa dönen güç çok, giden güç az görünür. Değer saçma çıkarsa önce buna bakın.",
+  "okunan": "Kablolar ters takılırsa dönen güç çok, giden güç az görünür. Değer saçma çıkarsa önce buna bakın."
+ },
+ "antenler-mox": {
+  "ekran": "Moxon. Uçları içe kıvrılmış iki elemanlı yagi. Daha az yer kaplar, arkadan gelen sinyali çok iyi keser.",
+  "okunan": "Mokson. Uçları içe kıvrılmış iki elemanlı yagi. Daha az yer kaplar, arkadan gelen sinyali çok iyi keser."
+ },
+ "antenler-moy": {
+  "ekran": "Moxon-yagi. 2 metre için Moxon, 70 santim için yagi, tek antende. Hafiftir, elde taşınır.",
+  "okunan": "Mokson yagi. İki metre için mokson, yetmiş santim için yagi, tek antende. Hafiftir, elde taşınır."
+ },
+ "onay-01": {
+  "ekran": "İki istasyon da görüşmeyi internete yazar. Kayıtlar tutarsa görüşme onaylanır, postadan kart beklemezsiniz.",
+  "okunan": "İki istasyon da görüşmeyi internete yazar. Kayıtlar tutarsa görüşme onaylanır, postadan kart beklemezsiniz."
+ },
+ "onay-02": {
+  "ekran": "LoTW, ARRL’nin sistemidir. Kayıtlar imzalı dosyayla gider, DXCC gibi ödüllerde geçer.",
+  "okunan": "El o ti dabılyu, ey ar ar el'in sistemidir. Kayıtlar imzalı dosyayla gider, di eks si si gibi ödüllerde geçer."
+ },
+ "onay-03": {
+  "ekran": "eQSL, kartın internetten gidenidir. Karşı istasyon kartınızı ekranda görür, isterse yazdırır.",
+  "okunan": "İ kyu es el, kartın internetten gidenidir. Karşı istasyon kartınızı ekranda görür, isterse yazdırır."
+ },
+ "onay-04": {
+  "ekran": "QRZ.com, amatörlerin rehberidir. Çağrı işaretinizi yazan sizi bulur. Logunuzu da orada tutabilirsiniz.",
+  "okunan": "Kyu ar zet nokta kom, amatörlerin rehberidir. Çağrı işaretinizi yazan sizi bulur. Logunuzu da orada tutabilirsiniz."
+ },
+ "qo-canak": {
+  "ekran": "60 santimlik bir televizyon çanağı dinlemeye yeter. Uydudan gelen zayıf sinyali tek noktada toplar.",
+  "okunan": "Altmış santimlik bir televizyon çanağı dinlemeye yeter. Uydudan gelen zayıf sinyali tek noktada toplar."
+ },
+ "qo-lnb": {
+  "ekran": "LNB, 10 gigahertzi 739 megahertze indirir ve güçlendirir. Böylece sinyal ince kabloyla eve iner.",
+  "okunan": "Elenbi, on gigahertzi yedi yüz otuz dokuz megahertze indirir ve güçlendirir. Böylece sinyal ince kabloyla eve iner."
+ },
+ "qo-bias": {
+  "ekran": "Bias-T, LNB’ye aynı kablodan 12 volt verir. Voltaj LNB tarafına gitmeli, ters bağlarsanız alıcı bozulabilir.",
+  "okunan": "Bayas ti, el en bi'ye aynı kablodan on iki volt verir. Voltaj el en bi tarafına gitmeli, ters bağlarsanız alıcı bozulabilir."
+ },
+ "qo-sdr": {
+  "ekran": "SDR, sinyali bilgisayara aktarır. Dinlemek için ucuz bir RTL-SDR yeter.",
+  "okunan": "Es di ar, sinyali bilgisayara aktarır. Dinlemek için ucuz bir ar ti el es di ar yeter."
+ },
+ "qo-pc": {
+  "ekran": "SDR Console gibi bir program sinyali ekranda gösterir ve sese çevirir. Artık dinliyorsunuz.",
+  "okunan": "Es di ar konsol gibi bir program sinyali ekranda gösterir ve sese çevirir. Artık dinliyorsunuz."
+ },
+ "qo-sdr2": {
+  "ekran": "Konuşmak için, aynı anda hem alan hem gönderen bir SDR gerekir. Adalm Pluto buna örnektir.",
+  "okunan": "Konuşmak için, aynı anda hem alan hem gönderen bir es di ar gerekir. Adalem Pluto buna örnektir."
+ },
+ "qo-on": {
+  "ekran": "SDR’nin çıkışı çok zayıftır. Ön yükselteç onu güç yükseltecinin istediği düzeye getirir.",
+  "okunan": "Es di ar'ın çıkışı çok zayıftır. Ön yükselteç onu güç yükseltecinin istediği düzeye getirir."
+ },
+ "qo-pa": {
+  "ekran": "Sinyali birkaç watta çıkarır. Anteni takmadan çalıştırmayın, bozulur.",
+  "okunan": "Sinyali birkaç vata çıkarır. Anteni takmadan çalıştırmayın, bozulur."
+ },
+ "qo-ant": {
+  "ekran": "Çanağın önüne Poty ya da helis takılır. Sinyal çanaktan yansıyıp uyduya gider.",
+  "okunan": "Çanağın önüne poti ya da helis takılır. Sinyal çanaktan yansıyıp uyduya gider."
+ },
+ "qo-kulak": {
+  "ekran": "Kendi sesinizi çeyrek saniye sonra uydudan duyarsınız. Çınlamasın diye kulaklık takın.",
+  "okunan": "Kendi sesinizi çeyrek saniye sonra uydudan duyarsınız. Çınlamasın diye kulaklık takın."
+ },
+ "qo-ofset": {
+  "ekran": "Ofset çanak, bildiğiniz televizyon çanağıdır. Anten altta durur, gelen ışının önünü kesmez.",
+  "okunan": "Ofset çanak, bildiğiniz televizyon çanağıdır. Anten altta durur, gelen ışının önünü kesmez."
+ },
+ "qo-ofset-lnb": {
+  "ekran": "Uyuyor. Anten çanağın tamamını görüyor. Yalnız dinlersiniz.",
+  "okunan": "Uyuyor. Anten çanağın tamamını görüyor. Yalnız dinlersiniz."
+ },
+ "qo-ofset-poty": {
+  "ekran": "Uyuyor. Anten çanağın tamamını görüyor. Hem dinler hem gönderir.",
+  "okunan": "Uyuyor. Anten çanağın tamamını görüyor. Hem dinler hem gönderir."
+ },
+ "qo-ofset-helis": {
+  "ekran": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için. Arkasına LNB takılırsa dinler de.",
+  "okunan": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için. Arkasına elenbi takılırsa, dinler de."
+ },
+ "qo-ofset-yama": {
+  "ekran": "Uymuyor. Antenin ışını çanaktan taşıyor, güç boşa gidiyor.",
+  "okunan": "Uymuyor. Antenin ışını çanaktan taşıyor, güç boşa gidiyor."
+ },
+ "qo-parabol": {
+  "ekran": "Parabol çanağın anteni tam ortadadır ve çanağa yakındır. Bu yüzden geniş açıyla bakması gerekir.",
+  "okunan": "Parabol çanağın anteni tam ortadadır ve çanağa yakındır. Bu yüzden geniş açıyla bakması gerekir."
+ },
+ "qo-parabol-lnb": {
+  "ekran": "Uymuyor. Anten yalnızca ortayı görüyor, çanağın kenarları boşa kalıyor.",
+  "okunan": "Uymuyor. Anten yalnızca ortayı görüyor, çanağın kenarları boşa kalıyor."
+ },
+ "qo-parabol-yama": {
+  "ekran": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için.",
+  "okunan": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için."
+ },
+ "qo-ayar": {
+  "ekran": "LNB ısındıkça frekans kayar. Uydunun sürekli gönderdiği işaret hep aynı yerdedir, ekranı ona göre düzeltirsiniz.",
+  "okunan": "El en bi ısındıkça frekans kayar. Uydunun sürekli gönderdiği işaret hep aynı yerdedir, ekranı ona göre düzeltirsiniz."
+ },
+ "dalgalar-6g": {
+  "ekran": "Yazın 6 metre birden açılır. Gökte oluşan yoğun E bulutları dalgayı 2.000 kilometreye taşır.",
+  "okunan": "Yazın altı metre birden açılır. Gökte oluşan yoğun e bulutları dalgayı iki bin kilometreye taşır."
+ },
+ "dalgalar-6n": {
+  "ekran": "Bulutlar dağılınca 6 metre susar. Dalga uzaya kaçar, yalnızca yakın çevre duyar.",
+  "okunan": "Bulutlar dağılınca altı metre susar. Dalga uzaya kaçar, yalnızca yakın çevre duyar."
+ },
+ "yansima-meteor": {
+  "ekran": "Göktaşı yanarken arkasında iyonlu bir iz bırakır. Sinyal bu ize çarpar, kısacık bir an uzağa iner. Bu kısa ana dijital MSK144 modu yetişir.",
+  "okunan": "Göktaşı yanarken arkasında iyonlu bir iz bırakır. Sinyal bu ize çarpar, kısacık bir an uzağa iner. Bu kısa ana dijital em es ka yüz kırk dört modu yetişir."
+ },
+ "yansima-ucak": {
+  "ekran": "Sinyal yüksekten geçen uçağın gövdesine çarpar. Uçak geçene kadar, birkaç dakika konuşabilirsiniz.",
+  "okunan": "Sinyal yüksekten geçen uçağın gövdesine çarpar. Uçak geçene kadar, birkaç dakika konuşabilirsiniz."
+ },
+ "yansima-yagmur": {
+  "ekran": "Sinyal fırtına bulutundaki yağmur damlalarına çarpıp dağılır. Damlalar hareket ettiği için ses hırıltılı gelir.",
+  "okunan": "Sinyal fırtına bulutundaki yağmur damlalarına çarpıp dağılır. Damlalar hareket ettiği için ses hırıltılı gelir."
+ },
+ "tanis-01": {
+  "ekran": "Telsizde arada operatör ve internet yoktur. Sizin anteniniz konuşur, karşı anten duyar.",
+  "okunan": "Telsizde arada operatör ve internet yoktur. Sizin anteniniz konuşur, karşı anten duyar."
+ },
+ "tanis-02": {
+  "ekran": "El telsiziyle çevrenize, röleyle şehre, iyi bir antenle dünyanın öbür ucuna ulaşırsınız.",
+  "okunan": "El telsiziyle çevrenize, röleyle şehre, iyi bir antenle dünyanın öbür ucuna ulaşırsınız."
+ },
+ "tanis-03": {
+  "ekran": "Amatör, acemi demek değildir. Bu işi para için değil, merakla yapan demektir. Kimi yarışır, kimi kendi antenini yapar, kimi uydudan görüşür.",
+  "okunan": "Amatör, acemi demek değildir. Bu işi para için değil, merakla yapan demektir. Kimi yarışır, kimi kendi antenini yapar, kimi uydudan görüşür."
+ },
+ "tanis-04": {
+  "ekran": "Buradaki telsizi açın, sağa sola çevirin. Hışırtının içinde üç sinyal gizli, üstüne gelince netleşir.",
+  "okunan": "Buradaki telsizi açın, sağa sola çevirin. Hışırtının içinde üç sinyal gizli, üstüne gelince netleşir."
+ },
+ "tanis-05": {
+  "ekran": "Yayın yapmak için belge gerekir. 12 yaşını dolduran sınava girebilir.",
+  "okunan": "Yayın yapmak için belge gerekir. On iki yaşını dolduran sınava girebilir."
+ },
+ "cq-p1": {
+  "ekran": "Bu frekans kullanılıyor mu?",
+  "okunan": "Bu frekans kullanılıyor mu?"
+ },
+ "cq-p1b": {
+  "ekran": "Burası",
+  "okunan": "Burası."
+ },
+ "cq-p2": {
+  "ekran": "CQ CQ CQ, burası",
+  "okunan": "Si kyu, si kyu, si kyu. Burası."
+ },
+ "cq-p3": {
+  "ekran": "Dinliyorum.",
+  "okunan": "Dinliyorum."
+ },
+ "cq-p4": {
+  "ekran": "Burası Tango Alfa İki Sierra Alfa. Raporunuz 59. Buyurun.",
+  "okunan": "Burası Tango Alfa İki Siyera Alfa. Raporunuz beş dokuz. Buyurun."
+ },
+ "cq-p5": {
+  "ekran": "Tango Alfa İki Sierra Alfa, burası",
+  "okunan": "Tango Alfa İki Siyera Alfa. Burası."
+ },
+ "cq-p6": {
+  "ekran": "Teşekkürler. Sizin raporunuz da 59.",
+  "okunan": "Teşekkürler. Sizin raporunuz da beş dokuz."
+ },
+ "cq-p7": {
+  "ekran": "Raporu aldım, teşekkürler. İyi günler, 73.",
+  "okunan": "Raporu aldım, teşekkürler. İyi günler, yetmiş üç."
+ },
+ "cq-p8": {
+  "ekran": "Size de iyi günler, 73. Burası",
+  "okunan": "Size de iyi günler, yetmiş üç. Burası."
+ },
+ "cq-s1": {
+  "ekran": "Telsizi açtınız, 40 metredesiniz. İlk iş ne?",
+  "okunan": "Telsizi açtınız, kırk metredesiniz. İlk iş ne?"
+ },
+ "cq-s2": {
+  "ekran": "Ses yok, yalnız hışırtı var. Şimdi ne dersiniz?",
+  "okunan": "Ses yok, yalnız hışırtı var. Şimdi ne dersiniz?"
+ },
+ "cq-s3": {
+  "ekran": "Kimse cevap vermedi, frekans boş. Çağrınızı yapın.",
+  "okunan": "Kimse cevap vermedi, frekans boş. Çağrınızı yapın."
+ },
+ "cq-s4": {
+  "ekran": "Bir istasyon sizi duydu ve 59 verdi. Siz de onu çok net duyuyorsunuz.",
+  "okunan": "Bir istasyon sizi duydu ve beş dokuz verdi. Siz de onu çok net duyuyorsunuz."
+ },
+ "cq-s5": {
+  "ekran": "Karşı taraf vedalaşıyor. Görüşmeyi nasıl kapatırsınız?",
+  "okunan": "Karşı taraf vedalaşıyor. Görüşmeyi nasıl kapatırsınız?"
+ },
+ "cq-s6": {
+  "ekran": "Görüşme bitti. Son iş ne?",
+  "okunan": "Görüşme bitti. Son iş ne?"
+ },
+ "cq-son": {
+  "ekran": "Tebrikler, ilk görüşmenizi yaptınız. Kayıt defterinize yazıldı, kartınız sizi bekliyor.",
+  "okunan": "Tebrikler, ilk görüşmenizi yaptınız. Kayıt defterinize yazıldı, kartınız sizi bekliyor."
+ },
+ "cq-y01": {
+  "ekran": "Olmaz. Birinin görüşmesinin üstüne binebilirsiniz.",
+  "okunan": "Olmaz. Birinin görüşmesinin üstüne binebilirsiniz."
+ },
+ "cq-y02": {
+  "ekran": "Olmaz. Güç, dolu frekansı boşaltmaz. Önce dinleyin.",
+  "okunan": "Olmaz. Güç, dolu frekansı boşaltmaz. Önce dinleyin."
+ },
+ "cq-y03": {
+  "ekran": "Cevap gelmez. Kim olduğunuz da ne istediğiniz de belli değil.",
+  "okunan": "Cevap gelmez. Kim olduğunuz da ne istediğiniz de belli değil."
+ },
+ "cq-y04": {
+  "ekran": "Böyle olmaz. Frekans kimsenin değildir, önce boş mu diye sorulur.",
+  "okunan": "Böyle olmaz. Frekans kimsenin değildir, önce boş mu diye sorulur."
+ },
+ "cq-y05": {
+  "ekran": "Kimse dönmez. Çağrı işaretinizi söylemediniz.",
+  "okunan": "Kimse dönmez. Çağrı işaretinizi söylemediniz."
+ },
+ "cq-y06": {
+  "ekran": "Bu, tek bir istasyonu aramaktır. CQ ise herkese seslenir.",
+  "okunan": "Bu, tek bir istasyonu aramaktır. Si kyu ise herkese seslenir."
+ },
+ "cq-y07": {
+  "ekran": "599 morsta verilir. Konuşurken iki rakam yeter.",
+  "okunan": "Beş dokuz dokuz morsta verilir. Konuşurken iki rakam yeter."
+ },
+ "cq-y08": {
+  "ekran": "Eksik kaldı. İki taraf da rapor vermeden görüşme sayılmaz.",
+  "okunan": "Eksik kaldı. İki taraf da rapor vermeden görüşme sayılmaz."
+ },
+ "cq-y09": {
+  "ekran": "88 “sevgiler” demektir. Daha çok YL istasyonlarla ve yakınlar arasında söylenir. Herkese 73 denir.",
+  "okunan": "Seksen sekiz, sevgiler demektir. Daha çok vay el istasyonlarla ve yakınlar arasında söylenir. Herkese yetmiş üç denir."
+ },
+ "cq-y10": {
+  "ekran": "Ayıp olur. 73 deyip çağrınızla bitirin.",
+  "okunan": "Ayıp olur. yetmiş üç deyip çağrınızla bitirin."
+ },
+ "cq-y11": {
+  "ekran": "Önce yazın. Loga yazılmayan görüşme unutulur.",
+  "okunan": "Önce yazın. Loga yazılmayan görüşme unutulur."
+ },
+ "cq-y12": {
+  "ekran": "Önce log. Kart, defterdeki bilgilerle doldurulur.",
+  "okunan": "Önce log. Kart, defterdeki bilgilerle doldurulur."
+ },
+ "boy-01": {
+  "ekran": "Dipol iki eşit telden oluşur. Frekans büyüdükçe tel kısalır.",
+  "okunan": "Dipol iki eşit telden oluşur. Frekans büyüdükçe tel kısalır."
+ },
+ "boy-02": {
+  "ekran": "Hesabı kolaydır: 143 sayısını megahertz cinsinden frekansa bölün. Uçtan uca kaç metre olduğunu bulursunuz.",
+  "okunan": "Hesabı kolaydır: yüz kırk üç sayısını megahertz cinsinden frekansa bölün. Uçtan uca kaç metre olduğunu bulursunuz."
+ },
+ "boy-03": {
+  "ekran": "Telleri hesaptan biraz uzun kesin. Kısaltmak kolaydır, uzatmak zordur.",
+  "okunan": "Telleri hesaptan biraz uzun kesin. Kısaltmak kolaydır, uzatmak zordur."
+ },
+ "boy-04": {
+  "ekran": "SWR en düşük değerini hedefin altında veriyorsa tel uzundur. İki uçtan eşit kısaltın.",
+  "okunan": "Severe en düşük değerini hedefin altında veriyorsa tel uzundur. İki uçtan eşit kısaltın."
+ },
+ "tanitim-1": {
+  "ekran": "Bu telsizin arkasında internet yok, operatör yok.",
+  "okunan": "Bu telsizin arkasında internet yok, operatör yok."
+ },
+ "tanitim-2": {
+  "ekran": "Yalnız bir anten, bir de gökyüzü var.",
+  "okunan": "Yalnız bir anten, bir de gökyüzü var."
+ },
+ "tanitim-3": {
+  "ekran": "Biri çağırır, hiç tanımadığı biri cevap verir.",
+  "okunan": "Biri çağırır, hiç tanımadığı biri cevap verir."
+ },
+ "tanitim-5": {
+  "ekran": "Ben TA2AI. Frekansta görüşmek üzere, 73.",
+  "okunan": "Ben Tango Alfa İki Alfa İndia. Frekansta görüşmek üzere, yetmiş üç."
+ },
+ "tanitim-4a": {
+  "ekran": "Bu kanalda amatör telsizciliği izleyerek öğreneceksiniz.",
+  "okunan": "Bu kanalda, amatör telsizciliği, izleyerek öğreneceksiniz."
+ },
+ "tanitim-4b": {
+  "ekran": "Kısa kısa, çizimlerle.",
+  "okunan": "Kısa kısa, çizimlerle."
+ },
+ "tanitim-4c": {
+  "ekran": "Bu kanalda amatör telsizcilik var. İzleyerek öğreneceksiniz.",
+  "okunan": "Bu kanalda amatör telsizcilik var. İzleyerek öğreneceksiniz."
+ },
+ "yansima-ay": {
+  "ekran": "Sinyal Ay’a çarpar ve geri döner. Gidiş dönüş iki buçuk saniye sürer. Ay’ı aynı anda gören iki istasyon konuşabilir.",
+  "okunan": "Sinyal Aya çarpar ve geri döner. Gidiş dönüş iki buçuk saniye sürer. Ayı aynı anda gören iki istasyon konuşabilir."
+ },
+ "itel-2": {
+  "ekran": "İlk telsiz çoğu zaman el telsizidir. 2 metre ve 70 santimde çalışır, röleyle bütün şehre ulaşır.",
+  "okunan": "İlk telsiz çoğu zaman el telsizidir. iki metre ve yetmiş santimde çalışır, röleyle bütün şehre ulaşır."
+ },
+ "itel-3": {
+  "ekran": "Araç telsizi daha güçlüdür. Arabada ya da evde, dışarıdaki bir antenle daha uzağa gider.",
+  "okunan": "Araç telsizi daha güçlüdür. Arabada ya da evde, dışarıdaki bir antenle daha uzağa gider."
+ },
+ "itel-4": {
+  "ekran": "Kısa dalga telsizi bütün dünyaya açılır. Evde bir tel anten ve A sınıfı belge ister.",
+  "okunan": "Kısa dalga telsizi bütün dünyaya açılır. Evde bir tel anten ve A sınıfı belge ister."
+ },
+ "itel-5": {
+  "ekran": "İkinci el alırken telsizi çalışır hâlde görün. Hem duysun hem yayın yapsın. Yanınızda bir amatör olsun.",
+  "okunan": "İkinci el alırken telsizi çalışır hâlde görün. Hem duysun hem yayın yapsın. Yanınızda bir amatör olsun."
+ },
+ "kur-1": {
+  "ekran": "Her şey güç kaynağıyla başlar. 100 wattlık bir telsiz için 13,8 volt ve yaklaşık 25 amper gerekir.",
+  "okunan": "Her şey güç kaynağıyla başlar. Yüz vatlık bir telsiz için, on üç virgül sekiz volt ve yaklaşık yirmi beş amper gerekir."
+ },
+ "kur-2": {
+  "ekran": "Telsizi elinizin rahat uzandığı yere koyun. Isınır, arkasında hava alacak boşluk bırakın.",
+  "okunan": "Telsizi elinizin rahat uzandığı yere koyun. Isınır, arkasında hava alacak boşluk bırakın."
+ },
+ "kur-3": {
+  "ekran": "Telsizden sonra SWR metre gelir. Anteniniz iyi mi, ilk buradan görürsünüz.",
+  "okunan": "Telsizden sonra severe metre gelir. Anteniniz iyi mi, ilk buradan görürsünüz."
+ },
+ "kur-4": {
+  "ekran": "Kablo 50 ohm olmalı. Kısa ve kalın kablo gücün daha azını yolda bırakır.",
+  "okunan": "Kablo elli om olmalı. Kısa ve kalın kablo gücün daha azını yolda bırakır."
+ },
+ "kur-5": {
+  "ekran": "Anteni yükseğe ve açığa asın. Elektrik teline, devrilse bile değmeyecek kadar uzak olsun.",
+  "okunan": "Anteni yükseğe ve açığa asın. Elektrik teline, devrilse bile değmeyecek kadar uzak olsun."
+ },
+ "kur-6": {
+  "ekran": "Fırtına gelmeden anten kablosunu telsizden sökün. Yıldırım yakındayken kabloya dokunmayın.",
+  "okunan": "Fırtına gelmeden anten kablosunu telsizden sökün. Yıldırım yakındayken kabloya dokunmayın."
+ },
+ "rgir-1": {
+  "ekran": "Rölenin frekansını yazın. Bu, röleyi duyduğunuz frekanstır: 145,600 megahertz.",
+  "okunan": "Rölenin frekansını yazın. Bu, röleyi duyduğunuz frekanstır: yüz kırk beş altı yüz megahertz."
+ },
+ "rgir-2": {
+  "ekran": "Kaydırmayı eksi 600 kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
+  "okunan": "Kaydırmayı eksi altı yüz kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner."
+ },
+ "rgir-3": {
+  "ekran": "Rölenin tonunu girin. Çoğunda 88,5 hertzdir. Ton yanlışsa röle açılmaz.",
+  "okunan": "Rölenin tonunu girin. Çoğunda seksen sekiz buçuk hertzdir. Ton yanlışsa röle açılmaz."
+ },
+ "rgir-4": {
+  "ekran": "Önce dinleyin. Konuşan yoksa mandala basın, bir an bekleyin, sonra konuşun.",
+  "okunan": "Önce dinleyin. Konuşan yoksa mandala basın, bir an bekleyin, sonra konuşun."
+ },
+ "rgir-5": {
+  "ekran": "Mandala basın ve söyleyin: Burası TA2AI, dinliyorum. Sizi duyan cevap verir.",
+  "okunan": "Mandala basın ve söyleyin: Burası Tango Alfa İki Alfa İndia, dinliyorum. Sizi duyan cevap verir."
+ },
+ "bant-1": {
+  "ekran": "2 metre bandı VHF’dir. Açık arazide, tepeden tepeye daha uzağa gider. Anteni uzundur.",
+  "okunan": "İki metre bandı vehafedir. Açık arazide, tepeden tepeye daha uzağa gider. Anteni uzundur."
+ },
+ "bant-2": {
+  "ekran": "70 santim bandı UHF’dir. Şehirde, binaların arasında daha rahat dolaşır. Anteni kısadır.",
+  "okunan": "Yetmiş santim bandı uhafedir. Şehirde, binaların arasında daha rahat dolaşır. Anteni kısadır."
+ },
+ "bant-3": {
+  "ekran": "Dağın arkasındaysanız sesiniz röleye ulaşmaz. Araya, iki yanı da gören bir yere crossband istasyonu konur.",
+  "okunan": "Dağın arkasındaysanız sesiniz röleye ulaşmaz. Araya, iki yanı da gören bir yere krosbant istasyonu konur."
+ },
+ "rgir-6": {
+  "ekran": "UHF rölede kaydırma eksi 7,6 megahertzdir. 439,400’ü dinler, 431,800’den konuşursunuz.",
+  "okunan": "Uhafe rölede kaydırma eksi yedi virgül altı megahertzdir. dört yüz otuz dokuz dört yüzü dinler, dört yüz otuz bir sekiz yüzden konuşursunuz."
+ },
+ "bant-4": {
+  "ekran": "Siz UHF’den konuşursunuz. Crossband UHF’den duyduğunu aynı anda VHF’ye, yani röleye aktarır.",
+  "okunan": "Siz uhafeden konuşursunuz. Krosbant uhafeden duyduğunu aynı anda vehafeye, yani röleye aktarır."
+ },
+ "bant-5": {
+  "ekran": "Cevap gelirken yol tersine döner. Crossband VHF’den duyduğunu size UHF’den gönderir.",
+  "okunan": "Cevap gelirken yol tersine döner. Krosbant vehafeden duyduğunu size uhafeden gönderir."
+ },
+ "itel-a": {
+  "ekran": "A sınıfı bütün bantlarda konuşur. El, araç ve kısa dalga telsizi, hepsi ona açıktır.",
+  "okunan": "A sınıfı bütün bantlarda konuşur. El, araç ve kısa dalga telsizi, hepsi ona açıktır."
+ },
+ "itel-b": {
+  "ekran": "B sınıfı el ve araç telsizi kullanır. Kısa dalgada yalnız kendi yaptığı 5 wattlık cihazla, 40 ve 10 metrede konuşur.",
+  "okunan": "Be sınıfı el ve araç telsizi kullanır. Kısa dalgada yalnız kendi yaptığı beş vatlık cihazla, kırk ve on metrede konuşur."
+ },
+ "itel-c": {
+  "ekran": "C sınıfı 2 metre ve 70 santimde, en çok 5 wattla konuşur. Çağrı işareti TB ile başlar, TC ile değil.",
+  "okunan": "Ce sınıfı iki metre ve yetmiş santimde, en çok beş vatla konuşur. Çağrı işareti Tango Bravo ile başlar, Tango Çarli ile değil."
+ },
+ "tanitim-v2a": {
+  "ekran": "İnternet yok. Telefon da çekmiyor. Telsiz yine konuşur. Peki nasıl?",
+  "okunan": "İnternet yok. Telefon da çekmiyor. Telsiz yine konuşur. Peki nasıl?"
+ },
+ "tanitim-v2b": {
+  "ekran": "Konuşunca sesiniz radyo dalgasına dönüşür. Anten bu dalgayı havaya yayar.",
+  "okunan": "Konuşunca sesiniz radyo dalgasına dönüşür. Anten bu dalgayı havaya yayar."
+ },
+ "tanitim-v2c": {
+  "ekran": "Karşıdaki anten dalgayı yakalar. Telsiz onu yeniden sese çevirir.",
+  "okunan": "Karşıdaki anten dalgayı yakalar. Telsiz onu yeniden sese çevirir."
+ },
+ "tanitim-v3a": {
+  "ekran": "Telsizle ne kadar uzağa ulaşırsınız?",
+  "okunan": "Telsizle ne kadar uzağa ulaşırsınız?"
+ },
+ "tanitim-v3b": {
+  "ekran": "Elinizdeki telsizle yakın çevreniz. Birkaç kilometre.",
+  "okunan": "Elinizdeki telsizle yakın çevreniz. Birkaç kilometre."
+ },
+ "tanitim-v3c": {
+  "ekran": "Araya röle girerse bütün şehir. Röle tepededir. Sizi duyar, yeniden yayar.",
+  "okunan": "Araya röle girerse bütün şehir. Röle tepededir. Sizi duyar, yeniden yayar."
+ },
+ "tanitim-v3d": {
+  "ekran": "Kısa dalgada bütün dünya. Dalga gökten seker, kıtaları aşar.",
+  "okunan": "Kısa dalgada bütün dünya. Dalga gökten seker, kıtaları aşar."
+ },
+ "tanitim-v4a": {
+  "ekran": "Neden amatör diyoruz? Acemi olduğumuz için mi?",
+  "okunan": "Neden amatör diyoruz? Acemi olduğumuz için mi?"
+ },
+ "tanitim-v4b": {
+  "ekran": "Siz olsanız hangisini yapardınız?",
+  "okunan": "Siz olsanız hangisini yapardınız?"
+ },
+ "tanitim-v5a": {
+  "ekran": "Bu hışırtının içinde üç sinyal gizli. Bulabilir misiniz?",
+  "okunan": "Bu hışırtının içinde üç sinyal gizli. Bulabilir misiniz?"
+ },
+ "tanitim-v5b": {
+  "ekran": "Bu mors. Kısa ve uzun sesler.",
+  "okunan": "Bu mors. Kısa ve uzun sesler."
+ },
+ "tanitim-v5c": {
+  "ekran": "Bu FT8. Bilgisayarlar konuşuyor.",
+  "okunan": "Bu ef ti sekiz. Bilgisayarlar konuşuyor."
+ },
+ "tanitim-v5d": {
+  "ekran": "Bu da insan sesi. Mikrofona konuşuyor.",
+  "okunan": "Bu da insan sesi. Mikrofona konuşuyor."
+ },
+ "tanitim-v5e": {
+  "ekran": "Üçü de 40 metre bandında. Sitemizde telsizi siz çevirin.",
+  "okunan": "Üçü de kırk metre bandında. Sitemizde telsizi siz çevirin."
+ },
+ "tanitim-v6a": {
+  "ekran": "Görüşme bitti. Şimdi deftere yazılır. Bu deftere log denir.",
+  "okunan": "Görüşme bitti. Şimdi deftere yazılır. Bu deftere log denir."
+ },
+ "tanitim-v6b": {
+  "ekran": "Çağrı işaretini, saati, frekansı, modu ve raporu yazın.",
+  "okunan": "Çağrı işaretini, saati, frekansı, modu ve raporu yazın."
+ },
+ "tanitim-v6c": {
+  "ekran": "Türkiye saatinden üç saat çıkarın, UTC’yi bulursunuz.",
+  "okunan": "Türkiye saatinden üç saat çıkarın, yu ti si saatini bulursunuz."
+ },
+ "tanitim-v7a": {
+  "ekran": "Amatör telsizci nasıl olunur? Üç adımda anlatalım.",
+  "okunan": "Amatör telsizci nasıl olunur? Üç adımda anlatalım."
+ },
+ "tanitim-v7b": {
+  "ekran": "Sınavı kazanınca belge ve çağrı işareti alırsınız.",
+  "okunan": "Sınavı kazanınca belge ve çağrı işareti alırsınız."
+ },
+ "tanitim-v7c": {
+  "ekran": "Sonra telsizinizi kurar, ilk çağrınızı yaparsınız.",
+  "okunan": "Sonra telsizinizi kurar, ilk çağrınızı yaparsınız."
+ },
+ "tanitim-v13a": {
+  "ekran": "Amatör telsizcilik sınavına kimler girebilir?",
+  "okunan": "Amatör telsizcilik sınavına kimler girebilir?"
+ },
+ "tanitim-v13b": {
+  "ekran": "Sizin evden ilk kim girerdi?",
+  "okunan": "Sizin evden ilk kim girerdi?"
+ },
+ "tanitim-v14a": {
+  "ekran": "Sınavdan kaç puan almak gerekir?",
+  "okunan": "Sınavdan kaç puan almak gerekir?"
+ },
+ "tanitim-v14b": {
+  "ekran": "Siz hangi sınıfı istersiniz?",
+  "okunan": "Siz hangi sınıfı istersiniz?"
+ },
+ "tanitim-v15a": {
+  "ekran": "Sınava nasıl başvurulur?",
+  "okunan": "Sınava nasıl başvurulur?"
+ },
+ "tanitim-v15b": {
+  "ekran": "Bağlantısı sitemizde.",
+  "okunan": "Bağlantısı sitemizde."
+ },
+ "tanitim-v16a": {
+  "ekran": "Sınav ücreti ne zaman yatırılır?",
+  "okunan": "Sınav ücreti ne zaman yatırılır?"
+ },
+ "tanitim-v16b": {
+  "ekran": "Ücretin güncelini Kıyı Emniyeti’nin sitesinde bulursunuz.",
+  "okunan": "Ücretin güncelini Kıyı Emniyeti’nin sitesinde bulursunuz."
+ },
+ "tanitim-v17a": {
+  "ekran": "Sınav nasıl yapılır?",
+  "okunan": "Sınav nasıl yapılır?"
+ },
+ "tanitim-v17b": {
+  "ekran": "Alıştırma soruları sitemizde.",
+  "okunan": "Alıştırma soruları sitemizde."
+ },
+ "tanitim-v18a": {
+  "ekran": "Bu üç soruyu bilir misiniz?",
+  "okunan": "Bu üç soruyu bilir misiniz?"
+ },
+ "tanitim-v18b": {
+  "ekran": "QRZ ne demek?",
+  "okunan": "Kyu ar zet ne demek?"
+ },
+ "tanitim-v18c": {
+  "ekran": "Beni kim çağırıyor, demektir.",
+  "okunan": "Beni kim çağırıyor, demektir."
+ },
+ "tanitim-v18d": {
+  "ekran": "SWR hangisi olamaz?",
+  "okunan": "Severe hangisi olamaz?"
+ },
+ "tanitim-v18e": {
+  "ekran": "Sıfır olamaz. En iyisi birdir.",
+  "okunan": "Sıfır olamaz. En iyisi birdir."
+ },
+ "tanitim-v18f": {
+  "ekran": "VK hangi ülkenin çağrı işaretidir?",
+  "okunan": "Vi key hangi ülkenin çağrı işaretidir?"
+ },
+ "tanitim-v18g": {
+  "ekran": "Doğru cevap Avustralya.",
+  "okunan": "Doğru cevap Avustralya."
+ },
+ "tanitim-v18h": {
+  "ekran": "Kaçını bildiniz? Yorumlara yazın.",
+  "okunan": "Kaçını bildiniz? Yorumlara yazın."
+ },
+ "tanitim-v19a": {
+  "ekran": "A sınıfı ne yapabilir?",
+  "okunan": "A sınıfı ne yapabilir?"
+ },
+ "tanitim-v19b": {
+  "ekran": "Çağrı işareti TA ile başlar.",
+  "okunan": "Çağrı işareti Tango Alfa ile başlar."
+ },
+ "tanitim-v20a": {
+  "ekran": "Peki, B sınıfı neler yapabilir?",
+  "okunan": "Peki, be sınıfı neler yapabilir?"
+ },
+ "tanitim-v20b": {
+  "ekran": "Çağrı işareti TB ile başlar.",
+  "okunan": "Çağrı işareti Tango Bravo ile başlar."
+ },
+ "tanitim-v21a": {
+  "ekran": "B sınıfı kısa dalgada konuşabilir mi?",
+  "okunan": "Be sınıfı kısa dalgada konuşabilir mi?"
+ },
+ "tanitim-v21b": {
+  "ekran": "Siz kendi cihazınızı yapar mıydınız?",
+  "okunan": "Siz kendi cihazınızı yapar mıydınız?"
+ },
+ "tanitim-v22a": {
+  "ekran": "C sınıfı ne yapabilir?",
+  "okunan": "Ce sınıfı ne yapabilir?"
+ },
+ "tanitim-v22b": {
+  "ekran": "Çağrı işareti TB ile başlar. TC etkinlik işaretidir.",
+  "okunan": "Çağrı işareti Tango Bravo ile başlar. Tango Çarli etkinlik işaretidir."
+ },
+ "tanitim-v23a": {
+  "ekran": "B ve C sınıfı bütün bantlarda konuşabilir mi?",
+  "okunan": "Be ve Ce sınıfı bütün bantlarda konuşabilir mi?"
+ },
+ "tanitim-v23b": {
+  "ekran": "Yakınınızdaki derneğe sorun.",
+  "okunan": "Yakınınızdaki derneğe sorun."
+ },
+ "tanitim-v21c": {
+  "ekran": "Evet, telsizini kendisi yaparsa.",
+  "okunan": "Evet, telsizini kendisi yaparsa."
+ },
+ "tanitim-v21d": {
+  "ekran": "Parçaları lehimler, bobini sarar, kutusuna yerleştirir.",
+  "okunan": "Parçaları lehimler, bobini sarar, kutusuna yerleştirir."
+ },
+ "tanitim-v21e": {
+  "ekran": "Gücü en çok 5 vattır. Buna QRP denir.",
+  "okunan": "Gücü en çok beş vattır. Buna kyu ar pi denir."
+ },
+ "tanitim-v21f": {
+  "ekran": "Bu güçle bile başka ülkelere ulaşabilir.",
+  "okunan": "Bu güçle bile başka ülkelere ulaşabilir."
+ },
+ "tanitim-v22c": {
+  "ekran": "TC ise etkinlik işaretidir, geçici verilir.",
+  "okunan": "Tango Çarli ise etkinlik işaretidir, geçici verilir."
+ },
+ "tanitim-v24a": {
+  "ekran": "Çağrı işareti nasıl seçilir?",
+  "okunan": "Çağrı işareti nasıl seçilir?"
+ },
+ "tanitim-v24b": {
+  "ekran": "Siz hangi harfleri seçerdiniz?",
+  "okunan": "Siz hangi harfleri seçerdiniz?"
+ },
+ "tanitim-v25a": {
+  "ekran": "Telsizde bazı harfler neden karışır?",
+  "okunan": "Telsizde bazı harfler neden karışır?"
+ },
+ "tanitim-v25b": {
+  "ekran": "Çözümü sıradaki videoda.",
+  "okunan": "Çözümü sıradaki videoda."
+ },
+ "tanitim-v26a": {
+  "ekran": "Harfler neden kelimeyle söylenir?",
+  "okunan": "Harfler neden kelimeyle söylenir?"
+ },
+ "tanitim-v26b": {
+  "ekran": "Siz adınızı böyle söyleyebilir misiniz?",
+  "okunan": "Siz adınızı böyle söyleyebilir misiniz?"
+ },
+ "tanitim-v27a": {
+  "ekran": "Telsizde iki alfabe var.",
+  "okunan": "Telsizde iki alfabe var."
+ },
+ "tanitim-v27b": {
+  "ekran": "Siz hangisini kullanıyorsunuz?",
+  "okunan": "Siz hangisini kullanıyorsunuz?"
+ },
+ "yol-01": {
+  "ekran": "Buradan başlayın. Dersler sırayla gider.",
+  "okunan": "Buradan başlayın. Dersler sırayla gider."
+ },
+ "yol-02": {
+  "ekran": "Bir dersi bitirdikçe sinyaliniz biraz daha uzağa ulaşır.",
+  "okunan": "Bir dersi bitirdikçe sinyaliniz biraz daha uzağa ulaşır."
+ },
+ "kim-01": {
+  "ekran": "YL, kadın operatör demektir. Yaşı kaç olursa olsun.",
+  "okunan": "Vay el, kadın operatör demektir. Yaşı kaç olursa olsun."
+ },
+ "kim-02": {
+  "ekran": "OM, erkek operatör demektir. Onun da yaşı sorulmaz.",
+  "okunan": "O em, erkek operatör demektir. Onun da yaşı sorulmaz."
+ },
+ "kim-03": {
+  "ekran": "XYL, bir telsizcinin eşidir.",
+  "okunan": "İks vay el, bir telsizcinin eşidir."
+ },
+ "kim-04": {
+  "ekran": "OT, uzun yılların telsizcisidir.",
+  "okunan": "O ti, uzun yılların telsizcisidir."
+ },
+ "kim-05": {
+  "ekran": "73, herkese söylenir: en iyi dileklerimle. 88 daha içtendir: sevgiler, öpücükler.",
+  "okunan": "Yetmiş üç, herkese söylenir: en iyi dileklerimle. Seksen sekiz daha içtendir: sevgiler, öpücükler."
+ },
+ "ilkay-1": {
+  "ekran": "İlk hafta yalnız dinleyin. Yakındaki rölede kim, nasıl konuşuyor, duyun.",
+  "okunan": "İlk hafta yalnız dinleyin. Yakındaki rölede kim, nasıl konuşuyor, duyun."
+ },
+ "ilkay-2": {
+  "ekran": "Heyecanlanmak olağandır. Ne diyeceğinizi yazın, kâğıttan okuyun.",
+  "okunan": "Heyecanlanmak olağandır. Ne diyeceğinizi yazın, kâğıttan okuyun."
+ },
+ "ilkay-3": {
+  "ekran": "İkinci hafta röleye girin. Çağrı işaretinizi söyleyin, dinliyorum deyin.",
+  "okunan": "İkinci hafta röleye girin. Çağrı işaretinizi söyleyin, dinliyorum deyin."
+ },
+ "ilkay-4": {
+  "ekran": "Üçüncü hafta her görüşmeyi deftere yazın, internette sayfanızı açın.",
+  "okunan": "Üçüncü hafta her görüşmeyi deftere yazın, internette sayfanızı açın."
+ },
+ "ilkay-5": {
+  "ekran": "Dördüncü hafta bir derneğe uğrayın. Amatör telsizcilik birlikte öğrenilir.",
+  "okunan": "Dördüncü hafta bir derneğe uğrayın. Amatör telsizcilik birlikte öğrenilir."
+ },
+ "ilkay-6": {
+  "ekran": "Otuzuncu gün artık siz çağırın: CQ CQ.",
+  "okunan": "Otuzuncu gün artık siz çağırın: Si kyu, si kyu."
+ },
+ "apart-1": {
+  "ekran": "Önce pencereyi deneyin. Beton ve demir sinyali keser, telsizi dışa yaklaştırın.",
+  "okunan": "Önce pencereyi deneyin. Beton ve demir sinyali keser, telsizi dışa yaklaştırın."
+ },
+ "apart-2": {
+  "ekran": "Balkona küçük bir 2 metre ve 70 santim anteni koyun. Yakındaki röle için çoğu zaman yeter.",
+  "okunan": "Balkona küçük bir iki metre ve yetmiş santim anteni koyun. Yakındaki röle için çoğu zaman yeter."
+ },
+ "apart-3": {
+  "ekran": "Kısa dalga için korkuluğa kısa bir çubuk anten bağlayın. Karşı ağırlık teli de ister.",
+  "okunan": "Kısa dalga için korkuluğa kısa bir çubuk anten bağlayın. Karşı ağırlık teli de ister."
+ },
+ "apart-4": {
+  "ekran": "Halka anten balkona sığar. Yayındayken dokunmayın, üstünde yüksek gerilim olur.",
+  "okunan": "Halka anten balkona sığar. Yayındayken dokunmayın, üstünde yüksek gerilim olur."
+ },
+ "apart-5": {
+  "ekran": "Çatı ortak yerdir. Anten için kat maliklerinin beşte dördünden yazılı izin gerekir.",
+  "okunan": "Çatı ortak yerdir. Anten için kat maliklerinin beşte dördünden yazılı izin gerekir."
+ },
+ "apart-6": {
+  "ekran": "Evde olmuyorsa dışarı çıkın. Açık ve yüksek bir yerde küçük anten de uzağa ulaşır.",
+  "okunan": "Evde olmuyorsa dışarı çıkın. Açık ve yüksek bir yerde küçük anten de uzağa ulaşır."
+ },
+ "bdur-0i": {
+  "ekran": "80 ve 40 metre iyi. Çağrı yapın, uzaktan cevap gelebilir.",
+  "okunan": "Seksen ve kırk metre iyi. Çağrı yapın, uzaktan cevap gelebilir."
+ },
+ "bdur-0o": {
+  "ekran": "80 ve 40 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "okunan": "Seksen ve kırk metre orta. Güçlü istasyonlar duyulur, sabırlı olun."
+ },
+ "bdur-0z": {
+  "ekran": "80 ve 40 metre zayıf. Başka bir banda bakın.",
+  "okunan": "Seksen ve kırk metre zayıf. Başka bir banda bakın."
+ },
+ "bdur-1i": {
+  "ekran": "30 ve 20 metre iyi. Çağrı yapın, uzaktan cevap gelebilir.",
+  "okunan": "Otuz ve yirmi metre iyi. Çağrı yapın, uzaktan cevap gelebilir."
+ },
+ "bdur-1o": {
+  "ekran": "30 ve 20 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "okunan": "Otuz ve yirmi metre orta. Güçlü istasyonlar duyulur, sabırlı olun."
+ },
+ "bdur-1z": {
+  "ekran": "30 ve 20 metre zayıf. Başka bir banda bakın.",
+  "okunan": "Otuz ve yirmi metre zayıf. Başka bir banda bakın."
+ },
+ "bdur-2i": {
+  "ekran": "17 ve 15 metre iyi. Çağrı yapın, uzaktan cevap gelebilir.",
+  "okunan": "On yedi ve on beş metre iyi. Çağrı yapın, uzaktan cevap gelebilir."
+ },
+ "bdur-2o": {
+  "ekran": "17 ve 15 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "okunan": "On yedi ve on beş metre orta. Güçlü istasyonlar duyulur, sabırlı olun."
+ },
+ "bdur-2z": {
+  "ekran": "17 ve 15 metre zayıf. Başka bir banda bakın.",
+  "okunan": "On yedi ve on beş metre zayıf. Başka bir banda bakın."
+ },
+ "bdur-3i": {
+  "ekran": "12 ve 10 metre iyi. Çağrı yapın, uzaktan cevap gelebilir.",
+  "okunan": "On iki ve on metre iyi. Çağrı yapın, uzaktan cevap gelebilir."
+ },
+ "bdur-3o": {
+  "ekran": "12 ve 10 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "okunan": "On iki ve on metre orta. Güçlü istasyonlar duyulur, sabırlı olun."
+ },
+ "bdur-3z": {
+  "ekran": "12 ve 10 metre zayıf. Başka bir banda bakın.",
+  "okunan": "On iki ve on metre zayıf. Başka bir banda bakın."
+ },
+ "bdur-aki": {
+  "ekran": "Güneş akısı arttıkça üst bantlar açılır. 100’ün üstü iyidir.",
+  "okunan": "Güneş akısı arttıkça üst bantlar açılır. Yüzün üstü iyidir."
+ },
+ "bdur-leke": {
+  "ekran": "Güneşteki leke çoğaldıkça 10 metre ve 15 metre canlanır.",
+  "okunan": "Güneşteki leke çoğaldıkça on metre ve on beş metre canlanır."
+ },
+ "bdur-k": {
+  "ekran": "K sayısı, Dünya’nın manyetik havasıdır. 3’ün altı sakin, 5 ve üstü fırtınadır.",
+  "okunan": "Ka sayısı, Dünya’nın manyetik havasıdır. Üçün altı sakin, beş ve üstü fırtınadır."
+ },
+ "bdur-son": {
+  "ekran": "Bu bir tahmindir. En doğrusu telsizi açıp dinlemektir.",
+  "okunan": "Bu bir tahmindir. En doğrusu telsizi açıp dinlemektir."
+ },
+ "swl-1": {
+  "ekran": "SWL, kısa dalga dinleyicisi demektir. Yayın yapmaz, yalnız dinler.",
+  "okunan": "Se ve le, kısa dalga dinleyicisi demektir. Yayın yapmaz, yalnız dinler."
+ },
+ "swl-2": {
+  "ekran": "Dinlemek için sınav gerekmez. SSB alan bir radyo ve birkaç metre tel yeter.",
+  "okunan": "Dinlemek için sınav gerekmez. Es es bi alan bir radyo ve birkaç metre tel yeter."
+ },
+ "swl-3": {
+  "ekran": "Radyonuz yoksa internetten dinleyin. Dünyanın her yerinde herkese açık alıcılar var.",
+  "okunan": "Radyonuz yoksa internetten dinleyin. Dünyanın her yerinde herkese açık alıcılar var."
+ },
+ "swl-4": {
+  "ekran": "Duyduğunuzu deftere yazın: saat, frekans, çağrı işaretleri ve sinyal.",
+  "okunan": "Duyduğunuzu deftere yazın: saat, frekans, çağrı işaretleri ve sinyal."
+ },
+ "swl-5": {
+  "ekran": "Duyduğunuz istasyona dinleme raporu yollayın. Karşılığında QSL kartı gelebilir.",
+  "okunan": "Duyduğunuz istasyona dinleme raporu yollayın. Karşılığında kyu es el kartı gelebilir."
+ },
+ "swl-6": {
+  "ekran": "İsterseniz resmî SWL belgesi alın. Ücretsizdir, e-Devlet’ten başvurulur.",
+  "okunan": "İsterseniz resmî se ve le belgesi alın. Ücretsizdir, e devletten başvurulur."
+ },
+ "tus-h1": {
+  "ekran": "Mandal, yani PTT. Basınca konuşursunuz, bırakınca dinlersiniz. Bastıktan sonra bir an bekleyin.",
+  "okunan": "Mandal, yani pe te te. Basınca konuşursunuz, bırakınca dinlersiniz. Bastıktan sonra bir an bekleyin."
+ },
+ "tus-h2": {
+  "ekran": "Ses düğmesi. Yalnız sizin duyduğunuz sesi açar, karşı tarafı etkilemez.",
+  "okunan": "Ses düğmesi. Yalnız sizin duyduğunuz sesi açar, karşı tarafı etkilemez."
+ },
+ "tus-h3": {
+  "ekran": "Squelch, boştaki hışırtıyı keser. Fazla yükseltirseniz zayıf istasyonu da susturur.",
+  "okunan": "Skuelç, boştaki hışırtıyı keser. Fazla yükseltirseniz zayıf istasyonu da susturur."
+ },
+ "tus-h4": {
+  "ekran": "VFO ve hafıza. VFO’da frekansı siz yazarsınız, sık kullandığınızı hafızaya alırsınız.",
+  "okunan": "Vi ef o ve hafıza. Vi ef oda frekansı siz yazarsınız, sık kullandığınızı hafızaya alırsınız."
+ },
+ "tus-h5": {
+  "ekran": "Ton, rölenin anahtarıdır. Yanlışsa röle sizi duyar ama açılmaz.",
+  "okunan": "Ton, rölenin anahtarıdır. Yanlışsa röle sizi duyar ama açılmaz."
+ },
+ "tus-h6": {
+  "ekran": "Güç düğmesi. Yakın röle için düşük güç yeter, pil de uzun gider.",
+  "okunan": "Güç düğmesi. Yakın röle için düşük güç yeter, pil de uzun gider."
+ },
+ "tus-f1": {
+  "ekran": "Büyük düğme frekansı değiştirir. Ses doğal duyulana kadar yavaşça çevirin.",
+  "okunan": "Büyük düğme frekansı değiştirir. Ses doğal duyulana kadar yavaşça çevirin."
+ },
+ "tus-f2": {
+  "ekran": "Bant düğmesi, bir banttan ötekine geçirir. Anteniniz de o banda uygun olmalı.",
+  "okunan": "Bant düğmesi, bir banttan ötekine geçirir. Anteniniz de o banda uygun olmalı."
+ },
+ "tus-f3": {
+  "ekran": "Mod düğmesi. 40 metrede konuşmak için LSB, 20 metrede USB seçilir.",
+  "okunan": "Mod düğmesi. Kırk metrede konuşmak için el es bi, yirmi metrede u es bi seçilir."
+ },
+ "tus-f4": {
+  "ekran": "RF kazancı, alıcının hassasiyetidir. Bant çok gürültülüyse biraz kısın.",
+  "okunan": "Er ef kazancı, alıcının hassasiyetidir. Bant çok gürültülüyse biraz kısın."
+ },
+ "tus-f5": {
+  "ekran": "NB, Noise Blanker, tık tık eden paraziti siler. NR, Noise Reduction, arkadaki hışırtıyı azaltır.",
+  "okunan": "Ne be, noyz blenkır, tık tık eden paraziti siler. Ne re, noyz ridakşın, arkadaki hışırtıyı azaltır."
+ },
+ "tus-f6": {
+  "ekran": "Split açıkken bir frekansta dinler, başka frekansta çağırırsınız.",
+  "okunan": "İsplit açıkken bir frekansta dinler, başka frekansta çağırırsınız."
+ },
+ "tus-f7": {
+  "ekran": "Tuner, anteni telsize uydurur. Boş bir frekansta, düşük güçle ayarlayın.",
+  "okunan": "Tünır, anteni telsize uydurur. Boş bir frekansta, düşük güçle ayarlayın."
+ },
+ "tus-f8": {
+  "ekran": "Mikrofon kazancı. ALC göstergesi sınırı aşmasın, yoksa sesiniz bozulur.",
+  "okunan": "Mikrofon kazancı. A el ce göstergesi sınırı aşmasın, yoksa sesiniz bozulur."
+ },
+ "qok-1": {
+  "ekran": "Uydu, Dünya’nın üçte birini görür: Brezilya’dan Tayland’a, Norveç’ten Güney Afrika’ya.",
+  "okunan": "Uydu, Dünya’nın üçte birini görür: Brezilya’dan Tayland’a, Norveç’ten Güney Afrika’ya."
+ },
+ "qok-2": {
+  "ekran": "Kenara yaklaştıkça uydu ufka iner. 5 derecenin altında binalar ve tepeler sinyali keser.",
+  "okunan": "Kenara yaklaştıkça uydu ufka iner. Beş derecenin altında binalar ve tepeler sinyali keser."
+ },
+ "qok-3": {
+  "ekran": "Amerika Birleşik Devletleri ve Japonya uyduyu görmez. Onlarla bu uydudan konuşulmaz.",
+  "okunan": "Amerika Birleşik Devletleri ve Japonya uyduyu görmez. Onlarla bu uydudan konuşulmaz."
+ },
+ "qob-1": {
+  "ekran": "Kırmızı yerler işaretçilerindir. Baş, orta ve son: buralarda yayın yapılmaz.",
+  "okunan": "Kırmızı yerler işaretçilerindir. Baş, orta ve son: buralarda yayın yapılmaz."
+ },
+ "qob-2": {
+  "ekran": "Baştaki dar yer yalnız mors içindir.",
+  "okunan": "Baştaki dar yer yalnız mors içindir."
+ },
+ "qob-3": {
+  "ekran": "Dijital modların yeri iki parçadır. İlkinde en çok 500, ikincisinde 2.700 hertz genişlik kullanılır.",
+  "okunan": "Dijital modların yeri iki parçadır. İlkinde en çok beş yüz, ikincisinde iki bin yedi yüz hertz genişlik kullanılır."
+ },
+ "qob-4": {
+  "ekran": "En geniş yer konuşmanındır, SSB kullanılır. Ortadaki işaretçiye yaklaşmayın.",
+  "okunan": "En geniş yer konuşmanındır, es es bi kullanılır. Ortadaki işaretçiye yaklaşmayın."
+ },
+ "qob-5": {
+  "ekran": "Son bölüm karışıktır. Duyurular, contest ve acil durum frekansı buradadır.",
+  "okunan": "Son bölüm karışıktır. Duyurular, contest ve acil durum frekansı buradadır."
+ },
+ "soz-hf": {
+  "ekran": "HF, kısa dalgadır: 3 ile 30 megahertz arası. Dalgası gökyüzünden sekip uzağa gidebilir.",
+  "okunan": "Ha fe, kısa dalgadır. Üç ile otuz megahertz arası. Dalgası gökyüzünden sekip uzağa gidebilir."
+ },
+ "soz-utc": {
+  "ekran": "UTC, bütün dünyanın ortak saatidir. Türkiye saati ondan 3 saat ileridir.",
+  "okunan": "Yu ti si, bütün dünyanın ortak saatidir. Türkiye saati ondan üç saat ileridir."
+ },
+ "soz-pep": {
+  "ekran": "PEP, konuşurken vericinin çıktığı en yüksek güçtür.",
+  "okunan": "Pep, konuşurken vericinin çıktığı en yüksek güçtür."
+ },
+ "soz-iyon": {
+  "ekran": "İyonosfer, yerin 60 kilometreden çok üstündeki katmandır. Kısa dalgayı geri yansıtabilir.",
+  "okunan": "İyonosfer, yerin altmış kilometreden çok üstündeki katmandır. Kısa dalgayı geri yansıtabilir."
+ },
+ "soz-emp": {
+  "ekran": "Empedans, antenin akıma gösterdiği karşı koymadır. Telsiz genelde 50 ohmluk anten bekler.",
+  "okunan": "Empedans, antenin akıma gösterdiği karşı koymadır. Telsiz genelde elli omluk anten bekler."
+ },
+ "soz-kaz": {
+  "ekran": "Kazanç, antenin gücü bir yöne toplama becerisidir. Güç üretmez, dağılanı toplar.",
+  "okunan": "Kazanç, antenin gücü bir yöne toplama becerisidir. Güç üretmez, dağılanı toplar."
+ },
+ "soz-dx": {
+  "ekran": "DX, uzak istasyon demektir. Kısa dalgada genelde başka bir ülke anlaşılır.",
+  "okunan": "Di eks, uzak istasyon demektir. Kısa dalgada genelde başka bir ülke anlaşılır."
+ },
+ "soz-pile": {
+  "ekran": "Pile-up, bir istasyonu çok kişinin aynı anda çağırmasıdır. Önce dinleyin, sonra kısa çağırın.",
+  "okunan": "Paylap, bir istasyonu çok kişinin aynı anda çağırmasıdır. Önce dinleyin, sonra kısa çağırın."
+ },
+ "soz-carpan": {
+  "ekran": "Çarpan, contestte puanı katlayan sayıdır. Her yeni ülke ve bölge onu artırır.",
+  "okunan": "Çarpan, kontestte puanı katlayan sayıdır. Her yeni ülke ve bölge onu artırır."
+ },
+ "soz-dxcc": {
+  "ekran": "DXCC, 100 ayrı ülkeyle görüşüp onaylatanların aldığı ARRL ödülüdür.",
+  "okunan": "Di eks, si si. Yüz ayrı ülkeyle görüşüp onaylatanların aldığı ey ar ar el ödülüdür."
+ },
+ "soz-mhz": {
+  "ekran": "Megahertz, frekansın ölçüsüdür: saniyede bir milyon titreşim.",
+  "okunan": "Megahertz, frekansın ölçüsüdür: saniyede bir milyon titreşim."
+ },
+ "soz-balun": {
+  "ekran": "Balun, kabloyla antenin arasına girer. Akımın kablonun dışından geri dönmesini önler.",
+  "okunan": "Balun, kabloyla antenin arasına girer. Akımın kablonun dışından geri dönmesini önler."
+ },
+ "soz-fon": {
+  "ekran": "Fonetik alfabe, harfleri kelimeyle söylemektir: A için Alfa, B için Bravo.",
+  "okunan": "Fonetik alfabe, harfleri kelimeyle söylemektir: A için Alfa, Be için Bravo."
+ },
+ "soz-con": {
+  "ekran": "Contest, kısa sürede en çok istasyonla görüşme yarışıdır.",
+  "okunan": "Kontest, kısa sürede en çok istasyonla görüşme yarışıdır."
+ },
+ "soz-cross": {
+  "ekran": "Crossband, bir bantta duyduğunu aynı anda öteki bantta yayan istasyondur.",
+  "okunan": "Krosbant, bir bantta duyduğunu aynı anda öteki bantta yayan istasyondur."
+ },
+ "soz-role": {
+  "ekran": "Röle, duyduğu sinyali güçlendirip yeniden yayan istasyondur.",
+  "okunan": "Röle, duyduğu sinyali güçlendirip yeniden yayan istasyondur."
+ },
+ "soz-kay": {
+  "ekran": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır.",
+  "okunan": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır."
+ },
+ "tanitim-swa": {
+  "ekran": "Belgeniz yok mu? Yine de bugün başlayabilirsiniz.",
+  "okunan": "Belgeniz yok mu? Yine de bugün başlayabilirsiniz."
+ },
+ "tanitim-swb": {
+  "ekran": "Siz ilk hangi ülkeyi duymak isterdiniz?",
+  "okunan": "Siz ilk hangi ülkeyi duymak isterdiniz?"
+ },
+ "tanitim-v23c": {
+  "ekran": "Sorumlu operatör yanınızda olmalı.",
+  "okunan": "Sorumlu operatör yanınızda olmalı."
+ },
+ "blg-g": {
+  "ekran": "Çağrı işaretindeki rakam, oturduğunuz bölgeyi söyler. Türkiye’de 10 bölge vardır.",
+  "okunan": "Çağrı işaretindeki rakam, oturduğunuz bölgeyi söyler. Türkiye’de on bölge vardır."
+ },
+ "blg-1": {
+  "ekran": "1. bölge, Trakya’dır. İstanbul’un ve Çanakkale’nin Avrupa yakası da buradadır.",
+  "okunan": "Birinci bölge, Trakya’dır. İstanbul’un ve Çanakkale’nin Avrupa yakası da buradadır."
+ },
+ "blg-2": {
+  "ekran": "2. bölge, Ankara’dan İstanbul’un Asya yakasına uzanır.",
+  "okunan": "İkinci bölge, Ankara’dan İstanbul’un Asya yakasına uzanır."
+ },
+ "blg-3": {
+  "ekran": "3. bölge, İzmir, Manisa, Balıkesir ve Bursa’dır. Çanakkale’nin Asya yakası da buradadır.",
+  "okunan": "Üçüncü bölge, İzmir, Manisa, Balıkesir ve Bursa’dır. Çanakkale’nin Asya yakası da buradadır."
+ },
+ "blg-4": {
+  "ekran": "4. bölge, Antalya, Muğla, Denizli ve çevresidir.",
+  "okunan": "Dördüncü bölge, Antalya, Muğla, Denizli ve çevresidir."
+ },
+ "blg-5": {
+  "ekran": "5. bölge, Konya, Mersin, Adana, Hatay ve çevresidir.",
+  "okunan": "Beşinci bölge, Konya, Mersin, Adana, Hatay ve çevresidir."
+ },
+ "blg-6": {
+  "ekran": "6. bölge, Samsun, Sinop, Çorum, Kastamonu ve çevresidir.",
+  "okunan": "Altıncı bölge, Samsun, Sinop, Çorum, Kastamonu ve çevresidir."
+ },
+ "blg-7": {
+  "ekran": "7. bölge, Trabzon, Ordu, Sivas, Kayseri ve çevresidir.",
+  "okunan": "Yedinci bölge, Trabzon, Ordu, Sivas, Kayseri ve çevresidir."
+ },
+ "blg-8": {
+  "ekran": "8. bölge, Gaziantep, Şanlıurfa, Diyarbakır, Malatya ve çevresidir.",
+  "okunan": "Sekizinci bölge, Gaziantep, Şanlıurfa, Diyarbakır, Malatya ve çevresidir."
+ },
+ "blg-9": {
+  "ekran": "9. bölge, Erzurum, Van, Kars, Rize ve çevresidir.",
+  "okunan": "Dokuzuncu bölge, Erzurum, Van, Kars, Rize ve çevresidir."
+ },
+ "blg-0": {
+  "ekran": "0. bölge, adalarımızdır: Gökçeada, Bozcaada ve ötekiler.",
+  "okunan": "Sıfırıncı bölge, adalarımızdır: Gökçeada, Bozcaada ve ötekiler."
+ },
+ "blg-s": {
+  "ekran": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir: TA2AI/3.",
+  "okunan": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir: Tango Alfa İki Alfa İndia, kesme üç."
+ },
+ "blg-d": {
+  "ekran": "Dünya haritasında Türkiye, CQ bölgesi 20’dedir. Contestte bu numara söylenir.",
+  "okunan": "Dünya haritasında Türkiye, si kyu bölgesi yirmidedir. Kontestte bu numara söylenir."
+ },
+ "tanitim-v7x": {
+  "ekran": "Nasıl amatör telsizci olunur? Bunu, üç adımda anlatalım.",
+  "okunan": "Nasıl amatör telsizci olunur? Bunu, üç adımda anlatalım."
+ },
+ "tanitim-v7y": {
+  "ekran": "Amatör telsizci, nasıl olunur? Üç adımda, anlatalım.",
+  "okunan": "Amatör telsizci, nasıl olunur? Üç adımda, anlatalım."
+ },
+ "tanitim-v7z": {
+  "ekran": "Amatör telsizci olmak için ne yapılır? Üç adımda anlatalım.",
+  "okunan": "Amatör telsizci olmak için ne yapılır? Üç adımda anlatalım."
+ },
+ "tanitim-v13x": {
+  "ekran": "Amatör telsizcilik sınavına, kimler girebilir?",
+  "okunan": "Amatör telsizcilik sınavına, kimler girebilir?"
+ },
+ "tanitim-v13y": {
+  "ekran": "Kimler, amatör telsizcilik sınavına girebilir?",
+  "okunan": "Kimler, amatör telsizcilik sınavına girebilir?"
+ },
+ "tanitim-v13z": {
+  "ekran": "Amatör telsizci olmak için, sınava kimler girebilir?",
+  "okunan": "Amatör telsizci olmak için, sınava kimler girebilir?"
+ },
+ "ek-g": {
+  "ekran": "Çağrı işaretinin sonundaki ek, nereden konuştuğunuzu söyler.",
+  "okunan": "Çağrı işaretinin sonundaki ek, nereden konuştuğunuzu söyler."
+ },
+ "ek-p": {
+  "ekran": "TA2AI/P, “portable” diye söylenir. Taşınabilir istasyon: dağda, kampta, sahilde.",
+  "okunan": "Tango Alfa İki Alfa İndia, portıbıl, diye söylenir. Taşınabilir istasyondur: dağda, kampta, sahilde."
+ },
+ "ek-m": {
+  "ekran": "TA2AI/M, “mobile” diye söylenir. Araçtan konuşuyorsunuz demektir.",
+  "okunan": "Tango Alfa İki Alfa İndia, mobayl, diye söylenir. Araçtan konuşuyorsunuz demektir."
+ },
+ "ek-mm": {
+  "ekran": "TA2AI/MM, “maritime mobile” diye söylenir. Denizde, bir teknedesiniz demektir.",
+  "okunan": "Tango Alfa İki Alfa İndia, meritaym mobayl, diye söylenir. Denizde, bir teknedesiniz demektir."
+ },
+ "ek-am": {
+  "ekran": "TA2AI/AM, “aeronautical mobile” diye söylenir. Uçaktan konuşuyorsunuz demektir.",
+  "okunan": "Tango Alfa İki Alfa İndia, eronotikıl mobayl, diye söylenir. Uçaktan konuşuyorsunuz demektir."
+ },
+ "ek-dl": {
+  "ekran": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da DL/TA2AI olur.",
+  "okunan": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da, Delta Lima, kesme, Tango Alfa İki Alfa İndia olur."
+ },
+ "ek-q": {
+  "ekran": "QRP, düşük güç demektir. Çağrı işaretinin eki değildir, sonuna yazılmaz.",
+  "okunan": "Kyu ar pi, düşük güç demektir. Çağrı işaretinin eki değildir, sonuna yazılmaz."
+ }
+}

@@ -1,0 +1,55 @@
+name: Seslendir
+on:
+  push:
+    branches: [main]
+    paths: ['seslendirme/**', '.github/workflows/seslendir.yml']
+permissions:
+  contents: read
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: { parca: [0, 1, 2] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          mkdir -p cikti
+          set -o pipefail
+          {
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg &&
+            pip install -q "setuptools<81" num2words faster-whisper &&
+            pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "git+https://github.com/resemble-ai/chatterbox.git" &&
+            python seslendirme/uret.py ${{ matrix.parca }} 3
+          } 2>&1 | grep -v "%|" | tail -n 200 | tee cikti/gunluk-${{ matrix.parca }}.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'ses-${{ matrix.parca }}', path: cikti }
+  kaydet:
+    needs: uret
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/c, merge-multiple: true }
+      - run: |
+          mkdir -p sesler
+          cp /tmp/c/*.mp3 sesler/ || true
+          python3 - <<'P'
+          import glob, json, os
+          y = "sesler/liste.json"
+          L = json.load(open(y)) if os.path.exists(y) else {}
+          for f in glob.glob("/tmp/c/liste-*.json"): L.update(json.load(open(f)))
+          json.dump(dict(sorted(L.items())), open(y, "w"), ensure_ascii=False, indent=1)
+          P
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add sesler
+          git diff --cached --quiet || (git commit -m "Uretilen sesler" && git push)

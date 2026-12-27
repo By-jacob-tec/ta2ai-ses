@@ -1,0 +1,4538 @@
+{
+ "alfabe-01": {
+  "iz": "cd8ed582",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Telsizde B'de, P ve T birbirine çok benzer. Parazitte hangisi olduğu anlaşılmaz.",
+  "deneme": 1
+ },
+ "alfabe-02": {
+  "iz": "d41971fb",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "Bu yüzden her harf bir kelime ile söylenir. Yarısı duyulsa bile harf anlaşılır. Bravo, Delta, Papa, Tango.",
+  "deneme": 1
+ },
+ "alfabe-03": {
+  "iz": "01c43490",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "Yabancı istasyonla uluslararası alfabe kullanılır. Türkçe görüşmede milli alfabete kullanılır. Bursa, Denizli, Pazar, Trabzon.",
+  "deneme": 1
+ },
+ "antenler-01": {
+  "iz": "11be2eac",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "Dipol, en basit anten, ortadan beslenen iki eşit tel yanlarına verir, uçlarına neredeyse hiç vermez.",
+  "deneme": 1
+ },
+ "antenler-02": {
+  "iz": "fd9f7bac",
+  "puan": 0.986,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Vertikal, dik durur ve her yöne eşit verir. İyi çalışması için toprak ya da radyal ter ister.",
+  "deneme": 1
+ },
+ "antenler-03": {
+  "iz": "e74209d0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.6,
+  "duyulan": "Yagi, gücü tek yöne toplar. Arkada uzun yansıtıcı, önde kısa yönlendirici vardır. Döndürülerek hedefe çevrilir.",
+  "deneme": 1
+ },
+ "antenler-04": {
+  "iz": "3feecccf",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "Quad loop. Tam dalga boyunda terden kare halka. Her kenarı çeyrek dalgadır. Dipolden biraz daha kazançlıdır.",
+  "deneme": 1
+ },
+ "antenler-05": {
+  "iz": "399ceeb4",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Delt alıp kuadın üçgen hali tek bir yüksek nokta yettiği için kurması kolaydır.",
+  "deneme": 1
+ },
+ "antenler-06": {
+  "iz": "60dc6649",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Elefe-i Yagi, beslenen elemanı uzun bir halka olan Yagi türü, temiz bir desen ve daha az gürültü hedefler.",
+  "deneme": 1
+ },
+ "antenler-07": {
+  "iz": "f0b855e3",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "Ent ve tek ucundan beslenir, uçta empedans dönüştürücü ister. Üst bantlarda deseni yapraklara bölünür.",
+  "deneme": 1
+ },
+ "antenler-mox": {
+  "iz": "1000e344",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Mokson. Uçları içe kıvrılmış iki elemanlı yağgi. Daha az yer kaplaş, arkadan gelen sinyali çok iyi keser.",
+  "deneme": 1
+ },
+ "antenler-moy": {
+  "iz": "526aad81",
+  "puan": 0.962,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 5.8,
+  "duyulan": "Mokson yağgi. 2 metre için mokson, 70 santim için yağgi tek antenle. Hafiftil elde taşınır.",
+  "deneme": 2
+ },
+ "apart-1": {
+  "iz": "ce5b2c05",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Önce pencereyi deneyin. Beton ve demir sinyali keser, telsizi dışa yaklaştırın.",
+  "deneme": 1
+ },
+ "apart-2": {
+  "iz": "0773fdf0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Balkona küçük bir 2 metre ve 70 santim anteni koyun. Yakındaki röle için çoğu zaman yeter.",
+  "deneme": 1
+ },
+ "apart-3": {
+  "iz": "9f0d3b39",
+  "puan": 0.986,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Kısa dalga için korkuluğa kısa bir çubuk anten bağlayın. Karşı ağırlık teri de ister.",
+  "deneme": 1
+ },
+ "apart-4": {
+  "iz": "749c444c",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Halka anten balkona sağır. Yayındayken dokunmayın, üstünde yüksek gerilim olur.",
+  "deneme": 1
+ },
+ "apart-5": {
+  "iz": "e84dfe73",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Çatı ortak yerdir. Anten için katmaliklerinin 5'te 4'ünden yazılı izin gerekir.",
+  "deneme": 1
+ },
+ "apart-6": {
+  "iz": "042aa1b8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Ev de olmuyorsa dışarı çıkın. Açık ve yüksek bir yerde küçük anten de uzağa ulaşır.",
+  "deneme": 1
+ },
+ "bandplani-01": {
+  "iz": "ffd687dd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Band planı her yayın türüne bandın içinde bir yer ayırır, böylece ince sinyallerle geniş sesler birbirini ezmez.",
+  "deneme": 1
+ },
+ "bandplani-02": {
+  "iz": "39ae66cf",
+  "puan": 0.974,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Bandın başı morsundur. Mors sinyali çok incedir. 200 Hz yer yeter.",
+  "deneme": 3
+ },
+ "bandplani-03": {
+  "iz": "ed118731",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Sonra dijital modlar gelir. FT8 gibi dar sinyaller burada toplanır.",
+  "deneme": 1
+ },
+ "bandplani-04": {
+  "iz": "ae8d2fc8",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "Geri kalan geniş bölüm konuşmaya açıktır. SSB 2700 Hz yer kaplar, bu yüzden en çok yeri o ister.",
+  "deneme": 1
+ },
+ "bandplani-05": {
+  "iz": "2d167a42",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "İnce kırmızı çizgi işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir.",
+  "deneme": 1
+ },
+ "bandplani-06": {
+  "iz": "2f4224fa",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 8.8,
+  "duyulan": "1927 Washington. Ülkeler amatörlere 160, 80, 40, 20 ve 10 metreyi ayırdı. Her band, ön çekinin yarısı kadar dalga boyundadır.",
+  "deneme": 1
+ },
+ "bandplani-07": {
+  "iz": "242583c6",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "1947 Atlantic City 20 ile 10 metrenin arasına 15 metre bandı eklendi.",
+  "deneme": 1
+ },
+ "bandplani-08": {
+  "iz": "afbc5eb5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "1979, Cenevre, 30, 17 ve 12 metre açıldı. Bu 3 bantta kontest yapılmaz.",
+  "deneme": 1
+ },
+ "bandplani-09": {
+  "iz": "2e25b3a5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "2015 Cenevre. 60 metrede bütün dünya için çok dar bir yer açıldı. Güç sınırı düşüktür.",
+  "deneme": 1
+ },
+ "bandplani-10": {
+  "iz": "6a2f55bf",
+  "puan": 0.995,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "İTU, Birleşmiş Milletlerin Haberleşme Kuruluşudur. Hangi bandın amatörlere ait olduğuna ülkeler orada birlikte karar verir.",
+  "deneme": 1
+ },
+ "bandplani-11": {
+  "iz": "e8f82b9e",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.9,
+  "duyulan": "IARU amatör telsizcilerin dünya birliğidir. Bandın içini bölümlere ayırır. Bu bir yasa değil, herkesin uyması beklenen bir düzendir.",
+  "deneme": 1
+ },
+ "bandplani-12": {
+  "iz": "c99aac52",
+  "puan": 0.973,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "BTK, Türkiye'de hangi bandın hangi güçle kullanılacağını belirler. Türkiye'den yayın yaparken son söz onumdur.",
+  "deneme": 1
+ },
+ "bant-1": {
+  "iz": "ddb22466",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "2 metre bandı ve hafidir. Açık arazi de tepeden tepeye daha uzağa gider. Anteni uzundur.",
+  "deneme": 1
+ },
+ "bant-2": {
+  "iz": "e31e0c29",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "70 santim bandı uhafetir. Şehirde, binaların arasında daha rahat dolaşır. Anteni kısadır.",
+  "deneme": 1
+ },
+ "bant-3": {
+  "iz": "fa1f78b5",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.1,
+  "duyulan": "Dağın arkasındaysanız sesiniz röleye ulaşmaz. Araya iki yanı da gören bir yere crossband istasyonu konur.",
+  "deneme": 2
+ },
+ "bant-4": {
+  "iz": "897acac7",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Siz UHF'den konuşursunuz. Crossband UHF'den duyduğunu aynı anda VHF'ye yani Röle'ye aktarır.",
+  "deneme": 3
+ },
+ "bant-5": {
+  "iz": "4b64664b",
+  "puan": 0.933,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.2,
+  "duyulan": "Cevap gelirken yol tersine döner. Crossbound ve Hafe'den duyduğunu size o Hafe'den gönderir.",
+  "deneme": 3
+ },
+ "bdur-0i": {
+  "iz": "876829ee",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "80 ve 40 metre iyi. Çağrı yapın, uzattan cevap gelebilir.",
+  "deneme": 1
+ },
+ "bdur-0o": {
+  "iz": "af9b5fbf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "80 ve 40 metre orta, güçlü istasyonlar duyulur, sabırlı olun.",
+  "deneme": 1
+ },
+ "bdur-0z": {
+  "iz": "abd86474",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "80 ve 40 metre zayıf. Başka bir banda bakın.",
+  "deneme": 1
+ },
+ "bdur-1i": {
+  "iz": "b78f6bab",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "30 ve 20 metreyi çağrı yapın uzaktan cevap gelebilir.",
+  "deneme": 1
+ },
+ "bdur-1o": {
+  "iz": "4b5ba82e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "30 ve 20 metre orta, güçlü istasyonlar duyulur, sabırlı olun.",
+  "deneme": 1
+ },
+ "bdur-1z": {
+  "iz": "146259bb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "30 ve 20 metre zayıf. Başka bir banda bakın.",
+  "deneme": 1
+ },
+ "bdur-2i": {
+  "iz": "56b7186c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "17 ve 15 metre iyi. Çağrı yapın, uzaktan cevap gelebilir.",
+  "deneme": 1
+ },
+ "bdur-2o": {
+  "iz": "f6b55ffe",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "17 ve 15 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "deneme": 1
+ },
+ "bdur-2z": {
+  "iz": "5eef8131",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "17 ve 15 metre zayıf. Başka bir banda bakın.",
+  "deneme": 1
+ },
+ "bdur-3i": {
+  "iz": "be6f9942",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.0,
+  "duyulan": "12 ve 10 metreyi, çağrı yapın, uzattan cevap gelebilir.",
+  "deneme": 2
+ },
+ "bdur-3o": {
+  "iz": "9c74584c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "12 ve 10 metre orta. Güçlü istasyonlar duyulur, sabırlı olun.",
+  "deneme": 1
+ },
+ "bdur-3z": {
+  "iz": "703a7343",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "12 ve 10 metre zayıf. Başka bir banda bakın.",
+  "deneme": 1
+ },
+ "bdur-aki": {
+  "iz": "ce653bfe",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Güneş akısı arttıkça üst bantlar açılır, yüzün üstü iyidir.",
+  "deneme": 1
+ },
+ "bdur-k": {
+  "iz": "856cfc6d",
+  "puan": 0.977,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "K sayısı, dünyanın manyetik havasıdır. Üçün altı sakin, beş ve üftü fırtınadır.",
+  "deneme": 1
+ },
+ "bdur-leke": {
+  "iz": "0f7d20f0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Güneşteki leke çoğaldıkça 10 metre ve 15 metre canlanır.",
+  "deneme": 1
+ },
+ "bdur-son": {
+  "iz": "239f7066",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Bu bir tahmindir. En doğrusu telsizi açıp dinlemektir.",
+  "deneme": 1
+ },
+ "belge-01": {
+  "iz": "5d73d3e1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.8,
+  "duyulan": "12 yaşını dolduran sınava başvurabilir. 18 yaşından küçükler belge için ailesinden izin alır. Diploma ya da kurs şartı aranmaz.",
+  "deneme": 1
+ },
+ "belge-02": {
+  "iz": "cf39840b",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "İki ayrı sınav vardır. A-B sınavında 75 puan A sınıfı, 60 puan B sınıfı getirir. C sınavında 60 puan yeter.",
+  "deneme": 1
+ },
+ "belge-03": {
+  "iz": "a465e036",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Kıyı Emniyetinin sitesine E-Devlet şifresiyle girin. Sınıfı ve ili seçin, fotoğrafınızı yükleyin, onayı bekleyin.",
+  "deneme": 1
+ },
+ "belge-04": {
+  "iz": "246dfe06",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Onay gelince elektronik sınavın ücretini 30 gün içinde yatırım. Süre geçerse başvuru iptal olur.",
+  "deneme": 1
+ },
+ "belge-05": {
+  "iz": "72be2726",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Sınav bilgisayar başında yapılır. 50 soru 60 dakika. Yanlışlar doğruları götürmez.",
+  "deneme": 1
+ },
+ "belge-06": {
+  "iz": "9b126371",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Kazanınca belge ücretini yatırın ve e-derletten boştaki bir çağrı işaretini seçin. Rakama oturduğunuz yer belirler.",
+  "deneme": 1
+ },
+ "blg-0": {
+  "iz": "b7c53c5f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Sıfırıncı bölge adalarımızdır Gökçeada, Bozcaada ve ötekiler.",
+  "deneme": 1
+ },
+ "blg-1": {
+  "iz": "496dbcdc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Birinci bölge Trakya'dır. İstanbul'un ve Çanakkale'nin Avrupa yakası da buradadır.",
+  "deneme": 1
+ },
+ "blg-2": {
+  "iz": "469e117d",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "İkinci bölgeye Ankara'dan İstanbul'un Asya yakasına uzanır.",
+  "deneme": 1
+ },
+ "blg-3": {
+  "iz": "f7fe9adc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Üçüncü bölge İzmir, Manisa, Balıkesir ve Bursa'dır. Çanakkale'nin Asya yakası da buradadır.",
+  "deneme": 1
+ },
+ "blg-4": {
+  "iz": "aa46f90d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Dördüncü bölge Antalya, Muğla, Denizli ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-5": {
+  "iz": "90a5f169",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Beşinci bölge Konya, Mersin, Adana, Hatay ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-6": {
+  "iz": "3379493c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Altıncı bölge, Samsun, Sinop, Çorum, Kastamonu ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-7": {
+  "iz": "f1cc8501",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Yedinci bölge Trabzon, Ordu, Sivas, Kayseri ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-8": {
+  "iz": "a233da3a",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "8. Bölge Gaziantep, Şanlıurfa, Diyarbakır, Malatya ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-9": {
+  "iz": "6e55f162",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Dokuzuncu bölge Erzurum, Van, Kars, Rize ve çevresidir.",
+  "deneme": 1
+ },
+ "blg-d": {
+  "iz": "3ca9497c",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "Dünya haritasında Türkiye, Sikü bölgesi 20'dedir. Konteste bu numara söylenir.",
+  "deneme": 2
+ },
+ "blg-g": {
+  "iz": "bdd69b8c",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Çağrı işaretindeki rakam oturduğunuz bölgeyi söyler, Türkçe'de 10 bölge vardır.",
+  "deneme": 1
+ },
+ "blg-s": {
+  "iz": "7676fdf0",
+  "puan": 0.994,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir. Tango alfa 2 alfa indiya bölü 3.",
+  "deneme": 1
+ },
+ "boy-01": {
+  "iz": "21ccffc0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Dipol 2 eşit telden oluşur. Frekans büyüdükçe tel kısalır.",
+  "deneme": 1
+ },
+ "boy-02": {
+  "iz": "0a8d2cf7",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.4,
+  "duyulan": "Hesabı kolaydır. 143 sayısını megahertz cinsinden frekansa bölün. Uçtan uca kaç metri olduğunu bulursunuz.",
+  "deneme": 1
+ },
+ "boy-03": {
+  "iz": "7c4ff914",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Telleri hesaptan biraz uzun kesin. Kısaltmak kolaydır, uzatmak zordur.",
+  "deneme": 1
+ },
+ "boy-04": {
+  "iz": "9ba3b6f9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Severe en düşük değerini hedefin altında veriyorsa tel uzundur. İki uçtan eşit kısaltın.",
+  "deneme": 1
+ },
+ "cb-01": {
+  "iz": "dbdc7fe7",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.4,
+  "duyulan": "Sibi, halk bandı demektir. 27 MHz'de 40 kanaldır. Sınav ve belge istemez, onaylı bir cihaz yeter.",
+  "deneme": 3
+ },
+ "cb-02": {
+  "iz": "dab9aa54",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Araçtan araca birkaç kilometre konuşulur. Açık arazide ve yüksekte ses daha uzağa gider.",
+  "deneme": 1
+ },
+ "cb-03": {
+  "iz": "3bd48870",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Kanallar herkesindir. Önce dinleyin, kanal boşsa konuşun, sözünüzü kısa tutun.",
+  "deneme": 1
+ },
+ "cb-04": {
+  "iz": "5ef17871",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Güneş etkin olduğunda Sibi sinyali de gökyüzünden seker, başka ülkelerin sesleri duyulur.",
+  "deneme": 1
+ },
+ "cb-05": {
+  "iz": "35d8f1b7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Amatör telsizcilikte çok sayıda bant, daha fazla güç ve kendi çağrı işaretiniz olur. Bunun için sınav kazanılır.",
+  "deneme": 1
+ },
+ "contest-01": {
+  "iz": "72806b62",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 9.7,
+  "duyulan": "Kontest kısa sürede en çok istasyonla görüşme yarışıdır. Her görüşmede rapor ve bölge numarası verilir 5-9-20-Türkiye 20. bölgededir. Bir istasyon seçin.",
+  "deneme": 1
+ },
+ "contest-02": {
+  "iz": "a055d65b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Almanya başka kıta 3 puan. Yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 1
+ },
+ "contest-03": {
+  "iz": "99c58855",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Almanya, başka kıta, 3 puan. Bölge ve ülke aynı, çarpan artmaz.",
+  "deneme": 1
+ },
+ "contest-04": {
+  "iz": "a0622b43",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Japonya aynı kıta 1 puan, yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 1
+ },
+ "contest-05": {
+  "iz": "dd0e1e25",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "ABD başka kıta 3 puan. Yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 1
+ },
+ "contest-06": {
+  "iz": "1a2ca99d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Brezilya başka kıta 3 puan. Yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 1
+ },
+ "contest-07": {
+  "iz": "6fe8f2f9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.3,
+  "duyulan": "Güney Afrika, başka kıta 3 puan. Yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 2
+ },
+ "contest-08": {
+  "iz": "14b62f63",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Avustralya başka kıta 3 puan. Yeni bölge ve yeni ülke çarpan 2 artar.",
+  "deneme": 1
+ },
+ "contest-09": {
+  "iz": "1dc23c82",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Yeni görüşme 228 puan. Çarpan toplamı büyütür. Bu yüzden Kontestçi yeni ülke arar.",
+  "deneme": 1
+ },
+ "contest-wpx-01": {
+  "iz": "a37e4139",
+  "puan": 0.892,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 13.7,
+  "duyulan": "CQ WPX'te amaç en çok farklı ön eki toplamaktır. Ön ek, çağrı işaretinin son rakamına kadar olan kısmıdır. Tango Alpha 2 Alpha indianın ön eki Tango Alpha 2. Rapordan sonra sıra numarası belirilir. 5-9-001. Bir istasyon seçin.",
+  "deneme": 3
+ },
+ "contest-wpx-02": {
+  "iz": "37e0ea29",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Almanya, Delta Lima 1, başka kıta 3 puan. Yeni önek çarpan bir artar.",
+  "deneme": 1
+ },
+ "contest-wpx-03": {
+  "iz": "b8bf9e2a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Almanya, delta kilo 5, başka kıta 3 puan. Ülke aynı ama önek yeni, çarpan yine artar.",
+  "deneme": 1
+ },
+ "contest-wpx-04": {
+  "iz": "3c3fc417",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Japonya, Juliet alfa 1, aynı kıta, 1 puan. Yeni ön ek, çarpan bir artar.",
+  "deneme": 2
+ },
+ "contest-wpx-05": {
+  "iz": "6960d355",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "ABD kilo 2, başka kıta 3 puan. Yeni önek çarpan 1 artar.",
+  "deneme": 1
+ },
+ "contest-wpx-06": {
+  "iz": "f1abf1de",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Brezilya Papayanki 2, başka kıta 3 puan. Yeni ön ek çarpan bir artar.",
+  "deneme": 1
+ },
+ "contest-wpx-07": {
+  "iz": "c35a2547",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Güney Afrika, Zulu Sierra 6, başka kıta 3 puan. Yeni önek çarpan 1 artar.",
+  "deneme": 1
+ },
+ "contest-wpx-08": {
+  "iz": "bab01035",
+  "puan": 0.967,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Avustralya Victor Kilo 2 başka kıta 3 puan. Yeni önek çarpan bir artaş.",
+  "deneme": 1
+ },
+ "contest-wpx-09": {
+  "iz": "800366a2",
+  "puan": 0.899,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "7 görüşme, 7 ön ek, 133 puan. WPX de aynı ülke bile yeni çarpan getirebilir.",
+  "deneme": 3
+ },
+ "cq-p1": {
+  "iz": "77accfd0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Bu frekans kullanılıyor mu?",
+  "deneme": 1
+ },
+ "cq-p1b": {
+  "iz": "baaa2890",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Burası.",
+  "deneme": 1
+ },
+ "cq-p2": {
+  "iz": "3268c70a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Sikyu, sikyu, sikyu. Burası.",
+  "deneme": 1
+ },
+ "cq-p3": {
+  "iz": "e9a541f9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.2,
+  "duyulan": "Dinliyorum.",
+  "deneme": 1
+ },
+ "cq-p4": {
+  "iz": "307a8e70",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Burası Tango Alfa 2 Sierra Alfa. Raporunuz 5.9. Buyurun.",
+  "deneme": 1
+ },
+ "cq-p5": {
+  "iz": "3f6f4bd1",
+  "puan": 0.964,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 2.8,
+  "duyulan": "Tango alfa ikisi yere alfa. Burası.",
+  "deneme": 3
+ },
+ "cq-p6": {
+  "iz": "63c10284",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Teşekkürler. Sizin raporunuz da 5-9.",
+  "deneme": 1
+ },
+ "cq-p7": {
+  "iz": "809e6c5b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Raporu aldım, teşekkürler. İyi günler, 73.",
+  "deneme": 1
+ },
+ "cq-p8": {
+  "iz": "132da5d3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Size de iyi günler 73 burası.",
+  "deneme": 1
+ },
+ "cq-s1": {
+  "iz": "ccae6251",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Telsizi açtınız, 40 metredesiniz. İlk iş ne?",
+  "deneme": 2
+ },
+ "cq-s2": {
+  "iz": "2141c2ba",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Ses yok, yalnız hışırtı var. Şimdi ne dersiniz?",
+  "deneme": 1
+ },
+ "cq-s3": {
+  "iz": "ab35c92b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Kimse cevap vermedi, frekans boş. Çağrınızı yapın.",
+  "deneme": 1
+ },
+ "cq-s4": {
+  "iz": "5674d9bd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Bir istasyon sizi duydu ve 5-9 verdi. Siz de onu çok net duyuyorsunuz.",
+  "deneme": 1
+ },
+ "cq-s5": {
+  "iz": "7ebcec43",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Karşı taraf vedalaşıyor. Görüşmeyi nasıl kapatırsınız?",
+  "deneme": 1
+ },
+ "cq-s6": {
+  "iz": "7c643436",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Görüşme bitti. Son iş ne?",
+  "deneme": 1
+ },
+ "cq-son": {
+  "iz": "03a736b1",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Tebrikler, ilk görüşmenizi yaptınız. Kayıp defterinize yazıldı, kartınız sizi bekliyor.",
+  "deneme": 1
+ },
+ "cq-y01": {
+  "iz": "c8764e57",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Olmaz. Birinin görüşmesinin üstüne binebilirsiniz.",
+  "deneme": 1
+ },
+ "cq-y02": {
+  "iz": "08920f0a",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Olmaz. Güç dolu fekansı boşaltmaz. Önce dinleyin.",
+  "deneme": 1
+ },
+ "cq-y03": {
+  "iz": "009b81b4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Cevap gelmez, kim olduğunuzda ne istediğinizde belli değil.",
+  "deneme": 1
+ },
+ "cq-y04": {
+  "iz": "5c06cfd3",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Böyle olmaz. Fekans kimsenin değildir. Önce boş mu diye sorulur.",
+  "deneme": 1
+ },
+ "cq-y05": {
+  "iz": "e763ba4a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Kimse dönmez, çağrı işaretinizi söylemediniz.",
+  "deneme": 1
+ },
+ "cq-y06": {
+  "iz": "2625575b",
+  "puan": 0.926,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Bu, tek bir istasyonu aramaktır. CQ ise herkese seslenir.",
+  "deneme": 3
+ },
+ "cq-y07": {
+  "iz": "2b0c6759",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.9,
+  "duyulan": "5-9-9 Morse'da verilir. Konuşurken iki rakam yeter.",
+  "deneme": 2
+ },
+ "cq-y08": {
+  "iz": "142ca6b5",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.6,
+  "duyulan": "Eksik kaldı. İki tarafta rapor vermeden görüşme sayılmaz.",
+  "deneme": 2
+ },
+ "cq-y09": {
+  "iz": "120e5c40",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "88 sevgiler demektir. Daha çok fay eristasyonlarla ve yakınlar arasında söylenir. Herkese 73 denir.",
+  "deneme": 1
+ },
+ "cq-y10": {
+  "iz": "92f78c75",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Ayıp olur. 73 deyip çağrınızla bitirin.",
+  "deneme": 1
+ },
+ "cq-y11": {
+  "iz": "de21d8d6",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Önce yazın. Logo yazılmayan görüşme unutulur.",
+  "deneme": 1
+ },
+ "cq-y12": {
+  "iz": "999eb5ba",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Öncelog, kart defterdeki bilgilerle doldurulur.",
+  "deneme": 1
+ },
+ "dalgalar-01": {
+  "iz": "e0efe18e",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.1,
+  "duyulan": "Gündüz 20 metre bandı açık. Dalga ionosferden sekip uzak ülkelere iner.",
+  "deneme": 2
+ },
+ "dalgalar-02": {
+  "iz": "36cb6a60",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Gece iyonosfer zayıflar. 20 metre dalgası çoğu zaman geri dönmez uzaya kaçar.",
+  "deneme": 1
+ },
+ "dalgalar-03": {
+  "iz": "27f22221",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Gündüz 80 metre dalgasını alt katman yutar. Yalnızca yakın çevre duyar.",
+  "deneme": 1
+ },
+ "dalgalar-04": {
+  "iz": "19b757e4",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Gece yutan katman kayboluş, 80 metre artık uzağa seker.",
+  "deneme": 1
+ },
+ "dalgalar-05": {
+  "iz": "da3b2315",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "2 metre genelde sekmez. Göz görüşündeki istasyona gider, gerisi uzaya çıkar.",
+  "deneme": 1
+ },
+ "dalgalar-2n": {
+  "iz": "613e87f0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "2 metre gecede sekmez. Uzağa ulaşmak için yüksek tepelerdeki röleler kullanılır.",
+  "deneme": 1
+ },
+ "dalgalar-6g": {
+  "iz": "24db636a",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Yazın 6 metre birden açılır. Gökte oluşan yoğun ebulukları dalgayı 2000 kilometreye taşır.",
+  "deneme": 1
+ },
+ "dalgalar-6n": {
+  "iz": "322ea9bf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Bulutlar dağılınca 6 metre susar. Dalga uzaya kaçar, yalnızca yakın çevre duyar.",
+  "deneme": 1
+ },
+ "ek-am": {
+  "iz": "47ce9669",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Bölü am, uçaktan konuşuyorum demektir.",
+  "deneme": 1
+ },
+ "ek-dl": {
+  "iz": "6df30d3b",
+  "puan": 0.945,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Başka ülkede ek başa gelir o ülkenin ön eti. Almanya'da Delta Lima bölü Tango Alpha 2 Alpha indi olur.",
+  "deneme": 3
+ },
+ "ek-g": {
+  "iz": "22d9b92c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Çağrı işaretinin sonundaki ek, nereden konuştuğunuzu söyler.",
+  "deneme": 1
+ },
+ "ek-m": {
+  "iz": "5475b190",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Bölüme, araçtan konuşuyorum demektir.",
+  "deneme": 1
+ },
+ "ek-mm": {
+  "iz": "66728258",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Bölümeme, denizdeki bir tekneden konuşuyorum demektir.",
+  "deneme": 1
+ },
+ "ek-p": {
+  "iz": "c3f2873d",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Bölü P, taşınabilir istasyon demektir. Dağda, kampta, sahilde kullanılır.",
+  "deneme": 1
+ },
+ "ek-q": {
+  "iz": "add2f76f",
+  "puan": 0.951,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "QRP düşük güç demektir. Çağrı işaretinin eki değildir sonuna yazılmaz.",
+  "deneme": 3
+ },
+ "foxhunt-01": {
+  "iz": "da301283",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "Foxhunt, tilki avı demektir. Tilki saklanmış küçük bir vericidir. Avcılar onu yön anteniyle arar.",
+  "deneme": 1
+ },
+ "foxhunt-02": {
+  "iz": "7e015d4b",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Anteni yavaşça çevirin. Ses en güçlü olduğunda anten tikiye bakıyordur.",
+  "deneme": 1
+ },
+ "foxhunt-03": {
+  "iz": "262c529b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Başka bir yere yürüyüp yeniden ölçün. Haritada iki çizginin kesiştiği yer, tilkinin yeridir.",
+  "deneme": 1
+ },
+ "foxhunt-04": {
+  "iz": "099583c1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Yaklaşınca sinyal her yönden güçlü gelir, o zaman araya zayıflatıcı takılır, yön yeniden belli olur.",
+  "deneme": 1
+ },
+ "foxhunt-05": {
+  "iz": "428e4294",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Yarışlarda 5-2 sırayla 1'er dakika yayın yapar. Hepsini en kısa sürede bulan kazanır.",
+  "deneme": 1
+ },
+ "frekanslar-01": {
+  "iz": "781e7844",
+  "puan": 0.918,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "80 metre bandı, 3,65 MHz. Yarım dalga anten yaklaşık 39 metre.",
+  "deneme": 3
+ },
+ "frekanslar-02": {
+  "iz": "10f0940b",
+  "puan": 0.905,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "20 metre bandı, 14,2 MHz, yarım dalga anten yaklaşık 10 metre.",
+  "deneme": 3
+ },
+ "frekanslar-03": {
+  "iz": "d39682c2",
+  "puan": 0.908,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "10 metre bandı 28,5 MHz, yarım dalga anten yaklaşık 5 metre.",
+  "deneme": 3
+ },
+ "frekanslar-04": {
+  "iz": "b04ea80e",
+  "puan": 0.95,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "2 metre bandı 145 MHz, yarım dalga anten yaklaşık 1 metre.",
+  "deneme": 3
+ },
+ "frekanslar-05": {
+  "iz": "b3979181",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "70 santim bandı 435 MHz, yarım dalga anten yaklaşık 33 santim.",
+  "deneme": 3
+ },
+ "frekanslar-06": {
+  "iz": "318ed021",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "80 metre geçenin bandı, gündüz yalnızca yakın çevre, hava kararınca Avrupa geçi yarısından sonra daha ötesi açılır.",
+  "deneme": 1
+ },
+ "frekanslar-07": {
+  "iz": "ce3eafb3",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.7,
+  "duyulan": "40 metre her saatin bandı. Gündüz yuft içi ve konuşular gece kıtalar arası. Günün her saatinde konuşacak biri bulunur.",
+  "deneme": 1
+ },
+ "frekanslar-08": {
+  "iz": "18c73576",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "20 metre dünyanın bandı, uzak mesafenin en güvenilir bandı, sabahtan akşama bir yerler hep açıktır.",
+  "deneme": 1
+ },
+ "frekanslar-09": {
+  "iz": "47315721",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "15 metre güneşin bandı. Güneş yükselince açılır, batınca kapanır. Açıkken az güçle çok uzağa gider.",
+  "deneme": 1
+ },
+ "frekanslar-10": {
+  "iz": "2b9f7a0c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "10 metre sürprizlerin bandı. Güneşin etkin olduğu yıllarda küçük antenle bütün dünya, sakin yıllarda günlerce sessiz kalabilir.",
+  "deneme": 1
+ },
+ "frekanslar-11": {
+  "iz": "53654211",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "Amatör telsizcilerin kullandığı ilk sabit yörünge uydusu 36 bin kilometre yukarıda gökyüzünde hep aynı noktada durur.",
+  "deneme": 1
+ },
+ "frekanslar-12": {
+  "iz": "679edd11",
+  "puan": 0.889,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "Yerdeki istasyon uyduya 2,4 GHz'den küçük bir çanakla seslenir.",
+  "deneme": 3
+ },
+ "frekanslar-12m": {
+  "iz": "534fd6db",
+  "puan": 0.882,
+  "son": 0.643,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "12 metre bandı, 24,9 MHz, yarım dalga anten yaklaşık 5,7 metre.",
+  "deneme": 3
+ },
+ "frekanslar-13": {
+  "iz": "23aab142",
+  "puan": 0.93,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "Uydu duyduğunu 10,489 GHz'den bütün bölgeye geri yollar. Sesiniz çeyrek saniye sonra size döner.",
+  "deneme": 3
+ },
+ "frekanslar-14": {
+  "iz": "7ce9e9d6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Tek sıçrama da Brezilya'dan Tayland'a. Gece gündüz fark etmez, iyonosfere gerek kalmaz.",
+  "deneme": 1
+ },
+ "frekanslar-15m": {
+  "iz": "7f386898",
+  "puan": 0.878,
+  "son": 0.714,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "15 metre bandı 21,2 MHz, yarım dalga anten yaklaşık 6,7 metre.",
+  "deneme": 3
+ },
+ "frekanslar-160m": {
+  "iz": "b3109a2e",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "160 metre bandı, 1,83 MHz, yarım dalga anten yaklaşık 78 metre.",
+  "deneme": 3
+ },
+ "frekanslar-17m": {
+  "iz": "3c29488b",
+  "puan": 0.912,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "17 metre bandı 18,1 MHz, yarım dalga anten yaklaşık 8 metre.",
+  "deneme": 3
+ },
+ "frekanslar-30m": {
+  "iz": "6227af77",
+  "puan": 0.903,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "30 metre bandı 10,1 MHz, yarım dalga anten yaklaşık 14 metre.",
+  "deneme": 3
+ },
+ "frekanslar-40m": {
+  "iz": "c5e7dc42",
+  "puan": 0.905,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "40 metre bandı, 7,1 MHz, yarım dalga anten yaklaşık 20 metre.",
+  "deneme": 3
+ },
+ "frekanslar-60m": {
+  "iz": "108dc3a6",
+  "puan": 0.918,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "60 metre bandı, 5,36 MHz, yarım dalga anten yaklaşık 27 metre.",
+  "deneme": 3
+ },
+ "frekanslar-6m": {
+  "iz": "586f2fe5",
+  "puan": 0.87,
+  "son": 0.714,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "6 metre bandı 50,2 MHz, yarım dalga anten yaklaşık 2,8 metre.",
+  "deneme": 3
+ },
+ "frekanslar-bes160": {
+  "iz": "8aa322c8",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.4,
+  "duyulan": "160 metre, kış gecesinin bandı. Güncüz neredeyse susar. Uzun kış gecelerinde uzak ülkeler duyulur. Anteni çok büyüktür.",
+  "deneme": 1
+ },
+ "frekanslar-bes6": {
+  "iz": "c19ccbb1",
+  "puan": 0.99,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "6 metre sihirli bant. Çoğu zaman yalnızca yakın çevre duyulur. Yazın birden açılır kısa süreliğine Avrupa geliş.",
+  "deneme": 1
+ },
+ "gorusme-01": {
+  "iz": "58ebcd44",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.8,
+  "duyulan": "Sikü, sikü, burası tango alfa 2 alfa india, sikü, duyan var mı demektir, çağrı işareti karışmasın diye harf harf söylenir.",
+  "deneme": 3
+ },
+ "gorusme-02": {
+  "iz": "483d7746",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 9.0,
+  "duyulan": "Tango Alfa 2 Alfa India, burası Tango Alfa 2 Sierra Alfa. Duyan istasyon önce sizi, sonra kendini söyler. Tango Alfa Türkiye demektir. 2. Bölgeyi gösterir.",
+  "deneme": 1
+ },
+ "gorusme-03": {
+  "iz": "46d152d5",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "Ango alfa 2 sera alfa, raporun 5-9, rapor sinyali anlatır. 5 çok anlaşılır, 9 çok güçlü demektir.",
+  "deneme": 1
+ },
+ "gorusme-04": {
+  "iz": "4e7dde72",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Senin raporun 5-7, karşı tarafta sizi nasıl duyduğunu söyler. İki rapor tamamsa görüşme geçerlidir.",
+  "deneme": 1
+ },
+ "gorusme-05": {
+  "iz": "2b26d092",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.6,
+  "duyulan": "Teşekkürler tango alfa ikisi yeri alfa 73. 73 en iyi dileklerimle demektir. Görüşme böyle kapanır.",
+  "deneme": 2
+ },
+ "gorusme-06": {
+  "iz": "8b6c1cd5",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Kayıt defterine yazıldı. Saat her zaman UTC yazılır, böylece bütün dünyada aynı olur.",
+  "deneme": 1
+ },
+ "harf-00": {
+  "iz": "1c3904e7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Alfa",
+  "deneme": 1
+ },
+ "harf-01": {
+  "iz": "d5a51a28",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Bravo!",
+  "deneme": 1
+ },
+ "harf-02": {
+  "iz": "24262342",
+  "puan": 0.667,
+  "son": 0.667,
+  "tohum": 42,
+  "sure": 1.1,
+  "duyulan": "Charlie",
+  "deneme": 6
+ },
+ "harf-03": {
+  "iz": "e919ab6d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Delta",
+  "deneme": 1
+ },
+ "harf-04": {
+  "iz": "3f2b76ae",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Eko",
+  "deneme": 1
+ },
+ "harf-05": {
+  "iz": "0e52fe59",
+  "puan": 0.8,
+  "son": 0.8,
+  "tohum": 7,
+  "sure": 1.2,
+  "duyulan": "Foxtrot.",
+  "deneme": 6
+ },
+ "harf-06": {
+  "iz": "4232b093",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Golf",
+  "deneme": 1
+ },
+ "harf-07": {
+  "iz": "23d00763",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "HOTEL",
+  "deneme": 1
+ },
+ "harf-08": {
+  "iz": "0c15796e",
+  "puan": 0.8,
+  "son": 0.8,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "India",
+  "deneme": 6
+ },
+ "harf-09": {
+  "iz": "a67e328a",
+  "puan": 0.714,
+  "son": 0.714,
+  "tohum": 42,
+  "sure": 1.6,
+  "duyulan": "Kuriyet.",
+  "deneme": 6
+ },
+ "harf-10": {
+  "iz": "eea2ba5d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Kilo",
+  "deneme": 1
+ },
+ "harf-11": {
+  "iz": "15fc3d6e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.2,
+  "duyulan": "Lima.",
+  "deneme": 2
+ },
+ "harf-12": {
+  "iz": "5d45be42",
+  "puan": 0.5,
+  "son": 0.5,
+  "tohum": 42,
+  "sure": 0.8,
+  "duyulan": "Mike",
+  "deneme": 6
+ },
+ "harf-13": {
+  "iz": "0f821088",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 64,
+  "sure": 1.1,
+  "duyulan": "Novembır.",
+  "deneme": 6
+ },
+ "harf-14": {
+  "iz": "19ece8a9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 11,
+  "sure": 1.0,
+  "duyulan": "Oskar",
+  "deneme": 5
+ },
+ "harf-15": {
+  "iz": "63e22984",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.8,
+  "duyulan": "Papa.",
+  "deneme": 1
+ },
+ "harf-16": {
+  "iz": "308189eb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.9,
+  "duyulan": "Kebek",
+  "deneme": 1
+ },
+ "harf-17": {
+  "iz": "bd862d66",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Romeo",
+  "deneme": 1
+ },
+ "harf-18": {
+  "iz": "42ed4447",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 3,
+  "sure": 1.0,
+  "duyulan": "Siyera?",
+  "deneme": 4
+ },
+ "harf-19": {
+  "iz": "b589620d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.9,
+  "duyulan": "Tango.",
+  "deneme": 1
+ },
+ "harf-20": {
+  "iz": "d4611197",
+  "puan": 0.933,
+  "son": 0.933,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Uniform.",
+  "deneme": 6
+ },
+ "harf-21": {
+  "iz": "dc5d88fe",
+  "puan": 0.833,
+  "son": 0.833,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Viktos",
+  "deneme": 6
+ },
+ "harf-22": {
+  "iz": "f805d191",
+  "puan": 0.8,
+  "son": 0.8,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Vizki.",
+  "deneme": 6
+ },
+ "harf-23": {
+  "iz": "b1da80f2",
+  "puan": 0.4,
+  "son": 0.4,
+  "tohum": 21,
+  "sure": 1.1,
+  "duyulan": "X-ray.",
+  "deneme": 6
+ },
+ "harf-24": {
+  "iz": "9dc300f7",
+  "puan": 0.727,
+  "son": 0.727,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Yankee",
+  "deneme": 6
+ },
+ "harf-25": {
+  "iz": "4adf3f11",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 3,
+  "sure": 1.1,
+  "duyulan": "Zulu!",
+  "deneme": 4
+ },
+ "harf-26": {
+  "iz": "8b38a108",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.1,
+  "duyulan": "Ankara",
+  "deneme": 2
+ },
+ "harf-27": {
+  "iz": "4965ff96",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Bursa.",
+  "deneme": 1
+ },
+ "harf-28": {
+  "iz": "c5c3ed0a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 11,
+  "sure": 1.0,
+  "duyulan": "Ceyhan?",
+  "deneme": 5
+ },
+ "harf-29": {
+  "iz": "bb7af31a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.1,
+  "duyulan": "Çankırı",
+  "deneme": 2
+ },
+ "harf-30": {
+  "iz": "5b21e053",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Denizli.",
+  "deneme": 1
+ },
+ "harf-31": {
+  "iz": "88fdce94",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Edirne",
+  "deneme": 1
+ },
+ "harf-32": {
+  "iz": "4589cd9a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.9,
+  "duyulan": "Fatsa.",
+  "deneme": 1
+ },
+ "harf-33": {
+  "iz": "c58bf271",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.1,
+  "duyulan": "Giresun.",
+  "deneme": 2
+ },
+ "harf-34": {
+  "iz": "fce2168a",
+  "puan": 0.824,
+  "son": 0.824,
+  "tohum": 7,
+  "sure": 1.3,
+  "duyulan": "Yumuşakke.",
+  "deneme": 6
+ },
+ "harf-35": {
+  "iz": "cc4faacd",
+  "puan": 0.889,
+  "son": 0.889,
+  "tohum": 7,
+  "sure": 0.9,
+  "duyulan": "Hoppa.",
+  "deneme": 6
+ },
+ "harf-36": {
+  "iz": "257e3fdf",
+  "puan": 0.923,
+  "son": 0.923,
+  "tohum": 7,
+  "sure": 0.8,
+  "duyulan": "Sparta.",
+  "deneme": 6
+ },
+ "harf-37": {
+  "iz": "04ea7eb3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "İzmir.",
+  "deneme": 1
+ },
+ "harf-38": {
+  "iz": "3fd6acfd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 64,
+  "sure": 1.4,
+  "duyulan": "Jale",
+  "deneme": 6
+ },
+ "harf-39": {
+  "iz": "acc48e0f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Kayseri",
+  "deneme": 1
+ },
+ "harf-40": {
+  "iz": "ae86ed4f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 1.4,
+  "duyulan": "Lüleburgaz",
+  "deneme": 3
+ },
+ "harf-41": {
+  "iz": "fd6f0ce2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 1.0,
+  "duyulan": "Manisa",
+  "deneme": 3
+ },
+ "harf-42": {
+  "iz": "a5197df2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Nazilli.",
+  "deneme": 1
+ },
+ "harf-43": {
+  "iz": "0b57f857",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Ordu.",
+  "deneme": 1
+ },
+ "harf-44": {
+  "iz": "6ca51a25",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Ödemiş.",
+  "deneme": 1
+ },
+ "harf-45": {
+  "iz": "b6885f6d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 0.8,
+  "duyulan": "Pazar.",
+  "deneme": 2
+ },
+ "harf-46": {
+  "iz": "10f72405",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.0,
+  "duyulan": "Rize.",
+  "deneme": 2
+ },
+ "harf-47": {
+  "iz": "20b6d0a9",
+  "puan": 0.923,
+  "son": 0.923,
+  "tohum": 21,
+  "sure": 1.2,
+  "duyulan": "Samsung",
+  "deneme": 6
+ },
+ "harf-48": {
+  "iz": "02419dd7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 64,
+  "sure": 1.2,
+  "duyulan": "Şarköy?",
+  "deneme": 6
+ },
+ "harf-49": {
+  "iz": "eef5a8ee",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.1,
+  "duyulan": "Trabzon.",
+  "deneme": 2
+ },
+ "harf-50": {
+  "iz": "e852d708",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Uşfa.",
+  "deneme": 6
+ },
+ "harf-51": {
+  "iz": "1ca1b530",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.9,
+  "duyulan": "Ünye.",
+  "deneme": 1
+ },
+ "harf-52": {
+  "iz": "c34698c6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 0.9,
+  "duyulan": "Van.",
+  "deneme": 3
+ },
+ "harf-53": {
+  "iz": "dc11791a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Yalova.",
+  "deneme": 1
+ },
+ "harf-54": {
+  "iz": "2474bf0e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.2,
+  "duyulan": "Zonguldak.",
+  "deneme": 2
+ },
+ "harf-55": {
+  "iz": "eefee9dc",
+  "puan": 0.909,
+  "son": 0.909,
+  "tohum": 64,
+  "sure": 0.8,
+  "duyulan": "Sıfırş.",
+  "deneme": 6
+ },
+ "harf-56": {
+  "iz": "f562aac7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 11,
+  "sure": 0.8,
+  "duyulan": "Bir.",
+  "deneme": 5
+ },
+ "harf-57": {
+  "iz": "195c89fa",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.8,
+  "duyulan": "2",
+  "deneme": 1
+ },
+ "harf-58": {
+  "iz": "88beb81b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.8,
+  "duyulan": "Üç",
+  "deneme": 1
+ },
+ "harf-59": {
+  "iz": "2568e76f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 0.9,
+  "duyulan": "4.",
+  "deneme": 2
+ },
+ "harf-60": {
+  "iz": "793f04b7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.5,
+  "duyulan": "5.",
+  "deneme": 1
+ },
+ "harf-61": {
+  "iz": "2bd98fbd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Altı.",
+  "deneme": 1
+ },
+ "harf-62": {
+  "iz": "dc13342b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.0,
+  "duyulan": "Yedi.",
+  "deneme": 1
+ },
+ "harf-63": {
+  "iz": "46458a1a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 0.8,
+  "duyulan": "Sekiz.",
+  "deneme": 1
+ },
+ "harf-64": {
+  "iz": "da365a12",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.1,
+  "duyulan": "Dokuz.",
+  "deneme": 1
+ },
+ "harf-65": {
+  "iz": "19232f1b",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 64,
+  "sure": 1.0,
+  "duyulan": "Bülü.",
+  "deneme": 6
+ },
+ "hazirlik-01": {
+  "iz": "4332fd2d",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.8,
+  "duyulan": "Haftalık listeden bir kontest seçin. Konuşarak başlamak kolaydır. Adında SSB yazanlara bakın.",
+  "deneme": 2
+ },
+ "hazirlik-02": {
+  "iz": "15b5b83f",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Kuralında 4 şeye bakın. Hangi bamplar, kaç saat ne söylenecek, log ne zamana kadar gönderilecek?",
+  "deneme": 1
+ },
+ "hazirlik-03": {
+  "iz": "ce9364d0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Bir gün önce log programını kurun. Çağrı işaretinizi yazın, bir deneme kaydı yapıp silin.",
+  "deneme": 1
+ },
+ "hazirlik-04": {
+  "iz": "5cb1bb16",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.1,
+  "duyulan": "Contest başlayınca hemen çağırmayın, önce dinleyin. Güçlü bir istasyon bulun, çağrısını ve ne söylediğini not edin.",
+  "deneme": 2
+ },
+ "hazirlik-05": {
+  "iz": "ca0a1ffd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "İstasyon susunca çağrı işaretinizi bir kez söyleyin. Sizi duyunca raporunu verir, siz de kendinizinkini verirsiniz.",
+  "deneme": 1
+ },
+ "hazirlik-06": {
+  "iz": "8bdb5add",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Contest bitince log dosyanızı Contest'in sitesine yükleyin. 5 görüşme yapmış olsanız bile gönderin.",
+  "deneme": 1
+ },
+ "ilkay-1": {
+  "iz": "510c1304",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "İlk hafta yalnız dinleyin, yakındaki rolede kim, nasıl konuşuyor duyun.",
+  "deneme": 1
+ },
+ "ilkay-2": {
+  "iz": "d18fec3c",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Heyecanlanmak olandır. Ne diyeceğinizi yazın, kağıttan okuyun.",
+  "deneme": 1
+ },
+ "ilkay-3": {
+  "iz": "49895081",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.2,
+  "duyulan": "İkinci hafta Röle'ye girin, çağrı işaretinizi söyleyin, dinliyorum deyin.",
+  "deneme": 2
+ },
+ "ilkay-4": {
+  "iz": "7151d2ee",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Üçüncü hafta her görüşmeyi deftere yazın, internette sayfanızı açın.",
+  "deneme": 1
+ },
+ "ilkay-5": {
+  "iz": "e5c6ad31",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Dördüncü hafta bir derneğe uğrayın. Amatör telsizcilik birlikte öğrenilir.",
+  "deneme": 1
+ },
+ "ilkay-6": {
+  "iz": "e40c6c66",
+  "puan": 0.71,
+  "son": 0.286,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "30. gün artık siz çağırın CQ, CQ,",
+  "deneme": 3
+ },
+ "itel-1": {
+  "iz": "e83ab833",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Önce belge, sonra telsiz. Hangi bantta konuşacağınızı belgenizin sınıfı belirler.",
+  "deneme": 1
+ },
+ "itel-2": {
+  "iz": "134586c7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.9,
+  "duyulan": "İlk telsiz çoğu zaman el telsizidir. 2 metre ve 70 santimde çalışır. Röleyle bütün şehre ulaşır.",
+  "deneme": 2
+ },
+ "itel-3": {
+  "iz": "ccd5920f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Araç telsizi daha güçlüdür. Arabada ya da evde dışarıdaki bir antenle daha uzağa gider.",
+  "deneme": 1
+ },
+ "itel-4": {
+  "iz": "2c6fe43a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Kısa dalga telsizi bütün dünyaya açılır. Evde bir tel anten ve A sınıfı belge ister.",
+  "deneme": 1
+ },
+ "itel-5": {
+  "iz": "9f212336",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "İkinci el alırken telsizi çalışır haydi görün. Hem duysun hem yayın yapsın. Yanınızda bir amatör olsun.",
+  "deneme": 1
+ },
+ "itel-a": {
+  "iz": "2da3d3d4",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "A sınıfı bütün bantlarda konuşuyor. El, araç ve kısa dalga telsizi hepsi ona açıktır.",
+  "deneme": 1
+ },
+ "itel-b": {
+  "iz": "f920995f",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.5,
+  "duyulan": "B sınıfa el ve araç telsizi kullanır. Kısa dalgada yalnız kendi yaptığı 5 wattlık cihazla 40 ve 10 metrede konuşur.",
+  "deneme": 1
+ },
+ "itel-c": {
+  "iz": "b2654a3b",
+  "puan": 0.975,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 6.8,
+  "duyulan": "C sınıfı 2 metre ve 70 santimde en çok 5 batla konuşur. Çağrı işareti tango bravo ile başlar, tango çarlı ile değil.",
+  "deneme": 2
+ },
+ "kategoriler-01": {
+  "iz": "a9ad77eb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "Tek operatör. Her işi bir kişi yapar, aynı anda tek sinyal verir. İster bütün bantlarda ister tek bantta yarışır.",
+  "deneme": 1
+ },
+ "kategoriler-02": {
+  "iz": "08ec0897",
+  "puan": 0.883,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.3,
+  "duyulan": "Multi-Single, ekip tek ana sinyalle çalışır. CQ Worldwide'da ikinci bir sinyal, başka bantta yalnızca yeni çarpan arar.",
+  "deneme": 3
+ },
+ "kategoriler-03": {
+  "iz": "b0b40d78",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Multito, ekip aynı anda iki ayrı banta iki sinyal verir.",
+  "deneme": 1
+ },
+ "kategoriler-04": {
+  "iz": "53d959c4",
+  "puan": 0.845,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 7.5,
+  "duyulan": "Multimulti. Altı bandın hepsinde aynı anda çalışılır, her bandda tek sinyal. CQWPX de adı Multi Unlimited olur.",
+  "deneme": 3
+ },
+ "kategoriler-05": {
+  "iz": "5466a240",
+  "puan": 0.961,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 8.2,
+  "duyulan": "Dağıtık ekip. 6 band yine birlikte çalışabilir ama istasyonlar ayrı yerlerdedir. Hepsi aynı ülkede ve aynı CQ bölgesinde olmalıdır.",
+  "deneme": 2
+ },
+ "kim-01": {
+  "iz": "85bc7630",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "YL, kadın operatör demektir. Yaşı kaç olursa olsun.",
+  "deneme": 2
+ },
+ "kim-02": {
+  "iz": "4ddd2bba",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "OM, erkek operatör demektir. Onun da yaşı sorulmaz.",
+  "deneme": 1
+ },
+ "kim-03": {
+  "iz": "ac08d53d",
+  "puan": 0.863,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "XYL bir telsizcinin eşidir.",
+  "deneme": 3
+ },
+ "kim-04": {
+  "iz": "3f34f4ba",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Oti uzun yılların telsizcisidir.",
+  "deneme": 2
+ },
+ "kim-05": {
+  "iz": "c9c546dd",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "73. Herkese söylenir en iyi dileklerimle. 88 daha iştendir sevgiler, öpücükler.",
+  "deneme": 1
+ },
+ "kodlar-01": {
+  "iz": "8e901e4c",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.8,
+  "duyulan": "Q kısaltmaları mor zamanından kalmadır. Uzun bir sözü 3 harfe sıldırır, dil bilmeden de anlaşılır. Sonuna soru işareti gelirse soru olur.",
+  "deneme": 1
+ },
+ "kodlar-02": {
+  "iz": "9bc42474",
+  "puan": 0.783,
+  "son": 0.783,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "QSO görüşme.",
+  "deneme": 3
+ },
+ "kodlar-03": {
+  "iz": "95a49fff",
+  "puan": 0.757,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Q, T, H, bulunduğum yer.",
+  "deneme": 3
+ },
+ "kodlar-04": {
+  "iz": "045d3ecb",
+  "puan": 0.837,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "QRZ beni kim çağırıyor?",
+  "deneme": 3
+ },
+ "kodlar-05": {
+  "iz": "abfdb06a",
+  "puan": 0.946,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "QSL alındı, anlaşıldı. Görüşmeyi onaylayan karta da bu ad verilir.",
+  "deneme": 3
+ },
+ "kodlar-06": {
+  "iz": "33f7ed92",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "QRM, başka istasyonların sinyali karışıyor.",
+  "deneme": 3
+ },
+ "kodlar-07": {
+  "iz": "af30b183",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.4,
+  "duyulan": "QR en atmosferden gelen parazit var. Yıldırım gibi doğal kaynaklardan gelir.",
+  "deneme": 3
+ },
+ "kodlar-08": {
+  "iz": "319f1f6d",
+  "puan": 0.912,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "QSB. Sinyal bir güçleniyor, bir sönüyor.",
+  "deneme": 3
+ },
+ "kodlar-09": {
+  "iz": "13376036",
+  "puan": 0.877,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.5,
+  "duyulan": "2SY, başka frekansa geçiyorum.",
+  "deneme": 3
+ },
+ "kodlar-10": {
+  "iz": "8c316421",
+  "puan": 0.845,
+  "son": 0.643,
+  "tohum": 21,
+  "sure": 4.6,
+  "duyulan": "QRP, gücü azalt, en çok 5 Watt'la çalışmaya da QRP denir.",
+  "deneme": 3
+ },
+ "kodlar-11": {
+  "iz": "7a388d3d",
+  "puan": 0.857,
+  "son": 0.889,
+  "tohum": 42,
+  "sure": 1.8,
+  "duyulan": "Q'ar o, gücü artır.",
+  "deneme": 3
+ },
+ "kodlar-12": {
+  "iz": "f1c1613d",
+  "puan": 0.85,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "QRS daha yavaş gönder.",
+  "deneme": 3
+ },
+ "kodlar-13": {
+  "iz": "06db698e",
+  "puan": 0.78,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "QRQ daha hızlı gönder.",
+  "deneme": 3
+ },
+ "kodlar-14": {
+  "iz": "c14803fc",
+  "puan": 0.898,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "QR el meşgulüm, frekans dolu.",
+  "deneme": 3
+ },
+ "kodlar-15": {
+  "iz": "4f4afb8f",
+  "puan": 0.769,
+  "son": 0.769,
+  "tohum": 42,
+  "sure": 1.5,
+  "duyulan": "2RV hazırım.",
+  "deneme": 3
+ },
+ "kodlar-16": {
+  "iz": "8041f5c7",
+  "puan": 0.873,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "QRX bekleyin, sizi yeniden çağıracağım.",
+  "deneme": 3
+ },
+ "kodlar-17": {
+  "iz": "e45fdbb7",
+  "puan": 0.913,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Qart'i yayını bitiriyorum.",
+  "deneme": 3
+ },
+ "kodlar-18": {
+  "iz": "7393ceb5",
+  "puan": 0.696,
+  "son": 0.696,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Q, T, R, Tamsat.",
+  "deneme": 3
+ },
+ "kodlar-19": {
+  "iz": "f794805c",
+  "puan": 0.733,
+  "son": 0.815,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "QRG, tam frekans.",
+  "deneme": 3
+ },
+ "kodlar-20": {
+  "iz": "9b219c8c",
+  "puan": 0.875,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "QSD, Bütün Amatörlere Duyuru, Bülten.",
+  "deneme": 3
+ },
+ "kodlar-21": {
+  "iz": "11a23579",
+  "puan": 0.909,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.0,
+  "duyulan": "QRU, size iletecek başka bir şeyim yok.",
+  "deneme": 3
+ },
+ "kur-1": {
+  "iz": "bcc7df51",
+  "puan": 0.881,
+  "son": 0.714,
+  "tohum": 21,
+  "sure": 7.4,
+  "duyulan": "Her şey güç kaynağı ile başlar. 100 W'lık bir telsiz için 13,8 V ve yaklaşık 25 A gerekir.",
+  "deneme": 3
+ },
+ "kur-2": {
+  "iz": "e1a5e936",
+  "puan": 0.973,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.7,
+  "duyulan": "Tensizi elinizin rahat uzandığı yere koyun, isınır arkasında hava alacak boşluk bırakın.",
+  "deneme": 2
+ },
+ "kur-3": {
+  "iz": "c91563ea",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Telsizden sonra severe metre gelir. Anteniniz iyi mi? İlk buradan görürsünüz.",
+  "deneme": 1
+ },
+ "kur-4": {
+  "iz": "04c3e4b2",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Kablo 50 ohm olmalı. Kısa ve kalın kablo gücün daha azını yolda bırakır.",
+  "deneme": 1
+ },
+ "kur-5": {
+  "iz": "4aeb8f73",
+  "puan": 0.993,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Anteni yükseğe ve açığa alsın. Elektrik teline devrilse bile değmeyecek kadar uzak olsun.",
+  "deneme": 1
+ },
+ "kur-6": {
+  "iz": "d0a77505",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Fırtına gelmeden anten kablosunu telsizden sökün. Yıldırım yakındayken kabloya dokunmayın.",
+  "deneme": 1
+ },
+ "modlar-01": {
+  "iz": "fed7dbf0",
+  "puan": 0.991,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Morse, ses yok, yalnızca aç ve kapa. Zayıf sinyalde bile kulak onu ayırır.",
+  "deneme": 1
+ },
+ "modlar-02": {
+  "iz": "1be5a81b",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "SSB, kısa dalgada konuşmanın yolu. Az yer kaplar, gücünü boşa harcamaz.",
+  "deneme": 1
+ },
+ "modlar-03": {
+  "iz": "d4f2569b",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Efendim, el telsizlerinin temiz sesi. Dalgının yüksekliği değil, sıklığı değişir. Çok yer kaplar.",
+  "deneme": 1
+ },
+ "modlar-04": {
+  "iz": "59bcfd71",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "FT8, bilgisayarlar kısa notalarla yazışır. Kulağın seçemediği sinyali bile çözer.",
+  "deneme": 1
+ },
+ "modlar-am": {
+  "iz": "55837726",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "M, sinyalin iki yarısı ve taşıyıcısı birlikte yayınlanır. En eski konuşma modudur. SS-1000'in iki katı yer kaplar.",
+  "deneme": 1
+ },
+ "modlar-ft4": {
+  "iz": "4d0fc462",
+  "puan": 0.922,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "FT4, FT8'in hızlı kardeşi. Her sıra 7,5 saniye sürer, Contest için yapılmıştır.",
+  "deneme": 3
+ },
+ "modlar-kgstv": {
+  "iz": "816093cf",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "KCSTV resmi dijital parçalarla yollar. Eksik kalan parça olursa yalnızca o yeniden istenir.",
+  "deneme": 1
+ },
+ "modlar-lsb": {
+  "iz": "58fd594a",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "LSP, sinyalin yalnızca alt yarısı yayınlanır. 160, 80 ve 40 metrede konuşma böyle yapılır.",
+  "deneme": 1
+ },
+ "modlar-rtty": {
+  "iz": "f2de9216",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.9,
+  "duyulan": "Ert itibay iki nota arasında gidip gelerek yazı yollar. Daktilo günlerinden kalmadır, kontestlerde hala sevilir.",
+  "deneme": 3
+ },
+ "modlar-sstv": {
+  "iz": "08a730f9",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.3,
+  "duyulan": "SSTV, telsizde fotoğraf yollar. Resim notalara çevrilir, karşı tarafta satır satır iner.",
+  "deneme": 3
+ },
+ "modlar-usb": {
+  "iz": "b9c3d0df",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "USB, sinyalin yalnızca üst yarısı yayınlanır. 20 metre ve daha kısa dalgalarda konuşma böyle yapılır.",
+  "deneme": 1
+ },
+ "mors-01": {
+  "iz": "1dec74b0",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Morse içi sesten oluşur, kısa ve uzun. Uzun ses, kısanın 3 katı sürer.",
+  "deneme": 1
+ },
+ "mors-02": {
+  "iz": "675c4e2e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Noktaları saymayın, melodiyi dinleyin. Her harfin kendi ezgisi vardır.",
+  "deneme": 1
+ },
+ "mors-03": {
+  "iz": "eb41530c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Boşluklar da önemlidir. Harfler arasında 3, kelimeler arasında 7 kısa ses kadar susulur.",
+  "deneme": 1
+ },
+ "mors-04": {
+  "iz": "dda183c1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Yalnızca iki harfle başlayın, onları tanıyınca yenisini ekleyin. Günde 10 dakika yeter.",
+  "deneme": 1
+ },
+ "onay-01": {
+  "iz": "ca94abcf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "İki istasyonda görüşmeyi internete yazar. Kayıtlar tutarsa görüşme onaylanır, postadan kart beklemezsiniz.",
+  "deneme": 1
+ },
+ "onay-02": {
+  "iz": "0f7877ec",
+  "puan": 0.839,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.6,
+  "duyulan": "LOTWA RRL'in sistemidir. Kayıtlar imzalı dosyayla gider, DXCC gibi ödüllerde geçer.",
+  "deneme": 3
+ },
+ "onay-03": {
+  "iz": "863ac551",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "İki üyesel kartın internetten gidenidir. Karşı istasyon kartınızı ekranda görür, isterse yazdırır.",
+  "deneme": 1
+ },
+ "onay-04": {
+  "iz": "e6c42393",
+  "puan": 0.921,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.8,
+  "duyulan": "enrikyoarzek.com amatörlerin rehberidir. Çağrı işaretinizi yazan sizi bulur. Logonuzu da orada tutabilirsiniz.",
+  "deneme": 3
+ },
+ "qo-ant": {
+  "iz": "0e668a9c",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Çanağın önüne poti ya da helis takılış, sinyal çanarttan yansıyıp uyduya gider.",
+  "deneme": 1
+ },
+ "qo-ayar": {
+  "iz": "be7d595f",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "LNB ısındıkça frekans kayar, uydunun sürekli gönderdiği işaret hep aynı yerdedir, ekranı ona göre düzeltirsiniz.",
+  "deneme": 1
+ },
+ "qo-bias": {
+  "iz": "38c729af",
+  "puan": 0.953,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 8.3,
+  "duyulan": "Bayas-T, LNB'ye aynı kablodan 12 volt verir. Voltaj LNB tarafına gitmeliği ters bağlarsanız alıcı bozulabilir.",
+  "deneme": 3
+ },
+ "qo-canak": {
+  "iz": "c5530d17",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "60 santimlik bir televizyon çanalı dinlemeye yeter. Uydudan gelen zayıf sinyali tek noktada toplar.",
+  "deneme": 1
+ },
+ "qo-kulak": {
+  "iz": "19168eff",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Kendi sesinizi çeyrek saniye sonra uydudan duyarsınız. Çınlamasın diye kulaklık takın.",
+  "deneme": 1
+ },
+ "qo-lnb": {
+  "iz": "249fecfe",
+  "puan": 0.904,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.8,
+  "duyulan": "LMB, 10 GHz'i 739 MHz'e indirir ve güçlendirir. Böylece sinyal ince kabloyla eve iner.",
+  "deneme": 3
+ },
+ "qo-ofset": {
+  "iz": "376a2f97",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Offset çanak bildiğiniz televizyon çananıdır. Antena altta dururuz gelen ışının önünü kesmez.",
+  "deneme": 1
+ },
+ "qo-ofset-helis": {
+  "iz": "29b4d3fb",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Uyuyor. Anten çanağının tamamını görüyor. Göndermek için. Arkasına elen bir takılırsa dinler de.",
+  "deneme": 1
+ },
+ "qo-ofset-lnb": {
+  "iz": "c5ec0e67",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.3,
+  "duyulan": "Uyuyor. Anten çanağın tamamını görüyor. Yalnız dinlersiniz.",
+  "deneme": 2
+ },
+ "qo-ofset-poty": {
+  "iz": "aa7e83a6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Uyuyor. Anten çanağın tamamını görüyor. Hem dinler hem gönderir.",
+  "deneme": 1
+ },
+ "qo-ofset-yama": {
+  "iz": "fab71e53",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Uymuyor. Antenin ışını çanaktan taşıyor. Güç boşa gidiyor.",
+  "deneme": 1
+ },
+ "qo-on": {
+  "iz": "e97a5136",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "SDR'ın çıkışı çok zayıftır. Ön yükselteç onu güç yükseltecinin istediği düzeye getirir.",
+  "deneme": 1
+ },
+ "qo-pa": {
+  "iz": "d2f32999",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Sinyali birkaç wata çıkarır. Anteni takmadan çalıştırmayın, bozulur.",
+  "deneme": 1
+ },
+ "qo-parabol": {
+  "iz": "0606083a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Parabol çanağın anteni tam ortadadır ve çanağa yakındır. Bu yüzden geniş açıyla bakması gerekir.",
+  "deneme": 1
+ },
+ "qo-parabol-lnb": {
+  "iz": "61e38408",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Uymuyor. Anten yalnızca ortayı görüyor, çanağın kenarları boşa kalıyor.",
+  "deneme": 1
+ },
+ "qo-parabol-yama": {
+  "iz": "6938720f",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.1,
+  "duyulan": "Uyuyor. Anten çanağının tamamını görüyor. Göndermek için.",
+  "deneme": 3
+ },
+ "qo-pc": {
+  "iz": "e940de65",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "SDR console gibi bir program sinyali ekranda gösterir ve sese çevirir. Artık dinliyorsunuz.",
+  "deneme": 1
+ },
+ "qo-sdr": {
+  "iz": "198eb201",
+  "puan": 0.928,
+  "son": 0.714,
+  "tohum": 21,
+  "sure": 5.7,
+  "duyulan": "SDR sinyali bilgisayara aktarır. Dinlemek için ucuz bir RTL-SDR yeter.",
+  "deneme": 3
+ },
+ "qo-sdr2": {
+  "iz": "da5c8ec7",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Konuşmak için aynı anda hem alan hem gönderen bir esna gerekir. Adalem Pluto buna örnektir.",
+  "deneme": 1
+ },
+ "qob-1": {
+  "iz": "64ca2d86",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Kırmızı yerler işaretçilerindir. Baş, orta ve son buralarda yayın yapılmaz.",
+  "deneme": 1
+ },
+ "qob-2": {
+  "iz": "69a91ac2",
+  "puan": 0.968,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Baştaki dair yer yalnız Morse içindir.",
+  "deneme": 1
+ },
+ "qob-3": {
+  "iz": "faa344d3",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Dijital modların yeri iki parçadır. İlkinde en çok 500, ikincisinde 2700 Hz genişlik kullanılır.",
+  "deneme": 1
+ },
+ "qob-4": {
+  "iz": "5b84c82b",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "En geniş yer konuşmanındır. SSP kullanılır. Ortadaki işaretçiye yaklaşmayın.",
+  "deneme": 1
+ },
+ "qob-5": {
+  "iz": "66948288",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.9,
+  "duyulan": "Son bölüm karışıktır. Duyurular, kontest ve aciz durum frekansı buradadır.",
+  "deneme": 2
+ },
+ "qok-1": {
+  "iz": "bd4ec951",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Uydu, dünyanın üçte birini görür. Brezilya'dan Tayland'a, Norveç'ten Güney Afrika'ya.",
+  "deneme": 1
+ },
+ "qok-2": {
+  "iz": "3fe54381",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Kenara yaklaştıkça uydu ofkı iner, 5 derecenin altında binalar ve tepeler sinyali keser.",
+  "deneme": 1
+ },
+ "qok-3": {
+  "iz": "882aea22",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Amerika Birleşik Devletleri ve Japonya uyduyu görmez. Onlarla bu uydudan konuşulmaz.",
+  "deneme": 1
+ },
+ "qsl-01": {
+  "iz": "741e25b0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "İki amatör konuştuktan sonra birbirine kart yollar. Kart görüşmenin gerçekten yapıldığını belgeler.",
+  "deneme": 1
+ },
+ "qsl-02": {
+  "iz": "a87acd67",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Ön yüzde çağrı işareti büyük yazılır. Resim, istasyonu ya da yaşanan yeri anlatır.",
+  "deneme": 1
+ },
+ "qsl-03": {
+  "iz": "d55a85c8",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Arka yüzyıda görüşmenin kaydı durur. Kiminle, ne zaman, hangi frekansta, hangi modda ve kaç raporla?",
+  "deneme": 1
+ },
+ "qsl-04": {
+  "iz": "30e57f04",
+  "puan": 0.898,
+  "son": 0.643,
+  "tohum": 7,
+  "sure": 7.3,
+  "duyulan": "Kartpostayla ya da derneklerin QSL bürosuyla gider. Bugün internetten onaylamak da yaygındır. El OTW ve İQSL gibi.",
+  "deneme": 3
+ },
+ "rgir-1": {
+  "iz": "9cd1beab",
+  "puan": 0.959,
+  "son": 0.571,
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "Rölenin frekansını yazın. Bu röleyi duyduğunuz frekanstır. 145-600 MHz.",
+  "deneme": 3
+ },
+ "rgir-2": {
+  "iz": "f71401bc",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Kaydırmayı eksi 600 kHz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
+  "deneme": 3
+ },
+ "rgir-3": {
+  "iz": "33d39484",
+  "puan": 0.943,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Rölenin tonunu girin. Çoğunda 88,5 hertztir. Ton yanlışsa röle açılmaz.",
+  "deneme": 3
+ },
+ "rgir-4": {
+  "iz": "8327f7b8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Önce dinleyin, konuşan yoksa mandala basın, bir an bekleyin, sonra konuşun.",
+  "deneme": 1
+ },
+ "rgir-5": {
+  "iz": "7d46d1cb",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Mantıla basın ve söyleyin burası tango alfa 2 alfa indiya dinliyorum. Sizi duyan cevap verir.",
+  "deneme": 1
+ },
+ "rgir-6": {
+  "iz": "96c70720",
+  "puan": 0.936,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 8.5,
+  "duyulan": "UHF Röle'de kaydırma eksi 7,6 MHz'dir. 439-400'ü dinler, 431-800'den konuşursunuz.",
+  "deneme": 3
+ },
+ "roleler-01": {
+  "iz": "a0e1a62e",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "El tesisinin dalgası dağa çarpar, arkadaki istasyon sizi duymaz.",
+  "deneme": 1
+ },
+ "roleler-02": {
+  "iz": "a185df75",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Tepedeki röle zayıf sinyalinizi duyar. Siz ona alt frekanstan seslenirsiniz.",
+  "deneme": 1
+ },
+ "roleler-03": {
+  "iz": "d18fbd6e",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Röle aynı anda 600 kHz yukarıdan ve güçlü olarak yeniden yayar. Dağın iki yanı da duyar.",
+  "deneme": 1
+ },
+ "rst-01": {
+  "iz": "0a68b42a",
+  "puan": 0.956,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.4,
+  "duyulan": "RST sinyali 3 rakamla anlatır. Konuşurken ilk ikisi Morse 3'ü birden söylenir.",
+  "deneme": 3
+ },
+ "rst-02": {
+  "iz": "192b64a8",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "R anlaşılırlıktır. 1 hiç anlaşılmaz, 5 mükemmel anlaşılır.",
+  "deneme": 1
+ },
+ "rst-03": {
+  "iz": "4f14cf66",
+  "puan": 0.993,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "S sinyalin gücüdür, 1 zor duyulur, 9 çok güçlüdür, telsizin göstergesinden okunur.",
+  "deneme": 1
+ },
+ "rst-04": {
+  "iz": "ffe45ece",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "T morse tonunun temizliğidir. Birçok hırıltılı dokuz tertemizdir.",
+  "deneme": 1
+ },
+ "rst-05": {
+  "iz": "9306e675",
+  "puan": 0.969,
+  "son": 0.857,
+  "tohum": 42,
+  "sure": 5.4,
+  "duyulan": "Konteste herkes 5-9-9 verir. Morse uzun olmasın diye 9 yerine n gönderilir. 5-n-n.",
+  "deneme": 3
+ },
+ "siniflar-01": {
+  "iz": "78142ab1",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "A sınıfı bütün amatör bandlarda kendi istasyonundan konuşur. Kıtalar arası kısa dalga da ona açıktır.",
+  "deneme": 1
+ },
+ "siniflar-02": {
+  "iz": "01cad4f1",
+  "puan": 0.994,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "B sınıfı kendi istasyonundan 6 metre, 2 metre, 70 santim ve 23 santimde konuşur.",
+  "deneme": 1
+ },
+ "siniflar-03": {
+  "iz": "4a762a50",
+  "puan": 0.964,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.9,
+  "duyulan": "B sınıfı, kendi yaptığı en çok 5 wattlı cihazla 40 ve 10 metrede de konuşabilir.",
+  "deneme": 2
+ },
+ "siniflar-04": {
+  "iz": "827ea324",
+  "puan": 0.973,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "C sınıfı, kendi istasyonundan 2 metre ve 70 santimde konuşur. Gücü en çok 5 watt'tır.",
+  "deneme": 3
+ },
+ "siniflar-05": {
+  "iz": "1945fbd6",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "BVC sınıfı, BA sınıfının ya da derneğin istasyonunda, sorumlu operatörün gözetiminde bütün bantlarda konuşabilir.",
+  "deneme": 1
+ },
+ "soz-balun": {
+  "iz": "26c75718",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.3,
+  "duyulan": "Bağlun, kablo ile antenin arasına girer. Akımın kablonun dışından geri dönmesini önler.",
+  "deneme": 2
+ },
+ "soz-carpan": {
+  "iz": "6ebd734c",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Çarpan, konteste puanı katlayan sayıdır. Her yeni ülke ve bölge onu artırır.",
+  "deneme": 1
+ },
+ "soz-con": {
+  "iz": "db4dc3b3",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Contest, kısa sürede en çok istasyonla görüşme yarışıdır.",
+  "deneme": 1
+ },
+ "soz-cross": {
+  "iz": "af12835a",
+  "puan": 0.942,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Crossband, bir banta duyduğunu aynı anda öteki banta yayan istasyondur.",
+  "deneme": 3
+ },
+ "soz-dx": {
+  "iz": "2e79689a",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "DX uzak istasyon demektir. Kısa dalgada genelde başka bir ülke anlaşılır.",
+  "deneme": 3
+ },
+ "soz-dxcc": {
+  "iz": "0464f569",
+  "puan": 0.878,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "DXCC, 100 ayrı ülkeyle görüşüp onaylatanların aldığı ARRL ödülüdür.",
+  "deneme": 3
+ },
+ "soz-emp": {
+  "iz": "db2499fd",
+  "puan": 0.993,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Empedans, antenin akıma gösterdiği karşı koymadır. Telsiz genelde 50 ohmluk anten bekler.",
+  "deneme": 1
+ },
+ "soz-fon": {
+  "iz": "c78b5964",
+  "puan": 0.992,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Fonetik alfabe harfleri kelimeyle söylemektir. A için alfabe, B için bravo.",
+  "deneme": 1
+ },
+ "soz-hf": {
+  "iz": "0b1d7a6c",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.0,
+  "duyulan": "Hafe kısa dalgadır. 3 ile 30 MHz arası. Dalgası gökyüzünden sekip uzağa gidebilir.",
+  "deneme": 3
+ },
+ "soz-iyon": {
+  "iz": "47e6d131",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Ionosper, yerin 60 kilometreden çok üstündeki katmandır. Kısa dalgayı geri yansıtabilir.",
+  "deneme": 1
+ },
+ "soz-kay": {
+  "iz": "e8e777f3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır.",
+  "deneme": 1
+ },
+ "soz-kaz": {
+  "iz": "0ad1ed85",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Kazanç, antenin gücü bir yöne toplama becerisidir. Güçür etmez, dağılanı toplar.",
+  "deneme": 1
+ },
+ "soz-mhz": {
+  "iz": "b2a5ae9a",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "Megahertz, fekansın ölçüsüdür, saniyede 1 milyon titreşim.",
+  "deneme": 2
+ },
+ "soz-pep": {
+  "iz": "4227866c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Pep konuşurken vericinin çıktığı en yüksek güçtür.",
+  "deneme": 1
+ },
+ "soz-pile": {
+  "iz": "9d142693",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "PyLab, bir istasyonu çok kişinin aynı anda çağırmasıdır. Önce dinleyin, sonra kısa çağırın.",
+  "deneme": 1
+ },
+ "soz-role": {
+  "iz": "5023efd1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Röle, duyduğu sinyali güçlendirip yeniden yayan istasyondur.",
+  "deneme": 1
+ },
+ "soz-utc": {
+  "iz": "fdc0f4d5",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "UTC, bütün dünyanın ortak saatidir. Türkiye saati ondan 3 saat ileridir.",
+  "deneme": 3
+ },
+ "swl-1": {
+  "iz": "4074dc54",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Sevele, kısa dalga dinleyicisi demektir. Yayın yapmaz, yalnız dinler.",
+  "deneme": 1
+ },
+ "swl-2": {
+  "iz": "793d9a82",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Dinlemek için sınav gerekmez. Es es bir alan, bir radyo ve birkaç metre tel yeter.",
+  "deneme": 1
+ },
+ "swl-3": {
+  "iz": "535cd380",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Radyonuz yoksa internetten dinleyin. Dünyanın her yerinde herkese açık alıcılar var.",
+  "deneme": 1
+ },
+ "swl-4": {
+  "iz": "61301292",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Duyduğunu bu deftere yazın. Saat, frekens, çağrı işaretleri ve sinyal.",
+  "deneme": 1
+ },
+ "swl-5": {
+  "iz": "5f26c0ab",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Duyduğunuz istasyona dinleme raporu yollayın. Karşılığında QSL kartı gelebilir.",
+  "deneme": 3
+ },
+ "swl-6": {
+  "iz": "6566a20c",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "İsterseniz resmi sevele belgesi alın. Ücretsizdir e-Devlet'ten başvurulur.",
+  "deneme": 1
+ },
+ "swr-01": {
+  "iz": "81e980cd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 8.1,
+  "duyulan": "Severe, duran dalga oranı demektir. Telsizin gönderdiği gücün ne kadarının geri döndüğünü anlatır. Bir en iyisidir, sayı büyüdükçe geri dönen artar.",
+  "deneme": 1
+ },
+ "swr-02": {
+  "iz": "47007865",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "Severe 1. Pücün tamamı antene geçer, geri dönen olmaz. Hedef budur. Tam biri yakalamak ise zordur.",
+  "deneme": 1
+ },
+ "swr-03": {
+  "iz": "0a809f6c",
+  "puan": 0.949,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 7.2,
+  "duyulan": "Severe 1.5 Yüz vlatın 96'sı antene geçer, 4'ü geri döner, kayıp çok az, rahatça yayın yapılır.",
+  "deneme": 3
+ },
+ "swr-04": {
+  "iz": "20f57fd0",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.8,
+  "duyulan": "Severe 2. 100W'ın 89'u antene geçer, 11'i geri döner. Yayın yapılır ama birçok telsiz artık gücünü kısmaya başlar.",
+  "deneme": 1
+ },
+ "swr-05": {
+  "iz": "e57b302b",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.7,
+  "duyulan": "Severe 3. 100 Watt'ın 75'i antene geçer, 25'i geri döner, cihaz zorlanır. Yayından önce anteni ayarlayın.",
+  "deneme": 1
+ },
+ "swr-06": {
+  "iz": "28122892",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 9.2,
+  "duyulan": "Severa 10. Yüzbatın 33'ü antene geçer, 67'si geri döner. Kablo kopuk ya da anten yanlış olabilir. Yayın yapmayın, cihaz zarar görebilir.",
+  "deneme": 1
+ },
+ "swr-m1": {
+  "iz": "0357dd82",
+  "puan": 0.957,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "Severe metre telsizle antenin arasına girer, telsizi t, x yazan yere, antene ant yazan yere takın.",
+  "deneme": 3
+ },
+ "swr-m2": {
+  "iz": "8bdb3e02",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Gücünüze uygun kademeyi seçin. Yüz vaplık telsiz için çarpı 100, el telsizi için çarpı 10.",
+  "deneme": 1
+ },
+ "swr-m3": {
+  "iz": "7cfd1a63",
+  "puan": 0.964,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Frekans boşta kısa süre yayına basın. Biri bile giden gücü, öteki dönen gücü gösterir.",
+  "deneme": 1
+ },
+ "swr-m4": {
+  "iz": "23d908d9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Severe değerini iki ibrenin kesiştiği yerden okuyun. Kesişme sağa yakınsa severe düşüktür, bu iyidir.",
+  "deneme": 1
+ },
+ "swr-m5": {
+  "iz": "79f3ce82",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Kablolar ters takılırsa dönen güç çok, giden güç az görünür. Değer saçma çıkarsa önce buna bakın.",
+  "deneme": 1
+ },
+ "tanis-01": {
+  "iz": "474aaa4b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Telsizde arada operatör ve internet yoktur. Sizin anteniniz konuşur, karşı anten duyar.",
+  "deneme": 1
+ },
+ "tanis-02": {
+  "iz": "b4c41f00",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Enk telsiziyle çevrenize, röleyle şehre, iyi bir antenle dünyanın öbür ucuna ulaşırsınız.",
+  "deneme": 1
+ },
+ "tanis-03": {
+  "iz": "c8514e22",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.9,
+  "duyulan": "Amatör, acemi demek değildir. Bu işi para için değil, merakla yapan demektir. Kimi yarışır, kimi kendi antenini yapar, kimi uydudan görüşür.",
+  "deneme": 1
+ },
+ "tanis-04": {
+  "iz": "be28eb6a",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Buradaki tevsizi açın, sağa sola çevirin. Hışırtının içinde 3 sinyal gizli, üstüne gelince netleşir.",
+  "deneme": 1
+ },
+ "tanis-05": {
+  "iz": "27bcfcb9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Yayın yapmak için belge gerekir. 12 yaşını dolduran sınava girebilir.",
+  "deneme": 1
+ },
+ "tanitim-1": {
+  "iz": "988de39f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Bu telsizin arkasında internet yok, operatör yok.",
+  "deneme": 1
+ },
+ "tanitim-2": {
+  "iz": "4f485978",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Yalnız bir anten, bir de gökyüzü var.",
+  "deneme": 2
+ },
+ "tanitim-3": {
+  "iz": "d770b707",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Biri çağırır, hiç tanımadığı biri cevap verir.",
+  "deneme": 1
+ },
+ "tanitim-4": {
+  "iz": "7adc9d03",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Bu kanalda amatör tesisciliği izleyerek öğreneceksiniz. Kısa kısa çizimlerle.",
+  "deneme": 1
+ },
+ "tanitim-4a": {
+  "iz": "b39fe048",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Bu kanalda amatör telsizciliği izleyerek öğreneceksiniz.",
+  "deneme": 1
+ },
+ "tanitim-4b": {
+  "iz": "c6f28100",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Kısa kısa çizimlerle.",
+  "deneme": 1
+ },
+ "tanitim-4c": {
+  "iz": "2ba08305",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Bu kanalda amatör telsizcilik var. İzleyerek öğreneceksiniz.",
+  "deneme": 1
+ },
+ "tanitim-5": {
+  "iz": "6e5e4919",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Ben Tango Alfa 2 Alfa India, frekansta görüşmek üzere 73.",
+  "deneme": 1
+ },
+ "tanitim-swa": {
+  "iz": "f1140d2c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Belgeniz yok mu? Yine de bugün başlayabilirsiniz.",
+  "deneme": 1
+ },
+ "tanitim-swb": {
+  "iz": "47697ed6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz ilk hangi ülkeyi duymak isterdiniz?",
+  "deneme": 1
+ },
+ "tanitim-v13a": {
+  "iz": "924022e3",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Amatör tesiscilik sınavına kimler girebilir?",
+  "deneme": 1
+ },
+ "tanitim-v13b": {
+  "iz": "5de68cf4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizin evden ilk kim girerdi?",
+  "deneme": 1
+ },
+ "tanitim-v13x": {
+  "iz": "567a8823",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Amatör telsizcilik sınavına kimler girebilir?",
+  "deneme": 1
+ },
+ "tanitim-v13y": {
+  "iz": "862d6279",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Kimler amatör tesiscilik sınavına girebilir?",
+  "deneme": 1
+ },
+ "tanitim-v13z": {
+  "iz": "2d95f77f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Amatör telsizci olmak için sınava kimler girebilir?",
+  "deneme": 1
+ },
+ "tanitim-v14a": {
+  "iz": "4e72fbe0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sınavdan kaç puan almak gerekir?",
+  "deneme": 1
+ },
+ "tanitim-v14b": {
+  "iz": "aaaa939b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Siz hangi sınıfı istersiniz?",
+  "deneme": 2
+ },
+ "tanitim-v15a": {
+  "iz": "670998bc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Sınava nasıl başvurulur?",
+  "deneme": 1
+ },
+ "tanitim-v15b": {
+  "iz": "52d9c677",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.6,
+  "duyulan": "bağlantısı sitemizde.",
+  "deneme": 2
+ },
+ "tanitim-v16a": {
+  "iz": "35c67c97",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sınav ücreti ne zaman yatırılır?",
+  "deneme": 1
+ },
+ "tanitim-v16b": {
+  "iz": "e8238fa8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Ücretin Güncelini Kıyı Emniyetinin sitesinde bulursunuz.",
+  "deneme": 1
+ },
+ "tanitim-v17a": {
+  "iz": "eb6fffe8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.7,
+  "duyulan": "Sınav nasıl yapılır?",
+  "deneme": 2
+ },
+ "tanitim-v17b": {
+  "iz": "dbdb2a10",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Alıştırma soruları sitemizde.",
+  "deneme": 1
+ },
+ "tanitim-v18a": {
+  "iz": "6e6f7125",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Bu üç soruyu bilir misiniz?",
+  "deneme": 1
+ },
+ "tanitim-v18b": {
+  "iz": "48617b7e",
+  "puan": 0.72,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QRZ ne demek?",
+  "deneme": 3
+ },
+ "tanitim-v18c": {
+  "iz": "692846c0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "beni kim çağırıyor demektir.",
+  "deneme": 1
+ },
+ "tanitim-v18d": {
+  "iz": "6db0b651",
+  "puan": 0.947,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 1.8,
+  "duyulan": "Severi hangisi olamaz?",
+  "deneme": 3
+ },
+ "tanitim-v18e": {
+  "iz": "de910d00",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sıfır olamaz, en iyisi birdir.",
+  "deneme": 1
+ },
+ "tanitim-v18f": {
+  "iz": "b34f454e",
+  "puan": 0.938,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "WIKEY hangi ülkenin çağrı işaretidir?",
+  "deneme": 3
+ },
+ "tanitim-v18g": {
+  "iz": "f39e66d7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Doğru cevap Avustralya.",
+  "deneme": 1
+ },
+ "tanitim-v18h": {
+  "iz": "223177ba",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Kaçını bildiniz? Yorumlara yazın.",
+  "deneme": 1
+ },
+ "tanitim-v19a": {
+  "iz": "6c4c7121",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 1.7,
+  "duyulan": "A sınıfı ne yapabilir?",
+  "deneme": 3
+ },
+ "tanitim-v19b": {
+  "iz": "4a710418",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Çağrı işareti tango alfa ile başlar.",
+  "deneme": 3
+ },
+ "tanitim-v20a": {
+  "iz": "967fb273",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Peki B sınıfı neler yapabilir?",
+  "deneme": 1
+ },
+ "tanitim-v20b": {
+  "iz": "2b3b3521",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Çağrı işareti Tango Bravo ile başlar.",
+  "deneme": 1
+ },
+ "tanitim-v21a": {
+  "iz": "ff031bc7",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "B sınıfı kısa dalgada konuşabilir mi?",
+  "deneme": 1
+ },
+ "tanitim-v21b": {
+  "iz": "c42d28ed",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz kendi cihazınızı yapar mıydınız?",
+  "deneme": 1
+ },
+ "tanitim-v21c": {
+  "iz": "6c21fcd2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Evet, telsizini kendisi yaparsa.",
+  "deneme": 1
+ },
+ "tanitim-v21d": {
+  "iz": "9454e652",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Parçaları lehimler bobini sarar kutusuna yerleştirir.",
+  "deneme": 1
+ },
+ "tanitim-v21e": {
+  "iz": "e1403add",
+  "puan": 0.862,
+  "son": 0.643,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Gücü en çok 5 watt'tır. Buna QRP denir.",
+  "deneme": 3
+ },
+ "tanitim-v21f": {
+  "iz": "15bebdf0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Bu güçle bile başka ülkelere ulaşabilir.",
+  "deneme": 1
+ },
+ "tanitim-v22a": {
+  "iz": "d42ead41",
+  "puan": 0.973,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.0,
+  "duyulan": "C sınıfı ne yapabilir?",
+  "deneme": 3
+ },
+ "tanitim-v22b": {
+  "iz": "89a38254",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.8,
+  "duyulan": "Çare işareti Tango Bravo ile başlar. Tango çareli etkinlik işaretidir.",
+  "deneme": 2
+ },
+ "tanitim-v22c": {
+  "iz": "a8d47c93",
+  "puan": 0.956,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Tango Charlie ise etkinlik işaretidir. Geçici verilir.",
+  "deneme": 3
+ },
+ "tanitim-v23a": {
+  "iz": "5f6233a0",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "B ve C sınıfı bütün bantlarda konuşabilir mi?",
+  "deneme": 2
+ },
+ "tanitim-v23b": {
+  "iz": "726ff931",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Yakınınızdaki derneğe sorun.",
+  "deneme": 1
+ },
+ "tanitim-v23c": {
+  "iz": "eb5edef4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sorumlu operatör yanınızda olmalı.",
+  "deneme": 1
+ },
+ "tanitim-v24a": {
+  "iz": "5c2ba6f7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Çağrı işareti nasıl seçilir?",
+  "deneme": 1
+ },
+ "tanitim-v24b": {
+  "iz": "8c3e7749",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz hangi harfleri seçerdiniz?",
+  "deneme": 1
+ },
+ "tanitim-v25a": {
+  "iz": "b8ae97bf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Telsizde bazı harfler neden karışır?",
+  "deneme": 1
+ },
+ "tanitim-v25b": {
+  "iz": "ddf16875",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Çözümü sıradaki videoda.",
+  "deneme": 1
+ },
+ "tanitim-v26a": {
+  "iz": "e5b2244e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.0,
+  "duyulan": "Harfler neden kelimeyle söylenir?",
+  "deneme": 3
+ },
+ "tanitim-v26b": {
+  "iz": "6b0f61be",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz adınızı böyle söyleyebilir misiniz?",
+  "deneme": 1
+ },
+ "tanitim-v27a": {
+  "iz": "e74bd644",
+  "puan": 0.974,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Telsizde iki afabe var.",
+  "deneme": 2
+ },
+ "tanitim-v27b": {
+  "iz": "dffaf3ca",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Siz hangisini kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-v2a": {
+  "iz": "c86c9e96",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "İnternet yok. Telefonda çekmiyor. Telsiz yine konuşur. Peki nasıl?",
+  "deneme": 1
+ },
+ "tanitim-v2b": {
+  "iz": "298d5a11",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Konuşunca sesiniz radyo dalgasına dönüşür. Anten bu dalgayı havaya yayar.",
+  "deneme": 1
+ },
+ "tanitim-v2c": {
+  "iz": "2deba7b1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "Karşıdaki anten dalgayı yakalar, telsiz onu yeniden sese çevirir.",
+  "deneme": 2
+ },
+ "tanitim-v3a": {
+  "iz": "65711878",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Telsizle ne kadar uzağa ulaşırsınız?",
+  "deneme": 1
+ },
+ "tanitim-v3b": {
+  "iz": "87ba7d2f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Elinizdeki telsizle yakın çevreniz, birkaç kilometre.",
+  "deneme": 1
+ },
+ "tanitim-v3c": {
+  "iz": "7d1ba4db",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Araya röle girerse bütün şehir, röle tepededir. Sizi duyar, yeniden yayar.",
+  "deneme": 1
+ },
+ "tanitim-v3d": {
+  "iz": "3112073b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Kısa dalgada bütün dünya, dalga gökten seker, kıtaları aşar.",
+  "deneme": 1
+ },
+ "tanitim-v4a": {
+  "iz": "9d7838b4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Neden amatör diyoruz? Acemi olduğumuz için mi?",
+  "deneme": 1
+ },
+ "tanitim-v4b": {
+  "iz": "5a71633e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz olsanız hangisini yapardınız?",
+  "deneme": 1
+ },
+ "tanitim-v5a": {
+  "iz": "7f175b3f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.0,
+  "duyulan": "Bu hışırtının içinde 3 sinyal gizli. Bulabilir misiniz?",
+  "deneme": 2
+ },
+ "tanitim-v5b": {
+  "iz": "b61578f3",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Bu Morse kısa ve uzun sesler,",
+  "deneme": 1
+ },
+ "tanitim-v5c": {
+  "iz": "546dba16",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Bu FT8, bilgisayarlar konuşuyor.",
+  "deneme": 1
+ },
+ "tanitim-v5d": {
+  "iz": "6231d50b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Bu da insan sesi, mikrofona konuşuyor.",
+  "deneme": 1
+ },
+ "tanitim-v5e": {
+  "iz": "18193489",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Üçü de 40 metre bandında. Sitemizde telsizi siz çevirin.",
+  "deneme": 1
+ },
+ "tanitim-v6a": {
+  "iz": "52e45d1d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Görüşme bitti. Şimdi deftere yazılır. Bu deftere log denir.",
+  "deneme": 1
+ },
+ "tanitim-v6b": {
+  "iz": "eeb81358",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Çağrı işaretini, saati, frekansı, modu ve raporu yazın.",
+  "deneme": 1
+ },
+ "tanitim-v6c": {
+  "iz": "9fa8b191",
+  "puan": 0.95,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.0,
+  "duyulan": "Türkiye saatinden 3 saat çıkarın, UTC saatini bulursunuz.",
+  "deneme": 3
+ },
+ "tanitim-v7a": {
+  "iz": "fe11a8fa",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Amatör telsizici nasıl olunur? Uçadım da anlatalım.",
+  "deneme": 1
+ },
+ "tanitim-v7b": {
+  "iz": "b408c165",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Sınavı kazanınca belge ve çağrı işareti alırsınız.",
+  "deneme": 1
+ },
+ "tanitim-v7c": {
+  "iz": "f57e668c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Sonra telsizinizi kurar, ilk çağrınızı yaparsınız.",
+  "deneme": 1
+ },
+ "tanitim-v7x": {
+  "iz": "44219aa8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Nasıl amatör telsizci olunur? Bunu 3 adımda anlatalım.",
+  "deneme": 1
+ },
+ "tanitim-v7y": {
+  "iz": "85cd961a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Amatör telsizci nasıl olunur? 3 adımda anlatalım.",
+  "deneme": 1
+ },
+ "tanitim-v7z": {
+  "iz": "ea96fd8b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.4,
+  "duyulan": "Amatör telsizci olmak için ne yapılır, üç adım da anlatalım.",
+  "deneme": 3
+ },
+ "tus-f1": {
+  "iz": "15a82998",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Büyük düğme frekansı değiştirir. Ses doğal duyulana kadar yavaşça çevirin.",
+  "deneme": 1
+ },
+ "tus-f2": {
+  "iz": "ca36bb18",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Bant düğmesi bir banttan ötekine geçirir. Anteniniz de o banda uygun olmalı.",
+  "deneme": 1
+ },
+ "tus-f3": {
+  "iz": "3ab78d56",
+  "puan": 0.959,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Mod düğmesi, 40 metrede konuşmak için LSB, 20 metrede USB seçilir.",
+  "deneme": 3
+ },
+ "tus-f4": {
+  "iz": "bcacacd6",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.1,
+  "duyulan": "RF kazancı alıcının hassasiyetidir, bant çok gürültülüyse biraz kısın.",
+  "deneme": 3
+ },
+ "tus-f5": {
+  "iz": "6fda07ec",
+  "puan": 0.843,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "Nebe, Noise Blanker, tık tık eden paraziti siler. Nere, Noise Reduction, arkadaki hışırtıyı azaltır.",
+  "deneme": 3
+ },
+ "tus-f6": {
+  "iz": "6aa3efb4",
+  "puan": 0.991,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Split açıkken bir frekansta dinler, başka frekansta çağırırsınız.",
+  "deneme": 1
+ },
+ "tus-f7": {
+  "iz": "b46e733a",
+  "puan": 0.957,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Tuner anteni tesize uydurur. Boş bir frekansta düşük güçle ayarlayın.",
+  "deneme": 3
+ },
+ "tus-f8": {
+  "iz": "78298676",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Mikrofon kazancı. A-Ece göstergesi sınırı aşmasın yoksa sesiniz bozulur.",
+  "deneme": 1
+ },
+ "tus-h1": {
+  "iz": "8ac77436",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Mandal, yani PTT, basınca konuşursunuz, bırakınca dinlersiniz. Bastıktan sonra bir an bekleyin.",
+  "deneme": 1
+ },
+ "tus-h2": {
+  "iz": "6a398b14",
+  "puan": 0.983,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Ses düğmesi. Yalnız sizin duyduğunuz sesi açar, karşı tarafa etkilemez.",
+  "deneme": 1
+ },
+ "tus-h3": {
+  "iz": "7ead7233",
+  "puan": 0.936,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.4,
+  "duyulan": "Squatch, boştaki hışırtıyı keser. Fazla yükseltirseniz zayıf istasyonu da susturur.",
+  "deneme": 3
+ },
+ "tus-h4": {
+  "iz": "70e7a424",
+  "puan": 0.973,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.5,
+  "duyulan": "VFO ve hafıza. VFO'da frekansı siz yazarsınız, sık kullandığınızı hafızaya alırsınız.",
+  "deneme": 2
+ },
+ "tus-h5": {
+  "iz": "eeb47105",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Ton, rölenin anahtarıdır. Yanlışsa röle sizi duyar ama açılmaz.",
+  "deneme": 1
+ },
+ "tus-h6": {
+  "iz": "d34fb525",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Güç düğmesi. Yakın role için düşük güç yeter, pil de uzun gider.",
+  "deneme": 1
+ },
+ "yansima-ay": {
+  "iz": "84f14c12",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.4,
+  "duyulan": "Sinyal aya çarpar ve geri döner. Gidiş dönüşü 2,5 saniye sürer. Ayı aynı anda gören iki istasyon konuşabilir.",
+  "deneme": 2
+ },
+ "yansima-meteor": {
+  "iz": "bcdb7364",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 9.4,
+  "duyulan": "Gökteşi yanarken arkasında ionlu bir iz bırakır, sinyal bu izle çarpar, kısacık bir an uzağa iner, bu kısa ana dijital MSK 144 modu yetişir.",
+  "deneme": 2
+ },
+ "yansima-ucak": {
+  "iz": "9de317e2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Sinyal yüksekten geçen uçağın gövdesine çarpar. Uçak geçene kadar birkaç dakika konuşabilirsiniz.",
+  "deneme": 1
+ },
+ "yansima-yagmur": {
+  "iz": "26f21a23",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Sinyal fırtına bulutundaki yağmur damlalarına çarpıp dağılır. Damlalar hareket ettiği için ses hırıltılı gelir.",
+  "deneme": 1
+ },
+ "yol-01": {
+  "iz": "bba0aa65",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Buradan başlayın. Dersler sırayla gider.",
+  "deneme": 1
+ },
+ "yol-02": {
+  "iz": "cb743a82",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Bir dersi bitirdikçe sinyaliniz biraz daha uzağa ulaşır.",
+  "deneme": 1
+ }
+}
