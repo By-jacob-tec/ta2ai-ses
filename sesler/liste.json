@@ -621,13 +621,13 @@
   "deneme": 1
  },
  "blg-s": {
-  "iz": "7676fdf0",
-  "puan": 0.994,
-  "son": 0.929,
-  "tohum": 7,
-  "sure": 6.9,
-  "duyulan": "Başka bir bölgeye gidince işaretinizin sonuna oranın rakamı eklenir. Tango alfa 2 alfa indiya bölü 3.",
-  "deneme": 1
+  "iz": "6b351b2c",
+  "puan": 0.96,
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 6.1,
+  "duyulan": "Başka bir bölgeye gidince işaretinizin sonuna oranı rakama eklenir. Tango alfa 2 alfa ingya kesme 3.",
+  "deneme": 3
  },
  "boy-01": {
   "iz": "21ccffc0",
@@ -1197,21 +1197,21 @@
   "deneme": 1
  },
  "ek-am": {
-  "iz": "47ce9669",
-  "puan": 0.985,
+  "iz": "41641e46",
+  "puan": 0.886,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 3.0,
-  "duyulan": "Bölü am, uçaktan konuşuyorum demektir.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "Ango Alpha 2 halka indi Aeronautical Mobile diye söylenir. Uçaktan konuşuyorsunuz demektir.",
+  "deneme": 3
  },
  "ek-dl": {
-  "iz": "6df30d3b",
-  "puan": 0.945,
+  "iz": "9954b29b",
+  "puan": 0.958,
   "son": 0.857,
   "tohum": 7,
   "sure": 6.8,
-  "duyulan": "Başka ülkede ek başa gelir o ülkenin ön eti. Almanya'da Delta Lima bölü Tango Alpha 2 Alpha indi olur.",
+  "duyulan": "Başka ülkede ek başa gelir o ülkenin ön eki. Almanya'da Delta Lima, Kesme, Tango Alpha 2 Alpha indi olur.",
   "deneme": 3
  },
  "ek-g": {
@@ -1224,31 +1224,31 @@
   "deneme": 1
  },
  "ek-m": {
-  "iz": "5475b190",
-  "puan": 1.0,
+  "iz": "64a2cd5b",
+  "puan": 0.913,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 2.6,
-  "duyulan": "Bölüme, araçtan konuşuyorum demektir.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 4.8,
+  "duyulan": "Hangi alfa iki alfa indiyor? Mobile diye söylenir. Araçtan konuşuyorsunuz demektir.",
+  "deneme": 3
  },
  "ek-mm": {
-  "iz": "66728258",
-  "puan": 1.0,
+  "iz": "b10bc069",
+  "puan": 0.902,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 4.2,
-  "duyulan": "Bölümeme, denizdeki bir tekneden konuşuyorum demektir.",
-  "deneme": 1
+  "tohum": 42,
+  "sure": 6.4,
+  "duyulan": "Ango Alfa, İçi Alfa India, Maritime Mobile diye söylenir. Denizde bir teknedesiniz demektir.",
+  "deneme": 3
  },
  "ek-p": {
-  "iz": "c3f2873d",
-  "puan": 0.992,
+  "iz": "2bd76a7b",
+  "puan": 0.92,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.0,
-  "duyulan": "Bölü P, taşınabilir istasyon demektir. Dağda, kampta, sahilde kullanılır.",
-  "deneme": 1
+  "sure": 5.6,
+  "duyulan": "Ango Alpha 2 Alpha India Portable diye söylenir. Taşınabilir istasyondur dağda, kampta, sahilde.",
+  "deneme": 3
  },
  "ek-q": {
   "iz": "add2f76f",
@@ -2160,13 +2160,13 @@
   "deneme": 1
  },
  "harf-65": {
-  "iz": "19232f1b",
-  "puan": 0.75,
-  "son": 0.75,
-  "tohum": 64,
+  "iz": "5d2b65dd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
   "sure": 1.0,
-  "duyulan": "Bülü.",
-  "deneme": 6
+  "duyulan": "kesme",
+  "deneme": 2
  },
  "hazirlik-01": {
   "iz": "4332fd2d",
