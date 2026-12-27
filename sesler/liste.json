@@ -621,12 +621,12 @@
   "deneme": 1
  },
  "blg-s": {
-  "iz": "6b351b2c",
-  "puan": 0.96,
-  "son": 0.857,
-  "tohum": 21,
-  "sure": 6.1,
-  "duyulan": "Başka bir bölgeye gidince işaretinizin sonuna oranı rakama eklenir. Tango alfa 2 alfa ingya kesme 3.",
+  "iz": "d041c743",
+  "puan": 0.994,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 6.6,
+  "duyulan": "Başka bir bölgeye gidince işaretinizin sonuna o bölgenin rakamı eklenir. Tango alfa 2 alfa indiya kesme 3.",
   "deneme": 3
  },
  "boy-01": {
@@ -1197,22 +1197,22 @@
   "deneme": 1
  },
  "ek-am": {
-  "iz": "41641e46",
-  "puan": 0.886,
-  "son": 1.0,
-  "tohum": 21,
-  "sure": 5.0,
-  "duyulan": "Ango Alpha 2 halka indi Aeronautical Mobile diye söylenir. Uçaktan konuşuyorsunuz demektir.",
+  "iz": "027d47f1",
+  "puan": 0.885,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "Uçaktan konuşuyorsanız, sonuna Aeronautical Mobile dersiniz.",
   "deneme": 3
  },
  "ek-dl": {
-  "iz": "9954b29b",
-  "puan": 0.958,
-  "son": 0.857,
+  "iz": "06b5dd34",
+  "puan": 0.994,
+  "son": 0.929,
   "tohum": 7,
-  "sure": 6.8,
-  "duyulan": "Başka ülkede ek başa gelir o ülkenin ön eki. Almanya'da Delta Lima, Kesme, Tango Alpha 2 Alpha indi olur.",
-  "deneme": 3
+  "sure": 6.1,
+  "duyulan": "Başka ülkede ek başa gelir o ülkenin ön eki. Almanya'da delta lima kesme tango alfa 2 alfa indiya.",
+  "deneme": 1
  },
  "ek-g": {
   "iz": "22d9b92c",
@@ -1224,30 +1224,30 @@
   "deneme": 1
  },
  "ek-m": {
-  "iz": "64a2cd5b",
-  "puan": 0.913,
-  "son": 1.0,
-  "tohum": 21,
-  "sure": 4.8,
-  "duyulan": "Hangi alfa iki alfa indiyor? Mobile diye söylenir. Araçtan konuşuyorsunuz demektir.",
+  "iz": "adcea435",
+  "puan": 0.951,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Araçtan konuşuyorsanız sonuna mobile dersiniz.",
   "deneme": 3
  },
  "ek-mm": {
-  "iz": "b10bc069",
+  "iz": "bf69ba73",
   "puan": 0.902,
-  "son": 1.0,
-  "tohum": 42,
-  "sure": 6.4,
-  "duyulan": "Ango Alfa, İçi Alfa India, Maritime Mobile diye söylenir. Denizde bir teknedesiniz demektir.",
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 4.6,
+  "duyulan": "Denizde bir teknedeyseniz sonuna Maritime Mobile dersiniz.",
   "deneme": 3
  },
  "ek-p": {
-  "iz": "2bd76a7b",
-  "puan": 0.92,
-  "son": 1.0,
+  "iz": "e78add37",
+  "puan": 0.971,
+  "son": 0.857,
   "tohum": 7,
-  "sure": 5.6,
-  "duyulan": "Ango Alpha 2 Alpha India Portable diye söylenir. Taşınabilir istasyondur dağda, kampta, sahilde.",
+  "sure": 5.2,
+  "duyulan": "Dağda, kampta, sahilde taşınabilir istasyon kurduysanız, sonuna Portable dersiniz.",
   "deneme": 3
  },
  "ek-q": {
