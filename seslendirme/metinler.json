@@ -2006,5 +2006,61 @@
  "ek-q": {
   "ekran": "QRP, düşük güç demektir. Çağrı işaretinin eki değildir, sonuna yazılmaz.",
   "okunan": "Kyu ar pi, düşük güç demektir. Çağrı işaretinin eki değildir, sonuna yazılmaz."
+ },
+ "tanitim-v28a": {
+  "ekran": "Telsiz alfabesini baştan sona bilir misiniz?",
+  "okunan": "Telsiz alfabesini baştan sona bilir misiniz?"
+ },
+ "tanitim-v28b": {
+  "ekran": "Siz adınızı bu harflerle söyleyebilir misiniz?",
+  "okunan": "Siz adınızı bu harflerle söyleyebilir misiniz?"
+ },
+ "tanitim-v29a": {
+  "ekran": "Hangi belgeyle hangi telsiz kullanılır?",
+  "okunan": "Hangi belgeyle hangi telsiz kullanılır?"
+ },
+ "tanitim-v29b": {
+  "ekran": "Siz hangi telsizle başlardınız?",
+  "okunan": "Siz hangi telsizle başlardınız?"
+ },
+ "tanitim-v30a": {
+  "ekran": "İlk telsiz hangisi olmalı?",
+  "okunan": "İlk telsiz hangisi olmalı?"
+ },
+ "tanitim-v30b": {
+  "ekran": "Sizin ilk telsiziniz hangisiydi?",
+  "okunan": "Sizin ilk telsiziniz hangisiydi?"
+ },
+ "tanitim-v31a": {
+  "ekran": "Araç telsizi evde de kullanılır mı?",
+  "okunan": "Araç telsizi evde de kullanılır mı?"
+ },
+ "tanitim-v31b": {
+  "ekran": "Siz araçta mı kullanırdınız, evde mi?",
+  "okunan": "Siz araçta mı kullanırdınız, evde mi?"
+ },
+ "tanitim-v32a": {
+  "ekran": "Bir telsizle bütün dünyayla konuşulur mu?",
+  "okunan": "Bir telsizle bütün dünyayla konuşulur mu?"
+ },
+ "tanitim-v32b": {
+  "ekran": "Siz ilk hangi ülkeyi arardınız?",
+  "okunan": "Siz ilk hangi ülkeyi arardınız?"
+ },
+ "tanitim-v33a": {
+  "ekran": "İkinci el telsiz alırken neye bakılır?",
+  "okunan": "İkinci el telsiz alırken neye bakılır?"
+ },
+ "tanitim-v33b": {
+  "ekran": "Siz ikinci el alır mıydınız?",
+  "okunan": "Siz ikinci el alır mıydınız?"
+ },
+ "tanitim-v34a": {
+  "ekran": "VHF nerede iyidir?",
+  "okunan": "Vehafe nerede iyidir?"
+ },
+ "tanitim-v34b": {
+  "ekran": "Siz en uzak nereye ulaştınız?",
+  "okunan": "Siz en uzak nereye ulaştınız?"
  }
 }
