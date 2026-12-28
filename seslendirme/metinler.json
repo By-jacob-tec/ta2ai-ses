@@ -2380,8 +2380,8 @@
   "okunan": "Siz şehirde, vehafe mi, uhafe mi kullanıyorsunuz?"
  },
  "aprs-0": {
-  "ekran": "APRS, telsizle konum göndermektir. Cihaz yerini GPS ile bulur, kısa bir ses olarak yayınlar.",
-  "okunan": "A pe re se, telsizle konum göndermektir. Cihaz yerini ci pi es ile bulur, kısa bir ses olarak yayınlar."
+  "ekran": "APRS, konumunuzu telsizle göndermektir. Cihaz yerini GPS ile bulur, kısa bir ses olarak yayınlar.",
+  "okunan": "A pe re se, konumunuzu telsizle göndermektir. Cihaz yerini ci pi es ile bulur, kısa bir ses olarak yayınlar."
  },
  "aprs-1": {
   "ekran": "Tepedeki istasyon paketi duyar ve tekrarlar. Ona digipeater denir, kısaca digi.",
