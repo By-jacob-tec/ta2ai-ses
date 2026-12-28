@@ -3770,6 +3770,42 @@
   "duyulan": "SOTA, dağ zirvelerinde yapılır. Dört ayrı istasyonla görüşme gerekir.",
   "deneme": 1
  },
+ "qbk-0": {
+  "iz": "09c1b819",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Bik'ın uydudan hiç susmadan gelen işaret sinyalidir. Dar bantta 3 tane vardır, başta, ortada ve sonda.",
+  "deneme": 1
+ },
+ "qbk-1": {
+  "iz": "78e1b0d9",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.2,
+  "duyulan": "En en bir ısındıkça ekrandaki her şey birlikte kayar. Bikın kırmızı yerinden çıkar, frekanslar yanlış görünür.",
+  "deneme": 2
+ },
+ "qbk-2": {
+  "iz": "eb9ff627",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.9,
+  "duyulan": "Ortadaki bikanı 10489,750'ye getirin. O yerine oturunca bütün bant yerine oturur.",
+  "deneme": 3
+ },
+ "qbk-3": {
+  "iz": "24b126ef",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.7,
+  "duyulan": "Kendi sinyaliniz bir kından güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
+  "deneme": 2
+ },
  "qo-ant": {
   "iz": "0e668a9c",
   "puan": 0.962,
@@ -3942,12 +3978,12 @@
   "deneme": 1
  },
  "qob-1": {
-  "iz": "64ca2d86",
-  "puan": 1.0,
+  "iz": "dcab3f09",
+  "puan": 0.988,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.4,
-  "duyulan": "Kırmızı yerler işaretçilerindir. Baş, orta ve son buralarda yayın yapılmaz.",
+  "sure": 6.1,
+  "duyulan": "Kırmızı yerler bıkınların yani işaret sinyallerinindir. Baş, orta ve son buralarda yayın yapılmaz.",
   "deneme": 1
  },
  "qob-2": {
@@ -3969,12 +4005,12 @@
   "deneme": 1
  },
  "qob-4": {
-  "iz": "5b84c82b",
-  "puan": 0.962,
+  "iz": "bc6d0913",
+  "puan": 0.968,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.5,
-  "duyulan": "En geniş yer konuşmanındır. SSP kullanılır. Ortadaki işaretçiye yaklaşmayın.",
+  "sure": 5.2,
+  "duyulan": "En geniş yer konuşmanındır. SSB kullanılır. Ortadaki bir kına yaklaşmayın.",
   "deneme": 1
  },
  "qob-5": {
