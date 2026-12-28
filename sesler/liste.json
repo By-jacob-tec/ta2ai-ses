@@ -3329,14 +3329,23 @@
   "duyulan": "Avcı aktivatörü arayıp bulan istasyon. İngilizcesi Hunter, sota da Chaser.",
   "deneme": 3
  },
- "pj-2": {
-  "iz": "60bb6345",
-  "puan": 0.899,
+ "pj-10": {
+  "iz": "0b1ac571",
+  "puan": 0.948,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 7.5,
-  "duyulan": "Referans. Parkın numarası. Türkiye'dekiler potada tere ile başlar. WWFF programında taf ile başlar.",
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "44, flora faunanın sayısıdır. CQ44 diye çağrılır ve daha da 73'ten sonra da söylenir.",
   "deneme": 3
+ },
+ "pj-2": {
+  "iz": "adf89785",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Referans, parkın numarası, Türkiye'dekiler, potata tereğiyle floral faunada tafile başlar.",
+  "deneme": 1
  },
  "pj-3": {
   "iz": "d0121088",
@@ -3519,13 +3528,13 @@
   "deneme": 1
  },
  "pu-1": {
-  "iz": "65b8976e",
-  "puan": 0.882,
+  "iz": "09a4ac6f",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.8,
-  "duyulan": "WWFF, doğa alanlarında yapılır. 44 görüşme gerekir, günlere bölebilirsiniz.",
-  "deneme": 3
+  "sure": 6.1,
+  "duyulan": "Bu programın adı Flora Fauna. Doğa alanlarında yapılır. 44 görüşme gerekir günlere bölebilirsiniz.",
+  "deneme": 1
  },
  "pu-2": {
   "iz": "9fe9deb0",
