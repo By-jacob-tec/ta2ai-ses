@@ -2112,11 +2112,35 @@
   "okunan": "Taym slot seçin. Bir, ya da iki. Konuşmanız, o zaman diliminde gider."
  },
  "da-4": {
-  "ekran": "Talkgroup, konuşma grubudur. 286 Türkiye grubudur.",
-  "okunan": "Tok grup, konuşma grubudur. İki yüz seksen altı, Türkiye grubudur."
+  "ekran": "Talkgroup, konuşma grubudur. Sizi kimlerin duyacağını bu numara belirler.",
+  "okunan": "Tok grup, konuşma grubudur. Sizi kimlerin duyacağını, bu numara belirler."
  },
  "da-5": {
-  "ekran": "Önce dinleyin. Grup boşsa mandala basın, çağrı işaretinizi söyleyin.",
-  "okunan": "Önce dinleyin. Grup boşsa mandala basın, çağrı işaretinizi söyleyin."
+  "ekran": "Doğru grubu seçin ve dinleyin. Boşsa mandala basın, çağrı işaretinizi söyleyin.",
+  "okunan": "Doğru grubu seçin, ve dinleyin. Boşsa mandala basın, çağrı işaretinizi söyleyin."
+ },
+ "dg-0": {
+  "ekran": "286 Türkiye genel çağrı grubudur. Uzun sohbet için başka gruba geçilir.",
+  "okunan": "İki yüz seksen altı, Türkiye genel çağrı grubudur. Uzun sohbet için, başka gruba geçilir."
+ },
+ "dg-1": {
+  "ekran": "İl grubunda 286’nın yanına plaka kodu gelir. 28616 Bursa, 28674 Bartın.",
+  "okunan": "İl grubunda, iki yüz seksen altının yanına plaka kodu gelir. Sonu on altı olan Bursa, yetmiş dört olan Bartın."
+ },
+ "dg-2": {
+  "ekran": "9 yerel gruptur. Yalnız o röleyi dinleyenler duyar, internete çıkmaz.",
+  "okunan": "Dokuz, yerel gruptur. Yalnız o röleyi dinleyenler duyar, internete çıkmaz."
+ },
+ "dg-3": {
+  "ekran": "99 rölesiz konuşma içindir. İki telsiz birbirini doğrudan duyar.",
+  "okunan": "Doksan dokuz, rölesiz konuşma içindir. İki telsiz, birbirini doğrudan duyar."
+ },
+ "dg-4": {
+  "ekran": "Özel çağrıda gruba değil, tek bir DMR ID’ye seslenirsiniz. Gizli konuşma değildir.",
+  "okunan": "Özel çağrıda, gruba değil, tek bir di em ar ay diye seslenirsiniz. Gizli konuşma değildir."
+ },
+ "dg-5": {
+  "ekran": "Ses denemesi 286997’ye özel çağrıyla yapılır. Sesiniz size geri gelir.",
+  "okunan": "Ses denemesi, özel çağrıyla yapılır. Konuşursunuz, sesiniz size geri gelir."
  }
 }
