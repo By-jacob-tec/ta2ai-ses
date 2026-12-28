@@ -4148,6 +4148,42 @@
   "duyulan": "Siz hangisini kullanıyorsunuz?",
   "deneme": 1
  },
+ "tanitim-v28a": {
+  "iz": "3b749a03",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Tensiz alfabesini baştan sona bilir misiniz?",
+  "deneme": 1
+ },
+ "tanitim-v28b": {
+  "iz": "5a40ad06",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz adınızı bu harflerle söyleyebilir misiniz?",
+  "deneme": 1
+ },
+ "tanitim-v29a": {
+  "iz": "3372f3b7",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Hangi belge ile hangi telsiz kullanılır?",
+  "deneme": 1
+ },
+ "tanitim-v29b": {
+  "iz": "bc7ebe22",
+  "puan": 0.963,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz hangi telsizde başlardınız?",
+  "deneme": 1
+ },
  "tanitim-v2a": {
   "iz": "c86c9e96",
   "puan": 1.0,
@@ -4174,6 +4210,96 @@
   "sure": 4.1,
   "duyulan": "Karşıdaki anten dalgayı yakalar, telsiz onu yeniden sese çevirir.",
   "deneme": 2
+ },
+ "tanitim-v30a": {
+  "iz": "65d49d47",
+  "puan": 0.93,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "İptelsiz hangisi olmalı?",
+  "deneme": 3
+ },
+ "tanitim-v30b": {
+  "iz": "b72e0471",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizin ilk telsiziniz hangisiydi?",
+  "deneme": 1
+ },
+ "tanitim-v31a": {
+  "iz": "28ba6407",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Araç telsizi evde de kullanılır mı?",
+  "deneme": 1
+ },
+ "tanitim-v31b": {
+  "iz": "599b71ed",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz araçta mı kullanırdınız, evde mi?",
+  "deneme": 1
+ },
+ "tanitim-v32a": {
+  "iz": "f25b494b",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Bir telsizde bütün dünyayla konuşulur mu?",
+  "deneme": 1
+ },
+ "tanitim-v32b": {
+  "iz": "68e57131",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz ilk hangi ülkeyi arardınız?",
+  "deneme": 1
+ },
+ "tanitim-v33a": {
+  "iz": "e26adfbf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "İkinci el telsiz alırken neye bakılır?",
+  "deneme": 3
+ },
+ "tanitim-v33b": {
+  "iz": "af10ce3a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.8,
+  "duyulan": "Siz ikinci el alır mıydınız?",
+  "deneme": 1
+ },
+ "tanitim-v34a": {
+  "iz": "a1174a01",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.0,
+  "duyulan": "Ve hafe nerede iyidir?",
+  "deneme": 3
+ },
+ "tanitim-v34b": {
+  "iz": "e6fc68b3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Siz en uzak nereye ulaştınız?",
+  "deneme": 1
  },
  "tanitim-v3a": {
   "iz": "65711878",
