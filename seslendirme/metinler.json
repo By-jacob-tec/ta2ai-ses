@@ -2370,5 +2370,13 @@
  "pj-10": {
   "ekran": "44: Flora Fauna’nın sayısı. “CQ 44” diye çağrılır, vedada 73’ten sonra da söylenir.",
   "okunan": "Kırk dört. Flora Faunanın sayısıdır. Si kyu kırk dört diye çağrılır, vedada yetmiş üçten sonra da söylenir."
+ },
+ "tanitim-v35a": {
+  "ekran": "Şehir içinde hangi bant daha iyi?",
+  "okunan": "Şehir içinde hangi bant daha iyi?"
+ },
+ "tanitim-v35b": {
+  "ekran": "Siz şehirde VHF mi, UHF mi kullanıyorsunuz?",
+  "okunan": "Siz şehirde, vehafe mi, uhafe mi kullanıyorsunuz?"
  }
 }
