@@ -189,13 +189,13 @@
   "deneme": 3
  },
  "apay-3": {
-  "iz": "176c9d92",
-  "puan": 0.978,
+  "iz": "3148df47",
+  "puan": 0.956,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 5.5,
-  "duyulan": "Icipet, paketin kaç kez tekrarlanacağını söyler. Arabada 2, evde 1 tekrar yeter.",
-  "deneme": 2
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Burası DigiPad, paketin kaç kez tekrarlanacağı, arabada 2, evde 1 tekrar yeter.",
+  "deneme": 3
  },
  "apay-4": {
   "iz": "22797a75",
@@ -261,12 +261,12 @@
   "deneme": 3
  },
  "aprs-1": {
-  "iz": "c11cab7b",
-  "puan": 0.95,
-  "son": 0.857,
-  "tohum": 42,
-  "sure": 4.0,
-  "duyulan": "Tepedeki istasyon paketi duyar ve tekrarlar. Adı Digipitış, kısaca Digi.",
+  "iz": "c4e3420b",
+  "puan": 0.954,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Tepedeki istasyon paketi duyar ve tekrarlar. Ona digipiter denir, kısaca digi.",
   "deneme": 3
  },
  "aprs-2": {
@@ -288,12 +288,12 @@
   "deneme": 1
  },
  "apsi-0": {
-  "iz": "d479079f",
-  "puan": 0.977,
+  "iz": "2dec5047",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.9,
-  "duyulan": "10 saniyede bir gönderirseniz rekens dolar, paketler çarpışır, çoğu duyulmaz.",
+  "sure": 5.3,
+  "duyulan": "10 saniyede bir göndermek frekansı doldurur. Paketler çarpışır, çoğu duyulmaz.",
   "deneme": 1
  },
  "apsi-1": {
@@ -333,13 +333,13 @@
   "deneme": 1
  },
  "apso-2": {
-  "iz": "2133f1ad",
-  "puan": 0.964,
-  "son": 0.929,
-  "tohum": 7,
-  "sure": 2.5,
-  "duyulan": "Sonunda 7 varsa ev telsizidir.",
-  "deneme": 1
+  "iz": "a3ecf337",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.2,
+  "duyulan": "Sonunda 7 varsa evde taşınan telsizdir.",
+  "deneme": 2
  },
  "apso-3": {
   "iz": "0645abf9",
@@ -360,12 +360,12 @@
   "deneme": 1
  },
  "apso-5": {
-  "iz": "53c8461a",
-  "puan": 0.892,
-  "son": 1.0,
+  "iz": "f19c2347",
+  "puan": 0.914,
+  "son": 0.714,
   "tohum": 42,
-  "sure": 2.8,
-  "duyulan": "Sonunda on varsay geyik dış, internete geçit.",
+  "sure": 3.3,
+  "duyulan": "Sonunda on varsa internete geçittir. Yani iGate.",
   "deneme": 3
  },
  "apso-6": {
