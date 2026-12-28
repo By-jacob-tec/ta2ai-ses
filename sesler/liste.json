@@ -3122,6 +3122,420 @@
   "duyulan": "enrikyoarzek.com amatörlerin rehberidir. Çağrı işaretinizi yazan sizi bulur. Logonuzu da orada tutabilirsiniz.",
   "deneme": 3
  },
+ "pc-0": {
+  "iz": "90d1257e",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Sayılış, avcı nerede olursa olsun geçerlidir.",
+  "deneme": 1
+ },
+ "pc-1": {
+  "iz": "ff03c0e4",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Sayılmaz, yer rolesi geçersizdir, doğrudan konuşmak gerekir.",
+  "deneme": 1
+ },
+ "pc-2": {
+  "iz": "67370d98",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Sayılır. Pota da uydu kullanılabilir.",
+  "deneme": 1
+ },
+ "pc-3": {
+  "iz": "fbbaaf5f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Sayılmaz iki istasyon birbirini kendisi duymalı.",
+  "deneme": 1
+ },
+ "pc-4": {
+  "iz": "649ac54a",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Sayılış, park sınırının içindesiniz, sotada ise araçtan yayın olmaz.",
+  "deneme": 1
+ },
+ "pc-5": {
+  "iz": "caccdfd4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Sayılmaz. Sizde bütün malzemeniz de sınırın içinde olmalı.",
+  "deneme": 1
+ },
+ "pc-6": {
+  "iz": "ec19c6e4",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Sayılmaz, bu bir tekrardır. Başka bantı arasa sayılırdı.",
+  "deneme": 1
+ },
+ "pc-7": {
+  "iz": "0cfb756d",
+  "puan": 0.953,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Park tamam olmaz. Saat 3'te yeni UTC günü başladı. Sayım bölündü.",
+  "deneme": 3
+ },
+ "pd-0": {
+  "iz": "8c4daa2e",
+  "puan": 0.842,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Sikyupota, Sikyupota, Park, Tango Romeo 0198. Burası Tango Alpha 2 Alpha India.",
+  "deneme": 3
+ },
+ "pd-1": {
+  "iz": "6459de53",
+  "puan": 0.964,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.7,
+  "duyulan": "Burası tango alfa, ikisi yere alfa.",
+  "deneme": 2
+ },
+ "pd-2": {
+  "iz": "1e597b07",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Duydum. Tango alfa, ikisi yere alfa. Raporunuz 5.9.",
+  "deneme": 1
+ },
+ "pd-3": {
+  "iz": "028ffc2e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Teşekkürler. Sizin raporunuzda 5-9-73.",
+  "deneme": 1
+ },
+ "pd-4": {
+  "iz": "0bccfd2f",
+  "puan": 0.966,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "73 Sikupota, burası Tango Alfa, 2 Alfa India.",
+  "deneme": 1
+ },
+ "pd-5": {
+  "iz": "d9664838",
+  "puan": 0.962,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 5.0,
+  "duyulan": "Park to Park. Ben de parktayım. Burası Tango Alfa 2 Sierra Alfa.",
+  "deneme": 2
+ },
+ "pg-0": {
+  "iz": "f1cc62ea",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Parkı seçin. Numarasını pota haritasından öğrenin. Parkın izin durumuna bakın.",
+  "deneme": 1
+ },
+ "pg-1": {
+  "iz": "a69cd448",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Çantanızı hazırlayın tesis, pil, teleanten, kağıt ve kalem, su.",
+  "deneme": 3
+ },
+ "pg-2": {
+  "iz": "d282a909",
+  "puan": 0.982,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Park sınırının içine kurun. Anteni kimsenin yürümediği yere girin.",
+  "deneme": 1
+ },
+ "pg-3": {
+  "iz": "dc46b87f",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Frekens boş mu diye sorun, sonra spot girin ve çağırın.",
+  "deneme": 1
+ },
+ "pg-4": {
+  "iz": "549efbf1",
+  "puan": 0.915,
+  "son": 0.643,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "10 görüşme olunca part tamamdır. Kapatırken QRT yazın.",
+  "deneme": 3
+ },
+ "pg-5": {
+  "iz": "2d7080d7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Evde kaydı yükleyin, 10 olmadıysa da yükleyin, avcılar puanını alsın.",
+  "deneme": 1
+ },
+ "pg-6": {
+  "iz": "fb7277c1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Çöpünüzü alın, ağaca zarar vermeyin, parkı bulduğunuzdan temiz bırakın.",
+  "deneme": 1
+ },
+ "pj-0": {
+  "iz": "611a22cf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Aktivatör, parktan yayın yapan amatör telsizci.",
+  "deneme": 1
+ },
+ "pj-1": {
+  "iz": "663f99d2",
+  "puan": 0.903,
+  "son": 0.643,
+  "tohum": 42,
+  "sure": 4.4,
+  "duyulan": "Avcı aktivatörü arayıp bulan istasyon. İngilizcesi Hunter, sota da Chaser.",
+  "deneme": 3
+ },
+ "pj-2": {
+  "iz": "60bb6345",
+  "puan": 0.899,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 7.5,
+  "duyulan": "Referans. Parkın numarası. Türkiye'dekiler potada tere ile başlar. WWFF programında taf ile başlar.",
+  "deneme": 3
+ },
+ "pj-3": {
+  "iz": "d0121088",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.2,
+  "duyulan": "Spot, şu frekanstayım duyurusu. Avcılar sizi buradan bulur.",
+  "deneme": 2
+ },
+ "pj-4": {
+  "iz": "51185257",
+  "puan": 0.918,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "P2P, Park to Park demektir. İki taraf da parktadır.",
+  "deneme": 3
+ },
+ "pj-5": {
+  "iz": "db3b4f3f",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.9,
+  "duyulan": "Tufer, iki parkın üst üste geldiği yer. Tek yayın iki parka sayılır, kaydı ayrı yüklenir.",
+  "deneme": 3
+ },
+ "pj-6": {
+  "iz": "2b0e8de8",
+  "puan": 0.964,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.0,
+  "duyulan": "Rav, aynı çıkışta park park gezmek.",
+  "deneme": 2
+ },
+ "pj-7": {
+  "iz": "91e882c3",
+  "puan": 0.932,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "QRT yayını kapatıyorum demektir. Spot'a da yazılır.",
+  "deneme": 3
+ },
+ "pj-8": {
+  "iz": "9029ff00",
+  "puan": 0.952,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Late shift, gece mesaisi demektir. Türkiye'nin batısında akşam 7'den gece 3'e kadardır.",
+  "deneme": 3
+ },
+ "pj-9": {
+  "iz": "52348523",
+  "puan": 0.925,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "UTC günü Türkiye'de gece saat 3'te değişir. 10 görüşme aynı UTC gününde olmalı.",
+  "deneme": 3
+ },
+ "ps-0": {
+  "iz": "82e08bc7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.3,
+  "duyulan": "Avcı evinden 40 metreden aradı. Raporları aldınız.",
+  "deneme": 2
+ },
+ "ps-1": {
+  "iz": "91ab99aa",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Görüşmeyi tefedeki röleden yaptınız.",
+  "deneme": 1
+ },
+ "ps-2": {
+  "iz": "50a37121",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Görüşmeyi bir amatör uydudan yaptınız.",
+  "deneme": 1
+ },
+ "ps-3": {
+  "iz": "d6a9ba97",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.3,
+  "duyulan": "Avcıyı duyamadınız, raporunuz size başka biri aktardı.",
+  "deneme": 3
+ },
+ "ps-4": {
+  "iz": "8e790560",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Arabanın içindesiniz, araba parkın kendi otoparkında.",
+  "deneme": 1
+ },
+ "ps-5": {
+  "iz": "44891e5f",
+  "puan": 0.975,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Siz parktasınız anteninizin ucu çetin dışında.",
+  "deneme": 1
+ },
+ "ps-6": {
+  "iz": "edc18120",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Aynı istasyon, aynı bantta ve aynı modda bugün ikinci kez aradı.",
+  "deneme": 1
+ },
+ "ps-7": {
+  "iz": "572275e2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Gece 2'de 6, 4'te 4 görüşme yaptınız. Toplam 10.",
+  "deneme": 1
+ },
+ "pt-0": {
+  "iz": "749962ac",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Aktivatör parka gider, telsizini kurar ve herkesi çağırır.",
+  "deneme": 1
+ },
+ "pt-1": {
+  "iz": "af939657",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "Avcı evindedir. Parktaki istasyonu bulur, cevap verir.",
+  "deneme": 1
+ },
+ "pt-2": {
+  "iz": "032c19ec",
+  "puan": 0.94,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "İki istasyon da parktaysa buna park to park denir. Kısa yazılışı P2P.",
+  "deneme": 3
+ },
+ "pt-3": {
+  "iz": "cdb28ce9",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Kayda Aktivatör yükler. Avcının puanı da o kayıttan gelir.",
+  "deneme": 1
+ },
+ "pu-0": {
+  "iz": "808e6fcb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "POTA parklarda yapılır. Bir günde 10 görüşme yeter.",
+  "deneme": 1
+ },
+ "pu-1": {
+  "iz": "65b8976e",
+  "puan": 0.882,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "WWFF, doğa alanlarında yapılır. 44 görüşme gerekir, günlere bölebilirsiniz.",
+  "deneme": 3
+ },
+ "pu-2": {
+  "iz": "9fe9deb0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "SOTA, dağ zirvelerinde yapılır. Dört ayrı istasyonla görüşme gerekir.",
+  "deneme": 1
+ },
  "qo-ant": {
   "iz": "0e668a9c",
   "puan": 0.962,
