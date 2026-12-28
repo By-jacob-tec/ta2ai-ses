@@ -2532,8 +2532,8 @@
   "okunan": "Siz röleden en uzak nereyle konuştunuz?"
  },
  "tanitim-n42a": {
-  "ekran": "Telsizinize röleyi nasıl yazarsınız?",
-  "okunan": "Telsizinize röleyi nasıl yazarsınız?"
+  "ekran": "Röleyi telsizinize nasıl yazarsınız?",
+  "okunan": "Röleyi telsizinize nasıl yazarsınız?"
  },
  "tanitim-n42b": {
   "ekran": "Sizin bölgenizdeki rölenin frekansı kaç?",
@@ -2544,12 +2544,12 @@
   "okunan": "Siz röleyi duyuyorsunuz ama röle sizi duymuyor. Neden?"
  },
  "tanitim-n43b": {
-  "ekran": "Sizin telsizinizde bu ayarın adı ne?",
-  "okunan": "Sizin telsizinizde bu ayarın adı ne?"
+  "ekran": "Kendi telsizinizde bu ayarın adı ne?",
+  "okunan": "Kendi telsizinizde bu ayarın adı ne?"
  },
  "tanitim-n44a": {
-  "ekran": "Frekans doğru ama röle açılmıyor. Neden?",
-  "okunan": "Frekans doğru ama röle açılmıyor. Neden?"
+  "ekran": "Frekans doğru, röle neden açılmıyor?",
+  "okunan": "Frekans doğru, röle neden açılmıyor?"
  },
  "tanitim-n44b": {
   "ekran": "Sizin rölenizin tonu kaç?",
@@ -2568,8 +2568,8 @@
   "okunan": "Rölede ilk kez ne söylenir?"
  },
  "tanitim-n46b": {
-  "ekran": "Siz rölede ilk kiminle konuştunuz?",
-  "okunan": "Siz rölede ilk kiminle konuştunuz?"
+  "ekran": "Rölede ilk kiminle konuştunuz?",
+  "okunan": "Rölede ilk kiminle konuştunuz?"
  },
  "tanitim-n47a": {
   "ekran": "UHF röleye nasıl girilir?",
@@ -2632,8 +2632,8 @@
   "okunan": "Si bide yabancı sesler neden duyulur?"
  },
  "tanitim-n54b": {
-  "ekran": "Siz CB’de hangi ülkeyi duydunuz?",
-  "okunan": "Siz si bide hangi ülkeyi duydunuz?"
+  "ekran": "Siz hangi ülkeyi duydunuz?",
+  "okunan": "Siz hangi ülkeyi duydunuz?"
  },
  "tanitim-n55a": {
   "ekran": "CB ile amatör telsizcilik aynı şey mi?",
@@ -2648,8 +2648,8 @@
   "okunan": "İlk si kyu çağrınızı birlikte yapalım."
  },
  "tanitim-n56b": {
-  "ekran": "Sizin ilk çağrınıza kim cevap verdi?",
-  "okunan": "Sizin ilk çağrınıza kim cevap verdi?"
+  "ekran": "İlk çağrınıza kim cevap verdi?",
+  "okunan": "İlk çağrınıza kim cevap verdi?"
  },
  "tanitim-n57a": {
   "ekran": "CQ’dan önce en çok yapılan dört hata.",
@@ -2700,8 +2700,8 @@
   "okunan": "Siz en çok hangisini kullanıyorsunuz?"
  },
  "tanitim-n63a": {
-  "ekran": "Telsizde QSO ne demek?",
-  "okunan": "Telsizde kyu es o ne demek?"
+  "ekran": "QSO ne demek?",
+  "okunan": "Kyu es o ne demek?"
  },
  "tanitim-n63b": {
   "ekran": "Siz bugün kaç QSO yaptınız?",
@@ -2712,8 +2712,8 @@
   "okunan": "Telsizde kyu ti eyç ne demek?"
  },
  "tanitim-n64b": {
-  "ekran": "Sizin QTH neresi?",
-  "okunan": "Sizin kyu ti eyç neresi?"
+  "ekran": "Siz hangi şehirdesiniz?",
+  "okunan": "Siz hangi şehirdesiniz?"
  },
  "tanitim-n65a": {
   "ekran": "Telsizde QRZ ne demek?",
@@ -2736,15 +2736,23 @@
   "okunan": "Frekansı yüksektir. İyonosfer onu geri çeviremez."
  },
  "tanitim-n63c": {
-  "ekran": "QSO için teşekkürler demek, görüşme için teşekkürler demektir.",
-  "okunan": "Kyu es o için teşekkürler demek, görüşme için teşekkürler demektir."
+  "ekran": "Görüşme bitince, “QSO için teşekkürler” denir.",
+  "okunan": "Görüşme bitince, kyu es o için teşekkürler denir."
  },
  "tanitim-n64c": {
-  "ekran": "QTH Bartın diyen biri, ben Bartın’dayım demiş olur.",
-  "okunan": "Kyu ti eyç Bartın diyen biri, ben Bartındayım demiş olur."
+  "ekran": "QTH Bartın. Yani ben Bartın’dayım.",
+  "okunan": "Kyu, ti, eyç, Bartın. Yani ben Bartındayım."
  },
  "tanitim-n65c": {
   "ekran": "Biri sizi çağırdı ama anlayamadınız. QRZ dersiniz, çağrı işaretini yeniden söyler.",
   "okunan": "Biri sizi çağırdı ama anlayamadınız. Kyu ar zet dersiniz, çağrı işaretini yeniden söyler."
+ },
+ "tanitim-n56c": {
+  "ekran": "CQ CQ CQ, burası TA2AI, dinliyorum.",
+  "okunan": "Si kyu, si kyu, si kyu. Burası Tango Alfa İki Alfa İndia. Dinliyorum."
+ },
+ "tanitim-n56d": {
+  "ekran": "Size de iyi günler, 73.",
+  "okunan": "Size de iyi günler, yetmiş üç."
  }
 }
