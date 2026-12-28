@@ -1124,6 +1124,51 @@
   "duyulan": "Öncelog, kart defterdeki bilgilerle doldurulur.",
   "deneme": 1
  },
+ "da-1": {
+  "iz": "f53ecffe",
+  "puan": 0.933,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Önce DMR numaranızı alın. Çare işaretinizde başvurulur ücretsizdir.",
+  "deneme": 3
+ },
+ "da-2": {
+  "iz": "04e8db47",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Rölenin frekansını ve renk kodunu yazın. Renk kodu, FM'deki tonun yerini tutar.",
+  "deneme": 1
+ },
+ "da-3": {
+  "iz": "3432a676",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Zaman dilimini seçin. 1 ya da 2. Konuşmanız o dilimde gider.",
+  "deneme": 1
+ },
+ "da-4": {
+  "iz": "7325de6e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Konuşma grubunu seçin. 286 Türkiye grubudur.",
+  "deneme": 1
+ },
+ "da-5": {
+  "iz": "d74d10f6",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Önce dinleyin. Grup posta mandala basın çağrı işaretinizi söyleyin.",
+  "deneme": 1
+ },
  "dalgalar-01": {
   "iz": "e0efe18e",
   "puan": 0.992,
@@ -1194,6 +1239,87 @@
   "tohum": 7,
   "sure": 5.4,
   "duyulan": "Bulutlar dağılınca 6 metre susar. Dalga uzaya kaçar, yalnızca yakın çevre duyar.",
+  "deneme": 1
+ },
+ "dj-1": {
+  "iz": "0c25c32f",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Yakındayken FM'de dijitalde net duyulur.",
+  "deneme": 1
+ },
+ "dj-2": {
+  "iz": "93ed23b6",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Uzaklaştıkça FM'de parazit artar, sesi anlamak zorlaşır. Dijital ses hala nettir.",
+  "deneme": 1
+ },
+ "dj-3": {
+  "iz": "14ede70e",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Menzilin sınırında dijital ses kesik kesik gelir. FM parazitlidir ama anlaşılır.",
+  "deneme": 1
+ },
+ "dj-4": {
+  "iz": "670bce62",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Sinyal yetmeyince dijital ses tamamen kesilir. FM'de parazitin içinden bazı kelimeler seçilir.",
+  "deneme": 1
+ },
+ "ds-apco": {
+  "iz": "68176f16",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.9,
+  "duyulan": "APKO 25 profesyonel telsizlerden giriş, amatör telsizcilikte az kullanılır.",
+  "deneme": 3
+ },
+ "ds-c4fm": {
+  "iz": "5e2ba140",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "C4FM, Yaesu'nun sistemidir. Konuşanın çağrı işareti ekranda görünür.",
+  "deneme": 3
+ },
+ "ds-dmr": {
+  "iz": "37ba9e06",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "DMR zamanı ikiye böler. Aynı frekansta iki ayrı konuşma birlikte gider.",
+  "deneme": 1
+ },
+ "ds-dstar": {
+  "iz": "56cf7df1",
+  "puan": 0.985,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Distar amatör telsizciler için geliştirildi. Dördünün içinde en az yeri kaplaş.",
+  "deneme": 2
+ },
+ "ds-yok": {
+  "iz": "98c1918e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Dört sistem birbirini anlamaz. İki telsizde de aynı sistem olmalı.",
   "deneme": 1
  },
  "ek-am": {
