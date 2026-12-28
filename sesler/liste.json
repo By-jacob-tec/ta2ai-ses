@@ -4994,6 +4994,24 @@
   "duyulan": "Siz en uzak nereye ulaştınız?",
   "deneme": 1
  },
+ "tanitim-v35a": {
+  "iz": "7d0ab5a1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Şehir içinde hangi bant daha iyi?",
+  "deneme": 1
+ },
+ "tanitim-v35b": {
+  "iz": "e22fa6ca",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.2,
+  "duyulan": "Siz şehirde vehafemi uhafemi kullanıyorsunuz.",
+  "deneme": 2
+ },
  "tanitim-v3a": {
   "iz": "65711878",
   "puan": 1.0,
