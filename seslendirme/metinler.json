@@ -2204,8 +2204,8 @@
   "okunan": "Pota, parklarda yapılır. Bir günde, on görüşme yeter."
  },
  "pu-1": {
-  "ekran": "WWFF doğa alanlarında yapılır. 44 görüşme gerekir, günlere bölebilirsiniz.",
-  "okunan": "Dabılyu dabılyu ef ef, doğa alanlarında yapılır. Kırk dört görüşme gerekir, günlere bölebilirsiniz."
+  "ekran": "WWFF, Flora Fauna diye okunur. Doğa alanlarında yapılır, 44 görüşme günlere bölünebilir.",
+  "okunan": "Bu programın adı Flora Fauna. Doğa alanlarında yapılır. Kırk dört görüşme gerekir, günlere bölebilirsiniz."
  },
  "pu-2": {
   "ekran": "SOTA dağ zirvelerinde yapılır. Dört ayrı istasyonla görüşme gerekir.",
@@ -2245,7 +2245,7 @@
  },
  "pj-2": {
   "ekran": "Referans: parkın numarası. Türkiye’dekiler POTA’da TR ile, WWFF’de TAFF ile başlar.",
-  "okunan": "Referans. Parkın numarası. Türkiye’dekiler, potada te re ile başlar. Dabılyu dabılyu ef ef programında, taf ile başlar."
+  "okunan": "Referans. Parkın numarası. Türkiye’dekiler, potada te re ile, Flora Faunada taf ile başlar."
  },
  "pj-3": {
   "ekran": "Spot: “şu frekanstayım” duyurusu. Avcılar sizi buradan bulur.",
@@ -2366,5 +2366,9 @@
  "pc-7": {
   "ekran": "Park tamam olmaz. Saat 3’te yeni UTC günü başladı, sayım bölündü.",
   "okunan": "Park tamam olmaz. Saat üçte yeni yu ti si günü başladı, sayım bölündü."
+ },
+ "pj-10": {
+  "ekran": "44: Flora Fauna’nın sayısı. “CQ 44” diye çağrılır, vedada 73’ten sonra da söylenir.",
+  "okunan": "Kırk dört. Flora Faunanın sayısıdır. Si kyu kırk dört diye çağrılır, vedada yetmiş üçten sonra da söylenir."
  }
 }
