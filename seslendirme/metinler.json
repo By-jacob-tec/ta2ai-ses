@@ -2142,5 +2142,45 @@
  "dg-5": {
   "ekran": "Ses denemesi 286997’ye özel çağrıyla yapılır. Sesiniz size geri gelir.",
   "okunan": "Ses denemesi, özel çağrıyla yapılır. Konuşursunuz, sesiniz size geri gelir."
+ },
+ "is-0": {
+  "ekran": "Uzay istasyonu dünyanın çevresini bir buçuk saatte dolaşır. Çizgili yol, geçeceği yerdir.",
+  "okunan": "Uzay istasyonu, dünyanın çevresini bir buçuk saatte dolaşır. Çizgili yol, geçeceği yerdir."
+ },
+ "is-1": {
+  "ekran": "Sarı dairenin içindeki herkes istasyonu duyabilir. Türkiye bu daireye girince sıra bizdedir.",
+  "okunan": "Sarı dairenin içindeki herkes, istasyonu duyabilir. Türkiye bu daireye girince, sıra bizdedir."
+ },
+ "ie-0": {
+  "ekran": "Giriş: istasyon ufuktan doğar. Sinyal zayıftır, 437,810’dan dinlemeye başlayın.",
+  "okunan": "Giriş. İstasyon ufuktan doğar. Sinyal zayıftır. Dört yüz otuz yedi, sekiz yüz ondan dinlemeye başlayın."
+ },
+ "ie-1": {
+  "ekran": "Yükseliş: on dereceyi geçince ses açılır. Anteni istasyonun yolunda yavaşça gezdirin.",
+  "okunan": "Yükseliş. On dereceyi geçince ses açılır. Anteni, istasyonun yolunda yavaşça gezdirin."
+ },
+ "ie-2": {
+  "ekran": "En yüksek an: istasyon size en yakındır. Telsizi 437,800’e getirin.",
+  "okunan": "En yüksek an. İstasyon size en yakındır. Telsizi, dört yüz otuz yedi, sekiz yüze getirin."
+ },
+ "ie-3": {
+  "ekran": "İniş: istasyon uzaklaşır, frekans aşağı kayar. 437,795’e inin.",
+  "okunan": "İniş. İstasyon uzaklaşır, frekans aşağı kayar. Dört yüz otuz yedi, yedi yüz doksan beşe inin."
+ },
+ "ie-4": {
+  "ekran": "Çıkış: 437,790’da son sözler duyulur. İstasyon ufkun altına iner, ses kesilir.",
+  "okunan": "Çıkış. Dört yüz otuz yedi, yedi yüz doksanda son sözler duyulur. İstasyon ufkun altına iner, ses kesilir."
+ },
+ "id-0": {
+  "ekran": "İstasyondaki röle 437,800 megahertzten yayın yapar. Biri konuşmuyorsa sessizdir.",
+  "okunan": "İstasyondaki röle, dört yüz otuz yedi, sekiz yüz megahertzten yayın yapar. Biri konuşmuyorsa sessizdir."
+ },
+ "id-1": {
+  "ekran": "Astronotlar okullarla 145,800 megahertzten görüşür. Uzaydan resim de buradan gelir.",
+  "okunan": "Astronotlar, okullarla yüz kırk beş, sekiz yüz megahertzten görüşür. Uzaydan resim de buradan gelir."
+ },
+ "id-2": {
+  "ekran": "Açık havaya çıkın, el telsizi yeter. Squelch açık olsun, anteni yan tutun.",
+  "okunan": "Açık havaya çıkın, el telsizi yeter. Skuelç açık olsun, anteni yan tutun."
  }
 }
