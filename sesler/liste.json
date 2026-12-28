@@ -3780,12 +3780,12 @@
   "deneme": 1
  },
  "qbk-1": {
-  "iz": "78e1b0d9",
-  "puan": 0.984,
+  "iz": "ee5be0e3",
+  "puan": 0.961,
   "son": 1.0,
   "tohum": 21,
-  "sure": 6.2,
-  "duyulan": "En en bir ısındıkça ekrandaki her şey birlikte kayar. Bikın kırmızı yerinden çıkar, frekanslar yanlış görünür.",
+  "sure": 6.4,
+  "duyulan": "Isınan LMB ekrandaki her şeyi birlikte kaydırır. Bikin kırmızı yerinden çıkar, frekanslar yanlış görünür.",
   "deneme": 2
  },
  "qbk-2": {
@@ -3798,13 +3798,13 @@
   "deneme": 3
  },
  "qbk-3": {
-  "iz": "24b126ef",
-  "puan": 0.992,
+  "iz": "ccd6d142",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 4.7,
-  "duyulan": "Kendi sinyaliniz bir kından güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
-  "deneme": 2
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Bikın sınırdır, kendi sinyaliniz ondan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
+  "deneme": 1
  },
  "qo-ant": {
   "iz": "0e668a9c",
@@ -4005,13 +4005,13 @@
   "deneme": 1
  },
  "qob-4": {
-  "iz": "bc6d0913",
-  "puan": 0.968,
+  "iz": "c668c6ea",
+  "puan": 0.971,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.2,
-  "duyulan": "En geniş yer konuşmanındır. SSB kullanılır. Ortadaki bir kına yaklaşmayın.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 5.3,
+  "duyulan": "En geniş yer konuşmanındır. SS bir kullanılır. Ortada bir kın vardır. Ona yaklaşmayın.",
+  "deneme": 2
  },
  "qob-5": {
   "iz": "66948288",
