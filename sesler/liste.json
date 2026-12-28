@@ -4149,13 +4149,13 @@
   "deneme": 1
  },
  "tanitim-v28a": {
-  "iz": "3b749a03",
-  "puan": 0.974,
+  "iz": "08953992",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 2.4,
-  "duyulan": "Tensiz alfabesini baştan sona bilir misiniz?",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Bütün telsiz alfabesini bilir misiniz?",
+  "deneme": 2
  },
  "tanitim-v28b": {
   "iz": "5a40ad06",
@@ -4176,12 +4176,12 @@
   "deneme": 1
  },
  "tanitim-v29b": {
-  "iz": "bc7ebe22",
-  "puan": 0.963,
-  "son": 0.929,
+  "iz": "3592fe68",
+  "puan": 1.0,
+  "son": 1.0,
   "tohum": 7,
-  "sure": 2.3,
-  "duyulan": "Siz hangi telsizde başlardınız?",
+  "sure": 2.7,
+  "duyulan": "Siz olsanız hangi telsizle başlardınız?",
   "deneme": 1
  },
  "tanitim-v2a": {
@@ -4212,13 +4212,13 @@
   "deneme": 2
  },
  "tanitim-v30a": {
-  "iz": "65d49d47",
-  "puan": 0.93,
-  "son": 1.0,
+  "iz": "8fcd80bd",
+  "puan": 0.975,
+  "son": 0.929,
   "tohum": 7,
-  "sure": 2.0,
-  "duyulan": "İptelsiz hangisi olmalı?",
-  "deneme": 3
+  "sure": 3.0,
+  "duyulan": "Amatör telsizcinin ilk telsize hangisi olmalı?",
+  "deneme": 1
  },
  "tanitim-v30b": {
   "iz": "b72e0471",
@@ -4248,12 +4248,12 @@
   "deneme": 1
  },
  "tanitim-v32a": {
-  "iz": "f25b494b",
-  "puan": 0.971,
+  "iz": "e2335d12",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 2.6,
-  "duyulan": "Bir telsizde bütün dünyayla konuşulur mu?",
+  "sure": 3.3,
+  "duyulan": "Evdeki bir telsizle bütün dünyayla konuşulur mu?",
   "deneme": 1
  },
  "tanitim-v32b": {
