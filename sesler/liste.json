@@ -1125,48 +1125,48 @@
   "deneme": 1
  },
  "da-1": {
-  "iz": "f53ecffe",
-  "puan": 0.933,
+  "iz": "95d8828e",
+  "puan": 0.931,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.7,
-  "duyulan": "Önce DMR numaranızı alın. Çare işaretinizde başvurulur ücretsizdir.",
+  "sure": 5.2,
+  "duyulan": "Önce DMR ID alın. Bu sizin numaranızdır, çağrı işaretinizde ücretsiz alınır.",
   "deneme": 3
  },
  "da-2": {
-  "iz": "04e8db47",
+  "iz": "04cb7221",
   "puan": 0.985,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.4,
-  "duyulan": "Rölenin frekansını ve renk kodunu yazın. Renk kodu, FM'deki tonun yerini tutar.",
-  "deneme": 1
+  "tohum": 42,
+  "sure": 5.2,
+  "duyulan": "Rölen'in frekansını sonra kalır kod değerini yazın. FM'deki tonun yerini tutar.",
+  "deneme": 3
  },
  "da-3": {
-  "iz": "3432a676",
-  "puan": 1.0,
-  "son": 1.0,
-  "tohum": 7,
-  "sure": 4.3,
-  "duyulan": "Zaman dilimini seçin. 1 ya da 2. Konuşmanız o dilimde gider.",
-  "deneme": 1
- },
- "da-4": {
-  "iz": "7325de6e",
-  "puan": 1.0,
+  "iz": "ea21dfcc",
+  "puan": 0.962,
   "son": 1.0,
   "tohum": 7,
   "sure": 4.4,
-  "duyulan": "Konuşma grubunu seçin. 286 Türkiye grubudur.",
+  "duyulan": "Time Slot seçin, 1 ya da 2 konuşmanız o zaman diliminde gider.",
+  "deneme": 1
+ },
+ "da-4": {
+  "iz": "1b45eaea",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Talk Group, konuşma grubudur. Sizi kimlerin duyacağını bu numara belirler.",
   "deneme": 1
  },
  "da-5": {
-  "iz": "d74d10f6",
-  "puan": 0.965,
+  "iz": "d37667ac",
+  "puan": 0.962,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.2,
-  "duyulan": "Önce dinleyin. Grup posta mandala basın çağrı işaretinizi söyleyin.",
+  "sure": 4.9,
+  "duyulan": "Doğru grubu seçin ve dinleyin. Boşta mandala basın çare işaretinizi söyleyin.",
   "deneme": 1
  },
  "dalgalar-01": {
@@ -1241,6 +1241,60 @@
   "duyulan": "Bulutlar dağılınca 6 metre susar. Dalga uzaya kaçar, yalnızca yakın çevre duyar.",
   "deneme": 1
  },
+ "dg-0": {
+  "iz": "e09c5672",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "286 Türkiye Genel Çağrı Grubudur. Uzun sohbet için başka gruba geçilir.",
+  "deneme": 1
+ },
+ "dg-1": {
+  "iz": "35473aa4",
+  "puan": 0.989,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "İl grubunda 286'nın yanına plaka kodu gelir. Sonu 16 olan bursa, 74 olan Barton.",
+  "deneme": 1
+ },
+ "dg-2": {
+  "iz": "4842ee2b",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "9. Yerel gruptur. Yalnız o roleyi dinleyenler duyar internete çıkmaz.",
+  "deneme": 1
+ },
+ "dg-3": {
+  "iz": "04af54ed",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "99, rolesiz konuşma içindir. İki telsiz birbirini doğrudan duyar.",
+  "deneme": 1
+ },
+ "dg-4": {
+  "iz": "ffa6a4ca",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.0,
+  "duyulan": "Özel çağrıda gruba değil, tek bir de MRI diye seslenirsiniz. Gizli konuşma değildir.",
+  "deneme": 3
+ },
+ "dg-5": {
+  "iz": "3bcfacc0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Ses denemesi özel çağrıyla yapılır. Konuşursunuz, sesiniz size geri gelir.",
+  "deneme": 1
+ },
  "dj-1": {
   "iz": "0c25c32f",
   "puan": 0.971,
@@ -1278,13 +1332,13 @@
   "deneme": 1
  },
  "ds-apco": {
-  "iz": "68176f16",
-  "puan": 0.972,
+  "iz": "5013488c",
+  "puan": 0.975,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 4.9,
-  "duyulan": "APKO 25 profesyonel telsizlerden giriş, amatör telsizcilikte az kullanılır.",
-  "deneme": 3
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "APKU 25 profesyonel telsizlerden gelir.",
+  "deneme": 1
  },
  "ds-c4fm": {
   "iz": "5e2ba140",
