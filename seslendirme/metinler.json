@@ -2378,5 +2378,105 @@
  "tanitim-v35b": {
   "ekran": "Siz şehirde VHF mi, UHF mi kullanıyorsunuz?",
   "okunan": "Siz şehirde, vehafe mi, uhafe mi kullanıyorsunuz?"
+ },
+ "aprs-0": {
+  "ekran": "APRS, telsizle konum göndermektir. Cihaz yerini GPS ile bulur, kısa bir ses olarak yayınlar.",
+  "okunan": "Ey pi ar es, telsizle konum göndermektir. Cihaz yerini ci pi es ile bulur, kısa bir ses olarak yayınlar."
+ },
+ "aprs-1": {
+  "ekran": "Tepedeki istasyon paketi duyar ve tekrarlar. Adı digipeater, kısaca digi.",
+  "okunan": "Tepedeki istasyon paketi duyar ve tekrarlar. Adı dicipitır, kısaca dici."
+ },
+ "aprs-2": {
+  "ekran": "iGate, duyduğu paketi internete taşır.",
+  "okunan": "Ay geyt, duyduğu paketi internete taşır."
+ },
+ "aprs-3": {
+  "ekran": "Sonunda yeriniz haritada görünür. Araba gittikçe iz bırakır.",
+  "okunan": "Sonunda yeriniz haritada görünür. Araba gittikçe iz bırakır."
+ },
+ "apne-0": {
+  "ekran": "Kısa yazı da gönderilir. Karşı taraf alınca onay döner.",
+  "okunan": "Kısa yazı da gönderilir. Karşı taraf alınca onay döner."
+ },
+ "apne-1": {
+  "ekran": "Hava istasyonu sıcaklığı, rüzgârı ve yağmuru bildirir.",
+  "okunan": "Hava istasyonu sıcaklığı, rüzgârı ve yağmuru bildirir."
+ },
+ "apne-2": {
+  "ekran": "Uzay istasyonu da paketleri tekrarlar. Frekansı değişebilir, önce ARISS sayfasına bakın.",
+  "okunan": "Uzay istasyonu da paketleri tekrarlar. Frekansı değişebilir, önce aris sayfasına bakın."
+ },
+ "apne-3": {
+  "ekran": "Yürüyüşte, yarışta, doğa gezisinde ekip birbirini haritada görür.",
+  "okunan": "Yürüyüşte, yarışta, doğa gezisinde ekip birbirini haritada görür."
+ },
+ "apso-0": {
+  "ekran": "Sonunda sayı yoksa evdeki ana istasyondur.",
+  "okunan": "Sonunda sayı yoksa evdeki ana istasyondur."
+ },
+ "apso-1": {
+  "ekran": "Sonunda 9 varsa arabadadır.",
+  "okunan": "Sonunda dokuz varsa arabadadır."
+ },
+ "apso-2": {
+  "ekran": "Sonunda 7 varsa el telsizidir.",
+  "okunan": "Sonunda yedi varsa el telsizidir."
+ },
+ "apso-3": {
+  "ekran": "Sonunda 5 varsa telefondan gönderiyordur.",
+  "okunan": "Sonunda beş varsa telefondan gönderiyordur."
+ },
+ "apso-4": {
+  "ekran": "Sonunda 8 varsa teknededir.",
+  "okunan": "Sonunda sekiz varsa teknededir."
+ },
+ "apso-5": {
+  "ekran": "Sonunda 10 varsa iGate’tir, internete geçit.",
+  "okunan": "Sonunda on varsa ay geyttir, internete geçit."
+ },
+ "apso-6": {
+  "ekran": "Sonunda 11 varsa balondadır ya da uçaktadır.",
+  "okunan": "Sonunda on bir varsa balondadır ya da uçaktadır."
+ },
+ "apso-7": {
+  "ekran": "Sonunda 13 varsa hava istasyonudur.",
+  "okunan": "Sonunda on üç varsa hava istasyonudur."
+ },
+ "apsi-0": {
+  "ekran": "On saniyede bir gönderirseniz frekans dolar. Paketler çarpışır, çoğu duyulmaz.",
+  "okunan": "On saniyede bir gönderirseniz frekans dolar. Paketler çarpışır, çoğu duyulmaz."
+ },
+ "apsi-1": {
+  "ekran": "Arabada iki dakikada bir yeter. Frekansta herkese yer kalır.",
+  "okunan": "Arabada iki dakikada bir yeter. Frekansta herkese yer kalır."
+ },
+ "apsi-2": {
+  "ekran": "Evden yarım saatte bir yeter. Eviniz yerinden kıpırdamaz.",
+  "okunan": "Evden yarım saatte bir yeter. Eviniz yerinden kıpırdamaz."
+ },
+ "apay-0": {
+  "ekran": "Frekans 144,800 megahertz, FM. Herkes aynı frekansta buluşur.",
+  "okunan": "Frekans yüz kırk dört virgül sekiz yüz megahertz, ef em. Herkes aynı frekansta buluşur."
+ },
+ "apay-1": {
+  "ekran": "My Callsign, çağrı işaretinizdir. Sonuna yerinizi anlatan sayıyı ekleyin.",
+  "okunan": "May kolsayn, çağrı işaretinizdir. Sonuna yerinizi anlatan sayıyı ekleyin."
+ },
+ "apay-2": {
+  "ekran": "Data Speed, veri hızıdır. 1200 seçin.",
+  "okunan": "Deyta spiid, veri hızıdır. Bin iki yüz seçin."
+ },
+ "apay-3": {
+  "ekran": "Digi Path, paketin kaç kez tekrarlanacağını söyler. Arabada iki, evde bir tekrar yeter.",
+  "okunan": "Dici pet, paketin kaç kez tekrarlanacağını söyler. Arabada iki, evde bir tekrar yeter."
+ },
+ "apay-4": {
+  "ekran": "Beacon Interval, gönderme aralığıdır. SmartBeaconing varsa açın, hızınıza göre kendisi ayarlar.",
+  "okunan": "Bikın intırvıl, gönderme aralığıdır. Smart bikıning varsa açın, hızınıza göre kendisi ayarlar."
+ },
+ "apay-5": {
+  "ekran": "Symbol, haritadaki resminizdir. Araba, ev ya da yürüyen insan seçin.",
+  "okunan": "Simbıl, haritadaki resminizdir. Araba, ev ya da yürüyen insan seçin."
  }
 }
