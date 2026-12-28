@@ -252,12 +252,12 @@
   "deneme": 1
  },
  "aprs-0": {
-  "iz": "3bc11b3a",
-  "puan": 0.943,
+  "iz": "b79be474",
+  "puan": 0.958,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.7,
-  "duyulan": "Aperes'e tersizde konum göndermektir. Cihaz yerini GPS ile bulur, kısa bir ses olarak yayınlar.",
+  "tohum": 42,
+  "sure": 6.4,
+  "duyulan": "APRS'e konumunuzu telsizle göndermektir. Cihaz yerini GPS ile bulur, kısa bir ses olarak yayınlar.",
   "deneme": 3
  },
  "aprs-1": {
