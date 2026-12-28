@@ -2384,8 +2384,8 @@
   "okunan": "Ey pi ar es, telsizle konum göndermektir. Cihaz yerini ci pi es ile bulur, kısa bir ses olarak yayınlar."
  },
  "aprs-1": {
-  "ekran": "Tepedeki istasyon paketi duyar ve tekrarlar. Adı digipeater, kısaca digi.",
-  "okunan": "Tepedeki istasyon paketi duyar ve tekrarlar. Adı dicipitır, kısaca dici."
+  "ekran": "Tepedeki istasyon paketi duyar ve tekrarlar. Ona digipeater denir, kısaca digi.",
+  "okunan": "Tepedeki istasyon paketi duyar ve tekrarlar. Ona dicipitır denir, kısaca dici."
  },
  "aprs-2": {
   "ekran": "iGate, duyduğu paketi internete taşır.",
@@ -2420,8 +2420,8 @@
   "okunan": "Sonunda dokuz varsa arabadadır."
  },
  "apso-2": {
-  "ekran": "Sonunda 7 varsa el telsizidir.",
-  "okunan": "Sonunda yedi varsa el telsizidir."
+  "ekran": "Sonunda 7 varsa elde taşınan telsizdir.",
+  "okunan": "Sonunda yedi varsa elde taşınan telsizdir."
  },
  "apso-3": {
   "ekran": "Sonunda 5 varsa telefondan gönderiyordur.",
@@ -2432,8 +2432,8 @@
   "okunan": "Sonunda sekiz varsa teknededir."
  },
  "apso-5": {
-  "ekran": "Sonunda 10 varsa iGate’tir, internete geçit.",
-  "okunan": "Sonunda on varsa ay geyttir, internete geçit."
+  "ekran": "Sonunda 10 varsa internete geçittir, yani iGate.",
+  "okunan": "Sonunda on varsa internete geçittir, yani ay geyt."
  },
  "apso-6": {
   "ekran": "Sonunda 11 varsa balondadır ya da uçaktadır.",
@@ -2444,8 +2444,8 @@
   "okunan": "Sonunda on üç varsa hava istasyonudur."
  },
  "apsi-0": {
-  "ekran": "On saniyede bir gönderirseniz frekans dolar. Paketler çarpışır, çoğu duyulmaz.",
-  "okunan": "On saniyede bir gönderirseniz frekans dolar. Paketler çarpışır, çoğu duyulmaz."
+  "ekran": "On saniyede bir göndermek frekansı doldurur. Paketler çarpışır, çoğu duyulmaz.",
+  "okunan": "On saniyede bir göndermek frekansı doldurur. Paketler çarpışır, çoğu duyulmaz."
  },
  "apsi-1": {
   "ekran": "Arabada iki dakikada bir yeter. Frekansta herkese yer kalır.",
@@ -2468,8 +2468,8 @@
   "okunan": "Deyta spiid, veri hızıdır. Bin iki yüz seçin."
  },
  "apay-3": {
-  "ekran": "Digi Path, paketin kaç kez tekrarlanacağını söyler. Arabada iki, evde bir tekrar yeter.",
-  "okunan": "Dici pet, paketin kaç kez tekrarlanacağını söyler. Arabada iki, evde bir tekrar yeter."
+  "ekran": "Burası Digi Path, paketin kaç kez tekrarlanacağı. Arabada iki, evde bir tekrar yeter.",
+  "okunan": "Burası dici pet, paketin kaç kez tekrarlanacağı. Arabada iki, evde bir tekrar yeter."
  },
  "apay-4": {
   "ekran": "Beacon Interval, gönderme aralığıdır. SmartBeaconing varsa açın, hızınıza göre kendisi ayarlar.",
