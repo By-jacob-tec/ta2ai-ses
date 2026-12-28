@@ -2490,5 +2490,261 @@
  "qbk-3": {
   "ekran": "Beacon sınırdır, kendi sinyaliniz ondan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
   "okunan": "Bikın sınırdır, kendi sinyaliniz ondan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün."
+ },
+ "tanitim-n37a": {
+  "ekran": "Kısa dalga gökten sekiyor. 2 metre neden sekmez?",
+  "okunan": "Kısa dalga gökten sekiyor. İki metre neden sekmez?"
+ },
+ "tanitim-n37b": {
+  "ekran": "Siz 2 metrede en çok hangi frekansı dinliyorsunuz?",
+  "okunan": "Siz iki metrede en çok hangi frekansı dinliyorsunuz?"
+ },
+ "tanitim-n38a": {
+  "ekran": "Gece olunca 2 metre daha uzağa gider mi?",
+  "okunan": "Gece olunca iki metre daha uzağa gider mi?"
+ },
+ "tanitim-n38b": {
+  "ekran": "Sizin evden hangi röle duyuluyor?",
+  "okunan": "Sizin evden hangi röle duyuluyor?"
+ },
+ "tanitim-n39a": {
+  "ekran": "Dağın arkasındaki arkadaşınız sizi neden duymuyor?",
+  "okunan": "Dağın arkasındaki arkadaşınız sizi neden duymuyor?"
+ },
+ "tanitim-n39b": {
+  "ekran": "Siz olsanız sesinizi oraya nasıl ulaştırırdınız?",
+  "okunan": "Siz olsanız sesinizi oraya nasıl ulaştırırdınız?"
+ },
+ "tanitim-n40a": {
+  "ekran": "Tepedeki röle ne işe yarar?",
+  "okunan": "Tepedeki röle ne işe yarar?"
+ },
+ "tanitim-n40b": {
+  "ekran": "Size en yakın röle hangi tepede?",
+  "okunan": "Size en yakın röle hangi tepede?"
+ },
+ "tanitim-n41a": {
+  "ekran": "Röle sizi duydu. Peki sonra ne yapar?",
+  "okunan": "Röle sizi duydu. Peki sonra ne yapar?"
+ },
+ "tanitim-n41b": {
+  "ekran": "Siz röleden en uzak nereyle konuştunuz?",
+  "okunan": "Siz röleden en uzak nereyle konuştunuz?"
+ },
+ "tanitim-n42a": {
+  "ekran": "Telsizinize röleyi nasıl yazarsınız?",
+  "okunan": "Telsizinize röleyi nasıl yazarsınız?"
+ },
+ "tanitim-n42b": {
+  "ekran": "Sizin bölgenizdeki rölenin frekansı kaç?",
+  "okunan": "Sizin bölgenizdeki rölenin frekansı kaç?"
+ },
+ "tanitim-n43a": {
+  "ekran": "Siz röleyi duyuyorsunuz ama röle sizi duymuyor. Neden?",
+  "okunan": "Siz röleyi duyuyorsunuz ama röle sizi duymuyor. Neden?"
+ },
+ "tanitim-n43b": {
+  "ekran": "Sizin telsizinizde bu ayarın adı ne?",
+  "okunan": "Sizin telsizinizde bu ayarın adı ne?"
+ },
+ "tanitim-n44a": {
+  "ekran": "Frekans doğru ama röle açılmıyor. Neden?",
+  "okunan": "Frekans doğru ama röle açılmıyor. Neden?"
+ },
+ "tanitim-n44b": {
+  "ekran": "Sizin rölenizin tonu kaç?",
+  "okunan": "Sizin rölenizin tonu kaç?"
+ },
+ "tanitim-n45a": {
+  "ekran": "Rölede konuşmadan önce ne yapılır?",
+  "okunan": "Rölede konuşmadan önce ne yapılır?"
+ },
+ "tanitim-n45b": {
+  "ekran": "Siz mandala basınca bir an bekliyor musunuz?",
+  "okunan": "Siz mandala basınca bir an bekliyor musunuz?"
+ },
+ "tanitim-n46a": {
+  "ekran": "Rölede ilk kez ne söylenir?",
+  "okunan": "Rölede ilk kez ne söylenir?"
+ },
+ "tanitim-n46b": {
+  "ekran": "Siz rölede ilk kiminle konuştunuz?",
+  "okunan": "Siz rölede ilk kiminle konuştunuz?"
+ },
+ "tanitim-n47a": {
+  "ekran": "UHF röleye nasıl girilir?",
+  "okunan": "Uhafe röleye nasıl girilir?"
+ },
+ "tanitim-n47b": {
+  "ekran": "Sizin şehirde UHF röle var mı?",
+  "okunan": "Sizin şehirde uhafe röle var mı?"
+ },
+ "tanitim-n48a": {
+  "ekran": "Röle sizi hiç duymuyorsa ne yaparsınız?",
+  "okunan": "Röle sizi hiç duymuyorsa ne yaparsınız?"
+ },
+ "tanitim-n48b": {
+  "ekran": "Siz böyle bir istasyonu nereye koyardınız?",
+  "okunan": "Siz böyle bir istasyonu nereye koyardınız?"
+ },
+ "tanitim-n49a": {
+  "ekran": "Crossband nedir?",
+  "okunan": "Krosbant nedir?"
+ },
+ "tanitim-n49b": {
+  "ekran": "Sizin telsizinizde crossband var mı?",
+  "okunan": "Sizin telsizinizde krosbant var mı?"
+ },
+ "tanitim-n50a": {
+  "ekran": "Crossband cevabı size nasıl getirir?",
+  "okunan": "Krosbant cevabı size nasıl getirir?"
+ },
+ "tanitim-n50b": {
+  "ekran": "Siz crossband’ı nerede kullanırdınız?",
+  "okunan": "Siz krosbantı nerede kullanırdınız?"
+ },
+ "tanitim-n51a": {
+  "ekran": "Belge almadan hangi telsizle konuşulur?",
+  "okunan": "Belge almadan hangi telsizle konuşulur?"
+ },
+ "tanitim-n51b": {
+  "ekran": "Siz CB kullandınız mı?",
+  "okunan": "Siz si bi kullandınız mı?"
+ },
+ "tanitim-n52a": {
+  "ekran": "CB kaç kilometre gider?",
+  "okunan": "Si bi kaç kilometre gider?"
+ },
+ "tanitim-n52b": {
+  "ekran": "Siz CB ile en uzak nereyle konuştunuz?",
+  "okunan": "Siz si bi ile en uzak nereyle konuştunuz?"
+ },
+ "tanitim-n53a": {
+  "ekran": "CB’de nasıl konuşulur?",
+  "okunan": "Si bide nasıl konuşulur?"
+ },
+ "tanitim-n53b": {
+  "ekran": "Siz hangi kanalı dinliyorsunuz?",
+  "okunan": "Siz hangi kanalı dinliyorsunuz?"
+ },
+ "tanitim-n54a": {
+  "ekran": "CB’de yabancı sesler neden duyulur?",
+  "okunan": "Si bide yabancı sesler neden duyulur?"
+ },
+ "tanitim-n54b": {
+  "ekran": "Siz CB’de hangi ülkeyi duydunuz?",
+  "okunan": "Siz si bide hangi ülkeyi duydunuz?"
+ },
+ "tanitim-n55a": {
+  "ekran": "CB ile amatör telsizcilik aynı şey mi?",
+  "okunan": "Si bi ile amatör telsizcilik aynı şey mi?"
+ },
+ "tanitim-n55b": {
+  "ekran": "Siz hangisiyle başladınız?",
+  "okunan": "Siz hangisiyle başladınız?"
+ },
+ "tanitim-n56a": {
+  "ekran": "İlk CQ’nuzu birlikte yapalım.",
+  "okunan": "İlk si kyu çağrınızı birlikte yapalım."
+ },
+ "tanitim-n56b": {
+  "ekran": "Sizin ilk çağrınıza kim cevap verdi?",
+  "okunan": "Sizin ilk çağrınıza kim cevap verdi?"
+ },
+ "tanitim-n57a": {
+  "ekran": "CQ’dan önce en çok yapılan dört hata.",
+  "okunan": "Si kyu demeden önce en çok yapılan dört hata."
+ },
+ "tanitim-n57b": {
+  "ekran": "Siz bunlardan hangisini yaptınız?",
+  "okunan": "Siz bunlardan hangisini yaptınız?"
+ },
+ "tanitim-n58a": {
+  "ekran": "599 ne demek?",
+  "okunan": "Beş dokuz dokuz ne demek?"
+ },
+ "tanitim-n58b": {
+  "ekran": "Siz en son kime kaç rapor verdiniz?",
+  "okunan": "Siz en son kime kaç rapor verdiniz?"
+ },
+ "tanitim-n59a": {
+  "ekran": "Raporun ilk rakamı neyi anlatır?",
+  "okunan": "Raporun ilk rakamı neyi anlatır?"
+ },
+ "tanitim-n59b": {
+  "ekran": "Sizin aldığınız en düşük rapor kaçtı?",
+  "okunan": "Sizin aldığınız en düşük rapor kaçtı?"
+ },
+ "tanitim-n60a": {
+  "ekran": "Raporun ikinci rakamı neyi anlatır?",
+  "okunan": "Raporun ikinci rakamı neyi anlatır?"
+ },
+ "tanitim-n60b": {
+  "ekran": "Sizin telsizin göstergesi en çok kaça çıktı?",
+  "okunan": "Sizin telsizin göstergesi en çok kaça çıktı?"
+ },
+ "tanitim-n61a": {
+  "ekran": "Mors raporunda neden üçüncü bir rakam var?",
+  "okunan": "Mors raporunda neden üçüncü bir rakam var?"
+ },
+ "tanitim-n61b": {
+  "ekran": "Siz hiç mors dinlediniz mi?",
+  "okunan": "Siz hiç mors dinlediniz mi?"
+ },
+ "tanitim-n62a": {
+  "ekran": "Amatör telsizciler neden Q ile konuşur?",
+  "okunan": "Amatör telsizciler neden kyu ile konuşur?"
+ },
+ "tanitim-n62b": {
+  "ekran": "Siz en çok hangisini kullanıyorsunuz?",
+  "okunan": "Siz en çok hangisini kullanıyorsunuz?"
+ },
+ "tanitim-n63a": {
+  "ekran": "Telsizde QSO ne demek?",
+  "okunan": "Telsizde kyu es o ne demek?"
+ },
+ "tanitim-n63b": {
+  "ekran": "Siz bugün kaç QSO yaptınız?",
+  "okunan": "Siz bugün kaç kyu es o yaptınız?"
+ },
+ "tanitim-n64a": {
+  "ekran": "Telsizde QTH ne demek?",
+  "okunan": "Telsizde kyu ti eyç ne demek?"
+ },
+ "tanitim-n64b": {
+  "ekran": "Sizin QTH neresi?",
+  "okunan": "Sizin kyu ti eyç neresi?"
+ },
+ "tanitim-n65a": {
+  "ekran": "Telsizde QRZ ne demek?",
+  "okunan": "Telsizde kyu ar zet ne demek?"
+ },
+ "tanitim-n65b": {
+  "ekran": "Siz bunu en son ne zaman söylediniz?",
+  "okunan": "Siz bunu en son ne zaman söylediniz?"
+ },
+ "tanitim-n66a": {
+  "ekran": "Telsizde QSL ne demek?",
+  "okunan": "Telsizde kyu es el ne demek?"
+ },
+ "tanitim-n66b": {
+  "ekran": "Sizin kaç QSL kartınız var?",
+  "okunan": "Sizin kaç kyu es el kartınız var?"
+ },
+ "tanitim-n37c": {
+  "ekran": "Frekansı yüksektir. İyonosfer onu geri çeviremez.",
+  "okunan": "Frekansı yüksektir. İyonosfer onu geri çeviremez."
+ },
+ "tanitim-n63c": {
+  "ekran": "QSO için teşekkürler demek, görüşme için teşekkürler demektir.",
+  "okunan": "Kyu es o için teşekkürler demek, görüşme için teşekkürler demektir."
+ },
+ "tanitim-n64c": {
+  "ekran": "QTH Bartın diyen biri, ben Bartın’dayım demiş olur.",
+  "okunan": "Kyu ti eyç Bartın diyen biri, ben Bartındayım demiş olur."
+ },
+ "tanitim-n65c": {
+  "ekran": "Biri sizi çağırdı ama anlayamadınız. QRZ dersiniz, çağrı işaretini yeniden söyler.",
+  "okunan": "Biri sizi çağırdı ama anlayamadınız. Kyu ar zet dersiniz, çağrı işaretini yeniden söyler."
  }
 }
