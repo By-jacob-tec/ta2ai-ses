@@ -2402,6 +2402,78 @@
   "duyulan": "Contest bitince log dosyanızı Contest'in sitesine yükleyin. 5 görüşme yapmış olsanız bile gönderin.",
   "deneme": 1
  },
+ "id-0": {
+  "iz": "d5c714fe",
+  "puan": 0.952,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.5,
+  "duyulan": "İstasyondaki röle 437-800 MHz'den yayın yapar, biri konuşmuyorsa sessizdir.",
+  "deneme": 3
+ },
+ "id-1": {
+  "iz": "31e61294",
+  "puan": 0.95,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.2,
+  "duyulan": "Astronotlar okullarla 145-800 MHz'den görüşür. Uzaydan resim de buradan gelir.",
+  "deneme": 3
+ },
+ "id-2": {
+  "iz": "02b3684d",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Açık havaya çıkın, el telsizi yeter, Squatch açık olsun, anteni yan tutun.",
+  "deneme": 3
+ },
+ "ie-0": {
+  "iz": "7452f79d",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "İstasyon ufuktan doğar. Sinyal zayıftır. 437-810'dan dinlemeye başlayın.",
+  "deneme": 1
+ },
+ "ie-1": {
+  "iz": "609ab26a",
+  "puan": 0.941,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "10 dereceyi geçince ses açılır. Anteni istasyonun yolunda yavaşça gezdirin.",
+  "deneme": 3
+ },
+ "ie-2": {
+  "iz": "c6756d39",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "En yüksekan istasyon size en yakındır. Telsizi 437-800'e getirin.",
+  "deneme": 1
+ },
+ "ie-3": {
+  "iz": "301f6d7c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "İniş, istasyon uzaklaşır, frekans aşağı kayar, 437-795'e inin.",
+  "deneme": 1
+ },
+ "ie-4": {
+  "iz": "9113aa97",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "Çıkış 437-790'da son sözler duyulur. İstasyon ufkun altına iner, ses kesilir.",
+  "deneme": 1
+ },
  "ilkay-1": {
   "iz": "510c1304",
   "puan": 0.983,
@@ -2455,6 +2527,24 @@
   "sure": 3.5,
   "duyulan": "30. gün artık siz çağırın CQ, CQ,",
   "deneme": 3
+ },
+ "is-0": {
+  "iz": "4d2fa228",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Uzay istasyonu dünyanın çevresini bir buçuk saatte dolaşır. Çizgili yol geçeceği yerdir.",
+  "deneme": 1
+ },
+ "is-1": {
+  "iz": "4c5b1510",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Sarı dairenin içindeki herkes istasyonu duyabilir. Türkiye bu daireye girince sıra bizdedir.",
+  "deneme": 1
  },
  "itel-1": {
   "iz": "e83ab833",
