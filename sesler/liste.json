@@ -4779,13 +4779,13 @@
   "deneme": 1
  },
  "tanitim-n42a": {
-  "iz": "9f21e62b",
-  "puan": 0.969,
+  "iz": "df30c6b0",
+  "puan": 0.985,
   "son": 1.0,
-  "tohum": 21,
+  "tohum": 7,
   "sure": 2.4,
-  "duyulan": "Telsiziniz eroleyi nasıl yazarsınız?",
-  "deneme": 2
+  "duyulan": "Röleyi telsizinizde nasıl yazarsınız?",
+  "deneme": 1
  },
  "tanitim-n42b": {
   "iz": "22362f65",
@@ -4806,22 +4806,22 @@
   "deneme": 2
  },
  "tanitim-n43b": {
-  "iz": "9f624af7",
-  "puan": 0.949,
+  "iz": "81456aac",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 2.6,
-  "duyulan": "Sizin tesisinizde bu ayarın adı ne?",
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Kendi telsizinizde bu ayarın adı ne?",
   "deneme": 3
  },
  "tanitim-n44a": {
-  "iz": "4b103968",
-  "puan": 0.97,
+  "iz": "71b2cba1",
+  "puan": 0.983,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 3.3,
-  "duyulan": "Frekans doğru ama jöle açılmıyor. Neden?",
-  "deneme": 3
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Fekans doğru, röle neden açılmıyor?",
+  "deneme": 2
  },
  "tanitim-n44b": {
   "iz": "753a8b7e",
@@ -4860,13 +4860,13 @@
   "deneme": 1
  },
  "tanitim-n46b": {
-  "iz": "3f92af89",
-  "puan": 0.966,
+  "iz": "8c630b2c",
+  "puan": 0.962,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 2.3,
-  "duyulan": "Siz Rale'de ilk kiminle konuştunuz.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Rölede ilk yiminle konuştunuz.",
+  "deneme": 2
  },
  "tanitim-n47a": {
   "iz": "5a839a7e",
@@ -5004,13 +5004,13 @@
   "deneme": 1
  },
  "tanitim-n54b": {
-  "iz": "97215dd7",
-  "puan": 0.947,
+  "iz": "63dd23ec",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 2.2,
-  "duyulan": "Sizse bir de hangi ülkeyi duydunuz?",
-  "deneme": 3
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz hangi ülkeyi duydunuz?",
+  "deneme": 1
  },
  "tanitim-n55a": {
   "iz": "b82500e6",
@@ -5040,12 +5040,30 @@
   "deneme": 3
  },
  "tanitim-n56b": {
-  "iz": "12476014",
-  "puan": 0.966,
+  "iz": "a908e9cf",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 2.5,
-  "duyulan": "Sizin iç ağrınıza kim cevap verdi?",
+  "sure": 2.1,
+  "duyulan": "İlk çağrınıza kim cevap verdi?",
+  "deneme": 1
+ },
+ "tanitim-n56c": {
+  "iz": "25bd994b",
+  "puan": 0.925,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.8,
+  "duyulan": "Sikyu, Sikyu, Sikyu. Burası Tango Alpha 2 Alpha India dinliyorum.",
+  "deneme": 3
+ },
+ "tanitim-n56d": {
+  "iz": "4e84f99b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Size de iyi günler 73.",
   "deneme": 1
  },
  "tanitim-n57a": {
@@ -5157,12 +5175,12 @@
   "deneme": 1
  },
  "tanitim-n63a": {
-  "iz": "b977c458",
-  "puan": 0.773,
-  "son": 0.857,
-  "tohum": 21,
-  "sure": 1.7,
-  "duyulan": "Tensizlik küyesi o ne demek?",
+  "iz": "f6a526e4",
+  "puan": 0.783,
+  "son": 0.783,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QSO ne demek?",
   "deneme": 3
  },
  "tanitim-n63b": {
@@ -5175,12 +5193,12 @@
   "deneme": 3
  },
  "tanitim-n63c": {
-  "iz": "7e0682dc",
-  "puan": 0.955,
+  "iz": "35ba3973",
+  "puan": 0.935,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 4.2,
-  "duyulan": "TÜES o için teşekkürler demek, görüşme için teşekkürler demektir.",
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Görüşme bitince QSO için teşekkürler denir.",
   "deneme": 3
  },
  "tanitim-n64a": {
@@ -5193,21 +5211,21 @@
   "deneme": 3
  },
  "tanitim-n64b": {
-  "iz": "0053f2fa",
-  "puan": 0.722,
-  "son": 0.571,
-  "tohum": 42,
-  "sure": 1.9,
-  "duyulan": "Sizin kürtü H neresi?",
-  "deneme": 3
- },
- "tanitim-n64c": {
-  "iz": "1b41f34e",
-  "puan": 0.911,
+  "iz": "9fc1fbaf",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
+  "sure": 1.8,
+  "duyulan": "Siz hangi şehirdesiniz?",
+  "deneme": 1
+ },
+ "tanitim-n64c": {
+  "iz": "ee86e512",
+  "puan": 0.78,
+  "son": 0.929,
+  "tohum": 7,
   "sure": 3.6,
-  "duyulan": "Chuty, hbartın diyen biri, ben bartındayım demiş olur.",
+  "duyulan": "Q, T, H, Barton. Yani ben Barton'dayım.",
   "deneme": 3
  },
  "tanitim-n65a": {
