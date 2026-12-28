@@ -1812,8 +1812,8 @@
   "okunan": "Dijital modların yeri iki parçadır. İlkinde en çok beş yüz, ikincisinde iki bin yedi yüz hertz genişlik kullanılır."
  },
  "qob-4": {
-  "ekran": "En geniş yer konuşmanındır, SSB kullanılır. Ortadaki beacon’a yaklaşmayın.",
-  "okunan": "En geniş yer konuşmanındır, es es bi kullanılır. Ortadaki bikına yaklaşmayın."
+  "ekran": "En geniş yer konuşmanındır, SSB kullanılır. Ortada beacon vardır, ona yaklaşmayın.",
+  "okunan": "En geniş yer konuşmanındır, es es bi kullanılır. Ortada bikın vardır, ona yaklaşmayın."
  },
  "qob-5": {
   "ekran": "Son bölüm karışıktır. Duyurular, contest ve acil durum frekansı buradadır.",
@@ -2480,15 +2480,15 @@
   "okunan": "Bikın, uydudan hiç susmadan gelen işaret sinyalidir. Dar bantta üç tane vardır: başta, ortada ve sonda."
  },
  "qbk-1": {
-  "ekran": "LNB ısındıkça ekrandaki her şey birlikte kayar. Beacon kırmızı yerinden çıkar, frekanslar yanlış görünür.",
-  "okunan": "El en bi ısındıkça ekrandaki her şey birlikte kayar. Bikın kırmızı yerinden çıkar, frekanslar yanlış görünür."
+  "ekran": "Isınan LNB, ekrandaki her şeyi birlikte kaydırır. Beacon kırmızı yerinden çıkar, frekanslar yanlış görünür.",
+  "okunan": "Isınan el en bi, ekrandaki her şeyi birlikte kaydırır. Bikın kırmızı yerinden çıkar, frekanslar yanlış görünür."
  },
  "qbk-2": {
   "ekran": "Ortadaki beacon’ı 10.489,750’ye getirin. O yerine oturunca bütün bant yerine oturur.",
   "okunan": "Ortadaki bikını, on bin dört yüz seksen dokuz virgül yedi yüz elliye getirin. O yerine oturunca bütün bant yerine oturur."
  },
  "qbk-3": {
-  "ekran": "Kendi sinyaliniz beacon’dan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
-  "okunan": "Kendi sinyaliniz bikından güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün."
+  "ekran": "Beacon sınırdır, kendi sinyaliniz ondan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
+  "okunan": "Bikın sınırdır, kendi sinyaliniz ondan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün."
  }
 }
