@@ -1027,10 +1027,6 @@
   "ekran": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için.",
   "okunan": "Uyuyor. Anten çanağın tamamını görüyor. Göndermek için."
  },
- "qo-ayar": {
-  "ekran": "LNB ısındıkça frekans kayar. Uydunun sürekli gönderdiği işaret hep aynı yerdedir, ekranı ona göre düzeltirsiniz.",
-  "okunan": "El en bi ısındıkça frekans kayar. Uydunun sürekli gönderdiği işaret hep aynı yerdedir, ekranı ona göre düzeltirsiniz."
- },
  "dalgalar-6g": {
   "ekran": "Yazın 6 metre birden açılır. Gökte oluşan yoğun E bulutları dalgayı 2.000 kilometreye taşır.",
   "okunan": "Yazın altı metre birden açılır. Gökte oluşan yoğun e bulutları dalgayı iki bin kilometreye taşır."
@@ -1804,8 +1800,8 @@
   "okunan": "Amerika Birleşik Devletleri ve Japonya uyduyu görmez. Onlarla bu uydudan konuşulmaz."
  },
  "qob-1": {
-  "ekran": "Kırmızı yerler işaretçilerindir. Baş, orta ve son: buralarda yayın yapılmaz.",
-  "okunan": "Kırmızı yerler işaretçilerindir. Baş, orta ve son: buralarda yayın yapılmaz."
+  "ekran": "Kırmızı yerler beacon’ların, yani işaret sinyallerinindir. Baş, orta ve son: buralarda yayın yapılmaz.",
+  "okunan": "Kırmızı yerler bikınların, yani işaret sinyallerinindir. Baş, orta ve son: buralarda yayın yapılmaz."
  },
  "qob-2": {
   "ekran": "Baştaki dar yer yalnız mors içindir.",
@@ -1816,8 +1812,8 @@
   "okunan": "Dijital modların yeri iki parçadır. İlkinde en çok beş yüz, ikincisinde iki bin yedi yüz hertz genişlik kullanılır."
  },
  "qob-4": {
-  "ekran": "En geniş yer konuşmanındır, SSB kullanılır. Ortadaki işaretçiye yaklaşmayın.",
-  "okunan": "En geniş yer konuşmanındır, es es bi kullanılır. Ortadaki işaretçiye yaklaşmayın."
+  "ekran": "En geniş yer konuşmanındır, SSB kullanılır. Ortadaki beacon’a yaklaşmayın.",
+  "okunan": "En geniş yer konuşmanındır, es es bi kullanılır. Ortadaki bikına yaklaşmayın."
  },
  "qob-5": {
   "ekran": "Son bölüm karışıktır. Duyurular, contest ve acil durum frekansı buradadır.",
@@ -2478,5 +2474,21 @@
  "apay-5": {
   "ekran": "Symbol, haritadaki resminizdir. Araba, ev ya da yürüyen insan seçin.",
   "okunan": "Simbıl, haritadaki resminizdir. Araba, ev ya da yürüyen insan seçin."
+ },
+ "qbk-0": {
+  "ekran": "Beacon, uydudan hiç susmadan gelen işaret sinyalidir. Dar bantta üç tane vardır: başta, ortada ve sonda.",
+  "okunan": "Bikın, uydudan hiç susmadan gelen işaret sinyalidir. Dar bantta üç tane vardır: başta, ortada ve sonda."
+ },
+ "qbk-1": {
+  "ekran": "LNB ısındıkça ekrandaki her şey birlikte kayar. Beacon kırmızı yerinden çıkar, frekanslar yanlış görünür.",
+  "okunan": "El en bi ısındıkça ekrandaki her şey birlikte kayar. Bikın kırmızı yerinden çıkar, frekanslar yanlış görünür."
+ },
+ "qbk-2": {
+  "ekran": "Ortadaki beacon’ı 10.489,750’ye getirin. O yerine oturunca bütün bant yerine oturur.",
+  "okunan": "Ortadaki bikını, on bin dört yüz seksen dokuz virgül yedi yüz elliye getirin. O yerine oturunca bütün bant yerine oturur."
+ },
+ "qbk-3": {
+  "ekran": "Kendi sinyaliniz beacon’dan güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün.",
+  "okunan": "Kendi sinyaliniz bikından güçlü olmasın. Güçlü görünüyorsa gücünüzü düşürün."
  }
 }
