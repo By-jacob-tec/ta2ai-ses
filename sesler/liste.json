@@ -4679,6 +4679,582 @@
   "duyulan": "Ben Tango Alfa 2 Alfa India, frekansta görüşmek üzere 73.",
   "deneme": 1
  },
+ "tanitim-n37a": {
+  "iz": "3084dab8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Kısa dalga gökten sekiyor. 2 metre neden sekmez?",
+  "deneme": 1
+ },
+ "tanitim-n37b": {
+  "iz": "020f7676",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz 2 metrede en çok hangi frekansı dinliyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n37c": {
+  "iz": "cf4d8f1b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.8,
+  "duyulan": "Frekansı yüksektir. İyonosfer onu geri çeviremez.",
+  "deneme": 2
+ },
+ "tanitim-n38a": {
+  "iz": "690da5fd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Gece olunca iki metre daha uzağa gider mi?",
+  "deneme": 2
+ },
+ "tanitim-n38b": {
+  "iz": "dadb2b4a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin evden hangi röle duyuluyor?",
+  "deneme": 1
+ },
+ "tanitim-n39a": {
+  "iz": "08929d21",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Dağın arkasındaki arkadaşınız sizi neden duymuyor?",
+  "deneme": 1
+ },
+ "tanitim-n39b": {
+  "iz": "e0d66643",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Siz olsanız sesinizi oraya nasıl ulaştırırdınız?",
+  "deneme": 1
+ },
+ "tanitim-n40a": {
+  "iz": "249bf677",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Tepedeki röle ne işe yarar?",
+  "deneme": 1
+ },
+ "tanitim-n40b": {
+  "iz": "603de1c2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Size en yakın röle hangi tepede?",
+  "deneme": 1
+ },
+ "tanitim-n41a": {
+  "iz": "7ca4223f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.7,
+  "duyulan": "Röle sizi duydu. Peki sonra ne yapar?",
+  "deneme": 2
+ },
+ "tanitim-n41b": {
+  "iz": "0cecf41b",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz Roleden en uzak nereyle konuştunuz?",
+  "deneme": 1
+ },
+ "tanitim-n42a": {
+  "iz": "9f21e62b",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Telsiziniz eroleyi nasıl yazarsınız?",
+  "deneme": 2
+ },
+ "tanitim-n42b": {
+  "iz": "22362f65",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Sizin bölgenizdeki rülenin frekansı kaç?",
+  "deneme": 1
+ },
+ "tanitim-n43a": {
+  "iz": "9f1b3dd7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.3,
+  "duyulan": "Siz Röle'yi duyuyorsunuz ama Röle sizi duymuyor. Neden?",
+  "deneme": 2
+ },
+ "tanitim-n43b": {
+  "iz": "9f624af7",
+  "puan": 0.949,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin tesisinizde bu ayarın adı ne?",
+  "deneme": 3
+ },
+ "tanitim-n44a": {
+  "iz": "4b103968",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.3,
+  "duyulan": "Frekans doğru ama jöle açılmıyor. Neden?",
+  "deneme": 3
+ },
+ "tanitim-n44b": {
+  "iz": "753a8b7e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Sizin rölenizin tonu kaç?",
+  "deneme": 1
+ },
+ "tanitim-n45a": {
+  "iz": "1d029d71",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Rölede konuşmadan önce ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n45b": {
+  "iz": "1fdd55cf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz mandala basınca bir an bekliyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n46a": {
+  "iz": "745e6300",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Rölede ilk kez ne söylenir?",
+  "deneme": 1
+ },
+ "tanitim-n46b": {
+  "iz": "3f92af89",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz Rale'de ilk kiminle konuştunuz.",
+  "deneme": 1
+ },
+ "tanitim-n47a": {
+  "iz": "5a839a7e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Uhaferöle'ye nasıl girilir?",
+  "deneme": 2
+ },
+ "tanitim-n47b": {
+  "iz": "c3d96fba",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Sizin şehirde uhafer öle var mı?",
+  "deneme": 2
+ },
+ "tanitim-n48a": {
+  "iz": "c49ee9b4",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Röle sizi hiç duymayorsa ne yaparsınız?",
+  "deneme": 1
+ },
+ "tanitim-n48b": {
+  "iz": "842642e1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz böyle bir istasyonu nereye koyardınız?",
+  "deneme": 1
+ },
+ "tanitim-n49a": {
+  "iz": "42af6932",
+  "puan": 0.815,
+  "son": 0.815,
+  "tohum": 7,
+  "sure": 1.5,
+  "duyulan": "Crossband nedir?",
+  "deneme": 3
+ },
+ "tanitim-n49b": {
+  "iz": "b07dd16f",
+  "puan": 0.918,
+  "son": 0.786,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Sizin telsizinizde crossband var mı?",
+  "deneme": 3
+ },
+ "tanitim-n50a": {
+  "iz": "e05114e8",
+  "puan": 0.918,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Crossband cevabı size nasıl getirir?",
+  "deneme": 3
+ },
+ "tanitim-n50b": {
+  "iz": "3b1cd591",
+  "puan": 0.875,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Siz Crossbound'ı nerede kullanırdınız?",
+  "deneme": 3
+ },
+ "tanitim-n51a": {
+  "iz": "35d269a8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Belge almadan hangi telsizle konuşulur?",
+  "deneme": 1
+ },
+ "tanitim-n51b": {
+  "iz": "9a7de7b7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Siz Sibi kullandınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n52a": {
+  "iz": "caaa9eb8",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Si birkaç kilometre gider?",
+  "deneme": 1
+ },
+ "tanitim-n52b": {
+  "iz": "7c0d9de6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.0,
+  "duyulan": "Siz Sibi ile en uzak nereyle konuştunuz?",
+  "deneme": 2
+ },
+ "tanitim-n53a": {
+  "iz": "6d543191",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "Sibi'de nasıl konuşulur?",
+  "deneme": 1
+ },
+ "tanitim-n53b": {
+  "iz": "d6d8fa28",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz hangi kanalı dinliyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n54a": {
+  "iz": "08d601f3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Sibi'de yabancı sesler neden duyulur?",
+  "deneme": 1
+ },
+ "tanitim-n54b": {
+  "iz": "97215dd7",
+  "puan": 0.947,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Sizse bir de hangi ülkeyi duydunuz?",
+  "deneme": 3
+ },
+ "tanitim-n55a": {
+  "iz": "b82500e6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Sibi ile amatör telsizcilik aynı şey mi?",
+  "deneme": 2
+ },
+ "tanitim-n55b": {
+  "iz": "2fb32bb1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Siz hangisiyle başladınız?",
+  "deneme": 1
+ },
+ "tanitim-n56a": {
+  "iz": "5385ec0b",
+  "puan": 0.867,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "x2 çağrınızı birlikte yapalım.",
+  "deneme": 3
+ },
+ "tanitim-n56b": {
+  "iz": "12476014",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Sizin iç ağrınıza kim cevap verdi?",
+  "deneme": 1
+ },
+ "tanitim-n57a": {
+  "iz": "ed1cab30",
+  "puan": 0.899,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "CQ demeden önce en çok yapılan dört hata.",
+  "deneme": 3
+ },
+ "tanitim-n57b": {
+  "iz": "9ea34a40",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz bunlardan hangisini yaptınız?",
+  "deneme": 1
+ },
+ "tanitim-n58a": {
+  "iz": "46ad4503",
+  "puan": 0.818,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 1.8,
+  "duyulan": "599 ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n58b": {
+  "iz": "a000a96e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz en son kime kaç rapor verdiniz?",
+  "deneme": 1
+ },
+ "tanitim-n59a": {
+  "iz": "55a20c5e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Raporun ilk rakamı neyi anlatır?",
+  "deneme": 1
+ },
+ "tanitim-n59b": {
+  "iz": "a4c68dc5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin aldığınız en düşük rapor kaçtı?",
+  "deneme": 1
+ },
+ "tanitim-n60a": {
+  "iz": "36c9b786",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Raporun ikinci rakamı neyi anlatır?",
+  "deneme": 1
+ },
+ "tanitim-n60b": {
+  "iz": "edaf718e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.9,
+  "duyulan": "Sizin telsizin göstergesi en çok kaça çıktı?",
+  "deneme": 2
+ },
+ "tanitim-n61a": {
+  "iz": "779264c2",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Morse raporunda neden üçüncü bir rakam var?",
+  "deneme": 1
+ },
+ "tanitim-n61b": {
+  "iz": "96994dc6",
+  "puan": 0.978,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz hiç Morse dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n62a": {
+  "iz": "f0be201a",
+  "puan": 0.941,
+  "son": 0.786,
+  "tohum": 21,
+  "sure": 3.2,
+  "duyulan": "Amatör telsizciler neden Q ile konuşur?",
+  "deneme": 3
+ },
+ "tanitim-n62b": {
+  "iz": "98dbc7b6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz en çok hangisini kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n63a": {
+  "iz": "b977c458",
+  "puan": 0.773,
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 1.7,
+  "duyulan": "Tensizlik küyesi o ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n63b": {
+  "iz": "4f6febaa",
+  "puan": 0.894,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz bugün kaç QSO yaptınız?",
+  "deneme": 3
+ },
+ "tanitim-n63c": {
+  "iz": "7e0682dc",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.2,
+  "duyulan": "TÜES o için teşekkürler demek, görüşme için teşekkürler demektir.",
+  "deneme": 3
+ },
+ "tanitim-n64a": {
+  "iz": "ca6011af",
+  "puan": 0.78,
+  "son": 0.571,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Telsizde QTH ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n64b": {
+  "iz": "0053f2fa",
+  "puan": 0.722,
+  "son": 0.571,
+  "tohum": 42,
+  "sure": 1.9,
+  "duyulan": "Sizin kürtü H neresi?",
+  "deneme": 3
+ },
+ "tanitim-n64c": {
+  "iz": "1b41f34e",
+  "puan": 0.911,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Chuty, hbartın diyen biri, ben bartındayım demiş olur.",
+  "deneme": 3
+ },
+ "tanitim-n65a": {
+  "iz": "dec6fcb9",
+  "puan": 0.829,
+  "son": 0.643,
+  "tohum": 42,
+  "sure": 2.2,
+  "duyulan": "Telsizde QRZ ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n65b": {
+  "iz": "a466bd3c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz bunu en son ne zaman söylediniz?",
+  "deneme": 1
+ },
+ "tanitim-n65c": {
+  "iz": "4e5c834a",
+  "puan": 0.951,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Biri sizi çağırdı ama anlayamadınız. QRZ dersiniz, çağrı işaretini yeniden söyler.",
+  "deneme": 3
+ },
+ "tanitim-n66a": {
+  "iz": "45e97617",
+  "puan": 0.85,
+  "son": 0.714,
+  "tohum": 21,
+  "sure": 1.9,
+  "duyulan": "Telsizde QSL ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n66b": {
+  "iz": "339a1309",
+  "puan": 0.875,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Sizin kaç QSL kartınız var?",
+  "deneme": 3
+ },
  "tanitim-swa": {
   "iz": "f1140d2c",
   "puan": 1.0,
