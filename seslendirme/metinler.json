@@ -2092,28 +2092,28 @@
   "okunan": "Si dört ef em, Yaesu’nun sistemidir. Konuşanın çağrı işareti, ekranda görünür."
  },
  "ds-apco": {
-  "ekran": "APCO 25 profesyonel telsizlerden gelir. Amatör telsizcilikte az kullanılır.",
-  "okunan": "Apko yirmi beş, profesyonel telsizlerden gelir. Amatör telsizcilikte az kullanılır."
+  "ekran": "APCO 25 profesyonel telsizlerden gelir.",
+  "okunan": "Apko yirmi beş, profesyonel telsizlerden gelir."
  },
  "ds-yok": {
   "ekran": "Dört sistem birbirini anlamaz. İki telsizde de aynı sistem olmalı.",
   "okunan": "Dört sistem, birbirini anlamaz. İki telsizde de, aynı sistem olmalı."
  },
  "da-1": {
-  "ekran": "Önce DMR numaranızı alın. Çağrı işaretinizle başvurulur, ücretsizdir.",
-  "okunan": "Önce, di em ar numaranızı alın. Çağrı işaretinizle başvurulur, ücretsizdir."
+  "ekran": "Önce DMR ID alın. Bu sizin numaranızdır, çağrı işaretinizle ücretsiz alınır.",
+  "okunan": "Önce, di em ar ay di alın. Bu sizin numaranızdır, çağrı işaretinizle ücretsiz alınır."
  },
  "da-2": {
-  "ekran": "Rölenin frekansını ve renk kodunu yazın. Renk kodu, FM’deki tonun yerini tutar.",
-  "okunan": "Rölenin frekansını, ve renk kodunu yazın. Renk kodu, ef emdeki tonun yerini tutar."
+  "ekran": "Rölenin frekansını, sonra Color Code değerini yazın. FM’deki tonun yerini tutar.",
+  "okunan": "Rölenin frekansını, sonra kalır kod değerini yazın. Ef emdeki tonun yerini tutar."
  },
  "da-3": {
-  "ekran": "Zaman dilimini seçin: bir ya da iki. Konuşmanız o dilimde gider.",
-  "okunan": "Zaman dilimini seçin. Bir, ya da iki. Konuşmanız o dilimde gider."
+  "ekran": "Time Slot seçin: bir ya da iki. Konuşmanız o zaman diliminde gider.",
+  "okunan": "Taym slot seçin. Bir, ya da iki. Konuşmanız, o zaman diliminde gider."
  },
  "da-4": {
-  "ekran": "Konuşma grubunu seçin. 286 Türkiye grubudur.",
-  "okunan": "Konuşma grubunu seçin. İki yüz seksen altı, Türkiye grubudur."
+  "ekran": "Talkgroup, konuşma grubudur. 286 Türkiye grubudur.",
+  "okunan": "Tok grup, konuşma grubudur. İki yüz seksen altı, Türkiye grubudur."
  },
  "da-5": {
   "ekran": "Önce dinleyin. Grup boşsa mandala basın, çağrı işaretinizi söyleyin.",
