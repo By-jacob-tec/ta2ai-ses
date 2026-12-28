@@ -2182,5 +2182,189 @@
  "id-2": {
   "ekran": "Açık havaya çıkın, el telsizi yeter. Squelch açık olsun, anteni yan tutun.",
   "okunan": "Açık havaya çıkın, el telsizi yeter. Skuelç açık olsun, anteni yan tutun."
+ },
+ "pt-0": {
+  "ekran": "Aktivatör parka gider, telsizini kurar ve herkesi çağırır.",
+  "okunan": "Aktivatör parka gider, telsizini kurar ve herkesi çağırır."
+ },
+ "pt-1": {
+  "ekran": "Avcı evindedir. Parktaki istasyonu bulur, cevap verir.",
+  "okunan": "Avcı evindedir. Parktaki istasyonu bulur, cevap verir."
+ },
+ "pt-2": {
+  "ekran": "İki istasyon da parktaysa buna park to park denir. Kısa yazılışı P2P.",
+  "okunan": "İki istasyon da parktaysa, buna park tu park denir. Kısa yazılışı, pi tu pi."
+ },
+ "pt-3": {
+  "ekran": "Kaydı aktivatör yükler. Avcının puanı da o kayıttan gelir.",
+  "okunan": "Kaydı aktivatör yükler. Avcının puanı da o kayıttan gelir."
+ },
+ "pu-0": {
+  "ekran": "POTA parklarda yapılır. Bir günde on görüşme yeter.",
+  "okunan": "Pota, parklarda yapılır. Bir günde, on görüşme yeter."
+ },
+ "pu-1": {
+  "ekran": "WWFF doğa alanlarında yapılır. 44 görüşme gerekir, günlere bölebilirsiniz.",
+  "okunan": "Dabılyu dabılyu ef ef, doğa alanlarında yapılır. Kırk dört görüşme gerekir, günlere bölebilirsiniz."
+ },
+ "pu-2": {
+  "ekran": "SOTA dağ zirvelerinde yapılır. Dört ayrı istasyonla görüşme gerekir.",
+  "okunan": "Sota, dağ zirvelerinde yapılır. Dört ayrı istasyonla görüşme gerekir."
+ },
+ "pd-0": {
+  "ekran": "CQ POTA, CQ POTA. Park TR-0198, burası TA2AI.",
+  "okunan": "Si kyu pota, si kyu pota. Park, Tango Romeo sıfır bir dokuz sekiz. Burası, Tango Alfa İki Alfa İndia."
+ },
+ "pd-1": {
+  "ekran": "Burası TA2SA.",
+  "okunan": "Burası, Tango Alfa İki Siyera Alfa."
+ },
+ "pd-2": {
+  "ekran": "Duydum TA2SA, raporunuz 59.",
+  "okunan": "Duydum, Tango Alfa İki Siyera Alfa. Raporunuz beş dokuz."
+ },
+ "pd-3": {
+  "ekran": "Teşekkürler, sizin raporunuz da 59. 73.",
+  "okunan": "Teşekkürler, sizin raporunuz da beş dokuz. Yetmiş üç."
+ },
+ "pd-4": {
+  "ekran": "73. CQ POTA, burası TA2AI.",
+  "okunan": "Yetmiş üç. Si kyu pota, burası Tango Alfa İki Alfa İndia."
+ },
+ "pd-5": {
+  "ekran": "Park to park! Ben de parktayım, burası TA2SA.",
+  "okunan": "Park tu park! Ben de parktayım. Burası, Tango Alfa İki Siyera Alfa."
+ },
+ "pj-0": {
+  "ekran": "Aktivatör: parktan yayın yapan amatör telsizci.",
+  "okunan": "Aktivatör. Parktan yayın yapan amatör telsizci."
+ },
+ "pj-1": {
+  "ekran": "Avcı: aktivatörü arayıp bulan istasyon. İngilizcesi hunter, SOTA’da chaser.",
+  "okunan": "Avcı. Aktivatörü arayıp bulan istasyon. İngilizcesi hantır, sotada çeysır."
+ },
+ "pj-2": {
+  "ekran": "Referans: parkın numarası. Türkiye’dekiler POTA’da TR ile, WWFF’de TAFF ile başlar.",
+  "okunan": "Referans. Parkın numarası. Türkiye’dekiler, potada te re ile başlar. Dabılyu dabılyu ef ef programında, taf ile başlar."
+ },
+ "pj-3": {
+  "ekran": "Spot: “şu frekanstayım” duyurusu. Avcılar sizi buradan bulur.",
+  "okunan": "Spot. Şu frekanstayım duyurusu. Avcılar sizi buradan bulur."
+ },
+ "pj-4": {
+  "ekran": "P2P: park to park. İki taraf da parktadır.",
+  "okunan": "Pi tu pi, park tu park demektir. İki taraf da parktadır."
+ },
+ "pj-5": {
+  "ekran": "Two-fer: iki parkın üst üste geldiği yer. Tek yayın iki parka sayılır, kaydı ayrı yüklenir.",
+  "okunan": "Tufır. İki parkın üst üste geldiği yer. Tek yayın iki parka sayılır, kaydı ayrı yüklenir."
+ },
+ "pj-6": {
+  "ekran": "Rove: aynı çıkışta park park gezmek.",
+  "okunan": "Rov. Aynı çıkışta park park gezmek."
+ },
+ "pj-7": {
+  "ekran": "QRT: “yayını kapatıyorum” demektir. Spot’a da yazılır.",
+  "okunan": "Kyu ar ti. Yayını kapatıyorum demektir. Spota da yazılır."
+ },
+ "pj-8": {
+  "ekran": "Late shift: gece mesaisi. Türkiye’nin batısında akşam 7’den gece 3’e kadardır.",
+  "okunan": "Leyt şift, gece mesaisi demektir. Türkiye’nin batısında, akşam yediden gece üçe kadardır."
+ },
+ "pj-9": {
+  "ekran": "UTC günü: Türkiye’de gece saat 3’te değişir. On görüşme aynı UTC gününde olmalı.",
+  "okunan": "Yu ti si günü, Türkiye’de gece saat üçte değişir. On görüşme, aynı yu ti si gününde olmalı."
+ },
+ "pg-0": {
+  "ekran": "Parkı seçin. Numarasını pota.app haritasından öğrenin, parkın izin durumuna bakın.",
+  "okunan": "Parkı seçin. Numarasını pota haritasından öğrenin, parkın izin durumuna bakın."
+ },
+ "pg-1": {
+  "ekran": "Çantanızı hazırlayın: telsiz, pil, tel anten, kâğıt ve kalem, su.",
+  "okunan": "Çantanızı hazırlayın: telsiz, pil, tel anten, kâğıt ve kalem, su."
+ },
+ "pg-2": {
+  "ekran": "Park sınırının içine kurun. Anteni kimsenin yürümediği yere gerin.",
+  "okunan": "Park sınırının içine kurun. Anteni kimsenin yürümediği yere gerin."
+ },
+ "pg-3": {
+  "ekran": "Frekans boş mu diye sorun, sonra spot girin ve çağırın.",
+  "okunan": "Frekans boş mu diye sorun, sonra spot girin ve çağırın."
+ },
+ "pg-4": {
+  "ekran": "On görüşme olunca park tamamdır. Kapatırken QRT yazın.",
+  "okunan": "On görüşme olunca park tamamdır. Kapatırken, kyu ar ti yazın."
+ },
+ "pg-5": {
+  "ekran": "Evde kaydı yükleyin. On olmadıysa da yükleyin, avcılar puanını alsın.",
+  "okunan": "Evde kaydı yükleyin. On olmadıysa da yükleyin, avcılar puanını alsın."
+ },
+ "pg-6": {
+  "ekran": "Çöpünüzü alın, ağaca zarar vermeyin. Parkı bulduğunuzdan temiz bırakın.",
+  "okunan": "Çöpünüzü alın, ağaca zarar vermeyin. Parkı bulduğunuzdan temiz bırakın."
+ },
+ "ps-0": {
+  "ekran": "Avcı evinden, 40 metreden aradı. Raporları aldınız.",
+  "okunan": "Avcı evinden, kırk metreden aradı. Raporları aldınız."
+ },
+ "pc-0": {
+  "ekran": "Sayılır. Avcı nerede olursa olsun geçerlidir.",
+  "okunan": "Sayılır. Avcı nerede olursa olsun geçerlidir."
+ },
+ "ps-1": {
+  "ekran": "Görüşmeyi tepedeki röleden yaptınız.",
+  "okunan": "Görüşmeyi tepedeki röleden yaptınız."
+ },
+ "pc-1": {
+  "ekran": "Sayılmaz. Yer rölesi geçersizdir, doğrudan konuşmak gerekir.",
+  "okunan": "Sayılmaz. Yer rölesi geçersizdir, doğrudan konuşmak gerekir."
+ },
+ "ps-2": {
+  "ekran": "Görüşmeyi bir amatör uydudan yaptınız.",
+  "okunan": "Görüşmeyi bir amatör uydudan yaptınız."
+ },
+ "pc-2": {
+  "ekran": "Sayılır. POTA’da uydu kullanılabilir.",
+  "okunan": "Sayılır. Potada uydu kullanılabilir."
+ },
+ "ps-3": {
+  "ekran": "Avcıyı duyamadınız, raporunu size başka biri aktardı.",
+  "okunan": "Avcıyı duyamadınız, raporunu size başka biri aktardı."
+ },
+ "pc-3": {
+  "ekran": "Sayılmaz. İki istasyon birbirini kendisi duymalı.",
+  "okunan": "Sayılmaz. İki istasyon birbirini kendisi duymalı."
+ },
+ "ps-4": {
+  "ekran": "Arabanın içindesiniz, araba parkın kendi otoparkında.",
+  "okunan": "Arabanın içindesiniz, araba parkın kendi otoparkında."
+ },
+ "pc-4": {
+  "ekran": "Sayılır. Park sınırının içindesiniz. SOTA’da ise araçtan yayın olmaz.",
+  "okunan": "Sayılır. Park sınırının içindesiniz. Sotada ise, araçtan yayın olmaz."
+ },
+ "ps-5": {
+  "ekran": "Siz parktasınız, anteninizin ucu çitin dışında.",
+  "okunan": "Siz parktasınız, anteninizin ucu çitin dışında."
+ },
+ "pc-5": {
+  "ekran": "Sayılmaz. Siz de bütün malzemeniz de sınırın içinde olmalı.",
+  "okunan": "Sayılmaz. Siz de bütün malzemeniz de sınırın içinde olmalı."
+ },
+ "ps-6": {
+  "ekran": "Aynı istasyon, aynı bantta ve aynı modda bugün ikinci kez aradı.",
+  "okunan": "Aynı istasyon, aynı bantta ve aynı modda bugün ikinci kez aradı."
+ },
+ "pc-6": {
+  "ekran": "Sayılmaz, bu bir tekrardır. Başka bantta arasa sayılırdı.",
+  "okunan": "Sayılmaz, bu bir tekrardır. Başka bantta arasa sayılırdı."
+ },
+ "ps-7": {
+  "ekran": "Gece ikide altı, dörtte dört görüşme yaptınız. Toplam on.",
+  "okunan": "Gece ikide altı, dörtte dört görüşme yaptınız. Toplam on."
+ },
+ "pc-7": {
+  "ekran": "Park tamam olmaz. Saat 3’te yeni UTC günü başladı, sayım bölündü.",
+  "okunan": "Park tamam olmaz. Saat üçte yeni yu ti si günü başladı, sayım bölündü."
  }
 }
