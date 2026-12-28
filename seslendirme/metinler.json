@@ -2062,5 +2062,61 @@
  "tanitim-v34b": {
   "ekran": "Siz en uzak nereye ulaştınız?",
   "okunan": "Siz en uzak nereye ulaştınız?"
+ },
+ "dj-1": {
+  "ekran": "Yakındayken FM de dijital de net duyulur.",
+  "okunan": "Yakındayken, ef em de, dijital de, net duyulur."
+ },
+ "dj-2": {
+  "ekran": "Uzaklaştıkça FM’de parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir.",
+  "okunan": "Uzaklaştıkça, ef emde parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir."
+ },
+ "dj-3": {
+  "ekran": "Menzilin sınırında dijital ses kesik kesik gelir. FM parazitlidir ama anlaşılır.",
+  "okunan": "Menzilin sınırında, dijital ses kesik kesik gelir. Ef em parazitlidir, ama anlaşılır."
+ },
+ "dj-4": {
+  "ekran": "Sinyal yetmeyince dijital ses tamamen kesilir. FM’de parazitin içinden bazı kelimeler seçilir.",
+  "okunan": "Sinyal yetmeyince, dijital ses tamamen kesilir. Ef emde, parazitin içinden bazı kelimeler seçilir."
+ },
+ "ds-dmr": {
+  "ekran": "DMR zamanı ikiye böler. Aynı frekansta iki ayrı konuşma birlikte gider.",
+  "okunan": "Di em ar, zamanı ikiye böler. Aynı frekansta, iki ayrı konuşma birlikte gider."
+ },
+ "ds-dstar": {
+  "ekran": "D-STAR amatör telsizciler için geliştirildi. Dördünün içinde en az yeri kaplar.",
+  "okunan": "Di star, amatör telsizciler için geliştirildi. Dördünün içinde en az yeri kaplar."
+ },
+ "ds-c4fm": {
+  "ekran": "C4FM Yaesu’nun sistemidir. Konuşanın çağrı işareti ekranda görünür.",
+  "okunan": "Si dört ef em, Yaesu’nun sistemidir. Konuşanın çağrı işareti, ekranda görünür."
+ },
+ "ds-apco": {
+  "ekran": "APCO 25 profesyonel telsizlerden gelir. Amatör telsizcilikte az kullanılır.",
+  "okunan": "Apko yirmi beş, profesyonel telsizlerden gelir. Amatör telsizcilikte az kullanılır."
+ },
+ "ds-yok": {
+  "ekran": "Dört sistem birbirini anlamaz. İki telsizde de aynı sistem olmalı.",
+  "okunan": "Dört sistem, birbirini anlamaz. İki telsizde de, aynı sistem olmalı."
+ },
+ "da-1": {
+  "ekran": "Önce DMR numaranızı alın. Çağrı işaretinizle başvurulur, ücretsizdir.",
+  "okunan": "Önce, di em ar numaranızı alın. Çağrı işaretinizle başvurulur, ücretsizdir."
+ },
+ "da-2": {
+  "ekran": "Rölenin frekansını ve renk kodunu yazın. Renk kodu, FM’deki tonun yerini tutar.",
+  "okunan": "Rölenin frekansını, ve renk kodunu yazın. Renk kodu, ef emdeki tonun yerini tutar."
+ },
+ "da-3": {
+  "ekran": "Zaman dilimini seçin: bir ya da iki. Konuşmanız o dilimde gider.",
+  "okunan": "Zaman dilimini seçin. Bir, ya da iki. Konuşmanız o dilimde gider."
+ },
+ "da-4": {
+  "ekran": "Konuşma grubunu seçin. 286 Türkiye grubudur.",
+  "okunan": "Konuşma grubunu seçin. İki yüz seksen altı, Türkiye grubudur."
+ },
+ "da-5": {
+  "ekran": "Önce dinleyin. Grup boşsa mandala basın, çağrı işaretinizi söyleyin.",
+  "okunan": "Önce dinleyin. Grup boşsa mandala basın, çağrı işaretinizi söyleyin."
  }
 }
