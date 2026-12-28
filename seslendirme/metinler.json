@@ -2568,8 +2568,8 @@
   "okunan": "Rölede ilk kez ne söylenir?"
  },
  "tanitim-n46b": {
-  "ekran": "Rölede ilk kiminle konuştunuz?",
-  "okunan": "Rölede ilk kiminle konuştunuz?"
+  "ekran": "Siz rölede en son kimle konuştunuz?",
+  "okunan": "Siz rölede en son kimle konuştunuz?"
  },
  "tanitim-n47a": {
   "ekran": "UHF röleye nasıl girilir?",
@@ -2740,8 +2740,8 @@
   "okunan": "Görüşme bitince, kyu es o için teşekkürler denir."
  },
  "tanitim-n64c": {
-  "ekran": "QTH Bartın. Yani ben Bartın’dayım.",
-  "okunan": "Kyu, ti, eyç, Bartın. Yani ben Bartındayım."
+  "ekran": "QTH Ankara. Yani ben Ankara’dayım.",
+  "okunan": "Kyu, ti, eyç, Ankara. Yani ben Ankaradayım."
  },
  "tanitim-n65c": {
   "ekran": "Biri sizi çağırdı ama anlayamadınız. QRZ dersiniz, çağrı işaretini yeniden söyler.",
@@ -2754,5 +2754,13 @@
  "tanitim-n56d": {
   "ekran": "Size de iyi günler, 73.",
   "okunan": "Size de iyi günler, yetmiş üç."
+ },
+ "tanitim-n64d": {
+  "ekran": "QTH Ankara deyince, Ankara’dayım demiş olursunuz.",
+  "okunan": "Kyu ti eyç Ankara deyince, Ankaradayım demiş olursunuz."
+ },
+ "tanitim-n46c": {
+  "ekran": "Rölede size ilk kim cevap verdi?",
+  "okunan": "Rölede size ilk kim cevap verdi?"
  }
 }
