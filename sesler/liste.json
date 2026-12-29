@@ -4392,22 +4392,22 @@
   "deneme": 3
  },
  "morsogren-7": {
-  "iz": "a0196ace",
-  "puan": 0.961,
-  "son": 0.929,
+  "iz": "e73cd8cb",
+  "puan": 1.0,
+  "son": 1.0,
   "tohum": 7,
-  "sure": 4.1,
-  "duyulan": "Pedal iki yana basılır. Bir yanı kısa, öteki yana uzun ses verir.",
+  "sure": 4.2,
+  "duyulan": "Ayambik maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
   "deneme": 1
  },
  "morsogren-8": {
-  "iz": "30f18b76",
-  "puan": 0.952,
+  "iz": "34c3d403",
+  "puan": 0.972,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.5,
-  "duyulan": "Pedal için Keyer gerekir. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
-  "deneme": 3
+  "sure": 5.2,
+  "duyulan": "Ayambik Maniple için Keyer gerekir. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
+  "deneme": 1
  },
  "n1mm-01": {
   "iz": "4eafead7",
