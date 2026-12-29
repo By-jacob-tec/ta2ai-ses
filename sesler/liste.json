@@ -4842,22 +4842,22 @@
   "deneme": 1
  },
  "programla-2": {
-  "iz": "fb0836f5",
-  "puan": 1.0,
-  "son": 1.0,
-  "tohum": 7,
-  "sure": 4.0,
-  "duyulan": "Röle için 3 bilgi gerekir, çıkış frekansı, kaydırma ve ton.",
-  "deneme": 1
+  "iz": "1181bca9",
+  "puan": 0.989,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 4.2,
+  "duyulan": "Röle için 3 bilgi gerekir, çıkış frekansı, Offset ve Ton.",
+  "deneme": 2
  },
  "programla-3": {
-  "iz": "22abe3b6",
-  "puan": 1.0,
+  "iz": "c09a9b9d",
+  "puan": 0.992,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 4.4,
-  "duyulan": "Rölesiz konuşma için yalnızca frekans yeter, kaydırma ve ton kapalı kalır.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 4.7,
+  "duyulan": "Rölesiz konuşma için yalnızca frekans yeter. Offset ve ton kapalı kalır.",
+  "deneme": 2
  },
  "programla-4": {
   "iz": "03f600ee",
@@ -4878,13 +4878,13 @@
   "deneme": 1
  },
  "programla-6": {
-  "iz": "b2c80afc",
-  "puan": 0.983,
+  "iz": "432dec7d",
+  "puan": 0.964,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 4.7,
-  "duyulan": "Satırları doldurun, frekens, ad, kaydırma ve ton. Her satır bir hafızadır.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 4.4,
+  "duyulan": "Satırları doldurun. Frekens, Ad, Osset ve Ton. Her satır bir hafızadır.",
+  "deneme": 2
  },
  "programla-7": {
   "iz": "8796c25b",
@@ -5355,12 +5355,12 @@
   "deneme": 3
  },
  "rgir-2": {
-  "iz": "f71401bc",
-  "puan": 0.959,
+  "iz": "1d5052d1",
+  "puan": 0.95,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.3,
-  "duyulan": "Kaydırmayı eksi 600 kHz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
+  "sure": 5.1,
+  "duyulan": "Offset'i eksi 600 kHz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
   "deneme": 3
  },
  "rgir-3": {
@@ -5391,12 +5391,12 @@
   "deneme": 1
  },
  "rgir-6": {
-  "iz": "96c70720",
-  "puan": 0.936,
+  "iz": "7bb95a6a",
+  "puan": 0.93,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 8.5,
-  "duyulan": "UHF Röle'de kaydırma eksi 7,6 MHz'dir. 439-400'ü dinler, 431-800'den konuşursunuz.",
+  "tohum": 21,
+  "sure": 7.6,
+  "duyulan": "Uhaferol'e de offset eksi 7,6 MHz'dir. 439-400'ü dinler, 431-800'den konuşursunuz.",
   "deneme": 3
  },
  "roleler-01": {
@@ -5643,12 +5643,12 @@
   "deneme": 1
  },
  "soz-kay": {
-  "iz": "e8e777f3",
-  "puan": 1.0,
+  "iz": "4e624ed8",
+  "puan": 0.971,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.0,
-  "duyulan": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır.",
+  "sure": 3.6,
+  "duyulan": "Offset, Röle ile konuşurken başka frekanstan yayın yapmaktır.",
   "deneme": 1
  },
  "soz-kaz": {
