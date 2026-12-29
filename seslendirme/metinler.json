@@ -3653,11 +3653,11 @@
  },
  "morsogren-8": {
   "ekran": "Paddle bir keyer ister. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
-  "okunan": "Pedıl bir kiyır ister. Kiyır, seslerin boyunu ve arasını kendisi ayarlar."
+  "okunan": "Pedıl için kiyer gerekir. Kiyer, seslerin boyunu ve arasını kendisi ayarlar."
  },
  "morskisa-1": {
   "ekran": "TA2AI çağırıyor. CQ herkese çağrı, DE burası, K buyurun demektir.",
-  "okunan": "Tango Alfa İki Alfa İndia çağırıyor. Si kyu herkese çağrı, de e burası, ke buyurun demektir."
+  "okunan": "Tango Alfa İki Alfa İndia çağırıyor. Si kyu, herkese çağrı. Dee, burası. Ke, buyurun demektir."
  },
  "morskisa-2": {
   "ekran": "TA2SA cevap verir. Önce sizin işaretinizi, sonra kendi işaretini yollar.",
