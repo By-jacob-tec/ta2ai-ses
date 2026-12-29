@@ -594,12 +594,12 @@
   "deneme": 1
  },
  "bant-k3": {
-  "iz": "0a925cf2",
+  "iz": "45a09cc8",
   "puan": 0.932,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 6.9,
-  "duyulan": "PSK Reporter. Sinyalinizi kimin duyduğunu haritada gösterir. FT8 ile bir kez çağırın, sonra haritaya bakın.",
+  "tohum": 7,
+  "sure": 7.3,
+  "duyulan": "PSK Reporter, sinyalinizi kimin duyduğunu haritada gösterir. FT8 ile bir kez çağırın, sonra haritaya bakın.",
   "deneme": 3
  },
  "bant-k4": {
@@ -2133,12 +2133,12 @@
   "deneme": 1
  },
  "ftsekiz-01": {
-  "iz": "4aaafb88",
-  "puan": 0.983,
+  "iz": "2fb52945",
+  "puan": 0.989,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.0,
-  "duyulan": "F'de 8'de konuşmazsınız, bilgisayarlar kısa mesaj yollar, kulağınızın duymadığı sinyali bile çözer.",
+  "sure": 6.1,
+  "duyulan": "FT8'de konuşmazsınız, bilgisayarlar kısa mesaj yollar, kulağınızın duymadığı sinyali bile çözer.",
   "deneme": 1
  },
  "ftsekiz-02": {
@@ -2239,6 +2239,51 @@
   "sure": 6.6,
   "duyulan": "Arar 73 gelince görüşme biter. Program sorar, kaydedin. Dosyayı sonra log defterinize alın.",
   "deneme": 2
+ },
+ "ftsekiz-13": {
+  "iz": "51305f6e",
+  "puan": 0.947,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.5,
+  "duyulan": "FT4, FT8'in hızlı kardeşidir. Sıra 7,5 saniyedir. Konteste zaman kazandırır ama biraz daha güçlü sinyal ister.",
+  "deneme": 3
+ },
+ "ftsekiz-14": {
+  "iz": "771d4c48",
+  "puan": 0.956,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.9,
+  "duyulan": "Ert itibari iki nota ile yazı yollaş, saat ayarı istemez, yazdığınız harf harf karşı ekrana düşer.",
+  "deneme": 3
+ },
+ "ftsekiz-15": {
+  "iz": "385e2cf2",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "RTTY en çok kontestlerde duyulur. Mesajlar önceden tuşlara yazılır, tek tuşla gider.",
+  "deneme": 1
+ },
+ "ftsekiz-16": {
+  "iz": "098de548",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "MSK 144 göktaşı izini kullanır. Sinyal saniyenin altında gelip geçer, bilgisayar mesajı o anda yakalar.",
+  "deneme": 1
+ },
+ "ftsekiz-17": {
+  "iz": "49c278d7",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "MSK 144 sabır ister. 15 saniye yollar, 15 saniye dinlersiniz. Bir görüşme 20 dakika sürebilir.",
+  "deneme": 1
  },
  "gorusme-01": {
   "iz": "58ebcd44",
