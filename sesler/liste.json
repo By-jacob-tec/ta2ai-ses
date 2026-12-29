@@ -26,6 +26,42 @@
   "duyulan": "Yabancı istasyonla uluslararası alfabe kullanılır. Türkçe görüşmede milli alfabete kullanılır. Bursa, Denizli, Pazar, Trabzon.",
   "deneme": 1
  },
+ "anten-u1": {
+  "iz": "fcfd4fcf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "Dikey, anten her yöne yayın yapar. Dalgayı yatık gönderir, bu yüzden uzağa iyidir. Altına yere serilen teller ister.",
+  "deneme": 1
+ },
+ "anten-u2": {
+  "iz": "9747a6c1",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "Uçtan beslemeli ten, yarım dalga boyundadır. Kablo ortasından değil, ucundan bağlanır. Arada küçük bir transformatör vardır.",
+  "deneme": 1
+ },
+ "anten-u3": {
+  "iz": "628c734d",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Diporun iki kolu eştir, kablo ise eş değildir. Balon ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
+  "deneme": 1
+ },
+ "anten-u4": {
+  "iz": "d71ab83a",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Anten uydurucu, vericiye 50 ohm gösterir. Anteni cüzeltmez, kablodaki kayıp yerinde kalır.",
+  "deneme": 1
+ },
  "antenler-01": {
   "iz": "11be2eac",
   "puan": 1.0,
@@ -538,6 +574,42 @@
   "sure": 5.2,
   "duyulan": "Cevap gelirken yol tersine döner. Crossbound ve Hafe'den duyduğunu size o Hafe'den gönderir.",
   "deneme": 3
+ },
+ "bant-k1": {
+  "iz": "c2a0e9b1",
+  "puan": 0.927,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "DX Cluster. Duyulan istasyonların canlı listesidir. Çağrı işareti, frekans ve saat yazar.",
+  "deneme": 3
+ },
+ "bant-k2": {
+  "iz": "8144fada",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Bir istasyonu duyunca siz de yazabilirsiniz. Kendinizi yazmayın, hoş karşılanmaz.",
+  "deneme": 1
+ },
+ "bant-k3": {
+  "iz": "0a925cf2",
+  "puan": 0.932,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.9,
+  "duyulan": "PSK Reporter. Sinyalinizi kimin duyduğunu haritada gösterir. FT8 ile bir kez çağırın, sonra haritaya bakın.",
+  "deneme": 3
+ },
+ "bant-k4": {
+  "iz": "c54acb59",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Bisper ile görüşme yapılmaz. Birkaç batla iki dakika yayın yaparsınız. Dünya sizi nerede duyduğunu yazar.",
+  "deneme": 1
  },
  "bdur-0i": {
   "iz": "876829ee",
@@ -2060,6 +2132,114 @@
   "duyulan": "6 metre sihirli bant. Çoğu zaman yalnızca yakın çevre duyulur. Yazın birden açılır kısa süreliğine Avrupa geliş.",
   "deneme": 1
  },
+ "ftsekiz-01": {
+  "iz": "4aaafb88",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "F'de 8'de konuşmazsınız, bilgisayarlar kısa mesaj yollar, kulağınızın duymadığı sinyali bile çözer.",
+  "deneme": 1
+ },
+ "ftsekiz-02": {
+  "iz": "d7d36ca3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Sıra 15 saniyede bir değişir. 15 saniye siz yollarsınız, 15 saniye karşı taraf.",
+  "deneme": 1
+ },
+ "ftsekiz-03": {
+  "iz": "263ab2fe",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Bilgisayarın saati en çok bir saniye şaşabilir. Şaşarsa ekran boş kalır.",
+  "deneme": 1
+ },
+ "ftsekiz-04": {
+  "iz": "95069793",
+  "puan": 0.95,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Yayın türü her banta USB'dir, 40 metrede bile.",
+  "deneme": 3
+ },
+ "ftsekiz-05": {
+  "iz": "1cf784aa",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Yeni cihazlarda tek bir USB kablosu yeter. Hem sesi hem komutları taşır.",
+  "deneme": 1
+ },
+ "ftsekiz-06": {
+  "iz": "af4dedaf",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Eski tihazlarda araya ses arabirimi girer, bilgisayarın sesini mikrofon girişine uydurur.",
+  "deneme": 1
+ },
+ "ftsekiz-07": {
+  "iz": "b4541e64",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "Sesi yavaş yavaş açın. Alece göstergesi kıpırdamaya başlayınca biraz kısın yoksa yayın kirlenir.",
+  "deneme": 1
+ },
+ "ftsekiz-08": {
+  "iz": "85a593c6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Bilgisayarın bildirim seslerini kapatın, yoksa onlar da yayına çıkar.",
+  "deneme": 1
+ },
+ "ftsekiz-09": {
+  "iz": "2773599b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "Önce birkaç dakika yalnızca dinleyin kim nereden geliyor bakın.",
+  "deneme": 1
+ },
+ "ftsekiz-10": {
+  "iz": "9ca7e1e6",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Çelalede boş bir yer seçin. Kendi yerinizde kalın, karşınızdakinin üstüne gitmeniz gerekmez.",
+  "deneme": 1
+ },
+ "ftsekiz-11": {
+  "iz": "f86fac0d",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Gücü düşüp tutun. 20 ya da 30 saat çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır.",
+  "deneme": 1
+ },
+ "ftsekiz-12": {
+  "iz": "a27fd860",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.6,
+  "duyulan": "Arar 73 gelince görüşme biter. Program sorar, kaydedin. Dosyayı sonra log defterinize alın.",
+  "deneme": 2
+ },
  "gorusme-01": {
   "iz": "58ebcd44",
   "puan": 0.955,
@@ -2762,6 +2942,141 @@
   "duyulan": "Contest bitince log dosyanızı Contest'in sitesine yükleyin. 5 görüşme yapmış olsanız bile gönderin.",
   "deneme": 1
  },
+ "ici-a1": {
+  "iz": "463fcadd",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Antene binlerce istasyon aynı anda gelir. Alıcının işi işlerinden birini seçmektir.",
+  "deneme": 1
+ },
+ "ici-a2": {
+  "iz": "71fddf60",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Osiratör, belli bir frekansla titreşim üretir. Frekans düğmesini çevirince onu değiştirirsiniz.",
+  "deneme": 1
+ },
+ "ici-a3": {
+  "iz": "38b1bdf4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Mikser iki frekansı karıştırır. Farkları her zaman aynı olan ara frekans çıkar.",
+  "deneme": 1
+ },
+ "ici-a4": {
+  "iz": "827503cc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Filtre, ara frekansı geçirir, komşu istasyonları keser. Seçicilik budur.",
+  "deneme": 1
+ },
+ "ici-a5": {
+  "iz": "bf027053",
+  "puan": 0.961,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Demodülatör sinyalin içindeki sesi ayırır. Üpselteş de onu hoparlöre verir.",
+  "deneme": 1
+ },
+ "ici-m1": {
+  "iz": "07eae4be",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Taşıyıcı tek başına ses taşımayan düz bir dalgadır. Sesi ona bindirmeye modülasyon denir.",
+  "deneme": 1
+ },
+ "ici-m2": {
+  "iz": "01218d2e",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "IM'de dalganın boyu sesle büyür ve küçülür. Frekans aynı kalır. Uçak telsizi böyle çalışır.",
+  "deneme": 1
+ },
+ "ici-m3": {
+  "iz": "19ea1941",
+  "puan": 0.979,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "FM'de dalganın boyu aynı kalır, frekansı sesle değişir. Parazit dalganın boyunu bozar, bu yüzden FM temiz duyulur.",
+  "deneme": 1
+ },
+ "ici-m4": {
+  "iz": "d1759a6a",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "SS bir de taşıyıcı ve bir yan bant atılır. Bütün güç sese kalır, dar yerden uzağa gidilir.",
+  "deneme": 1
+ },
+ "ici-m5": {
+  "iz": "9a0a1909",
+  "puan": 0.978,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Morsta taşıyıcı açılır ve kapanır. Ender yeri o kaplar.",
+  "deneme": 1
+ },
+ "ici-v1": {
+  "iz": "0d9bea4e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Mikrofon sesi zayıf bir elektrik sinyaline çevirir.",
+  "deneme": 1
+ },
+ "ici-v2": {
+  "iz": "d594d016",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Modülatör sesinizi taşıyıcı dalgaya bindirir.",
+  "deneme": 1
+ },
+ "ici-v3": {
+  "iz": "6385b04b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Mikser, sinyali konuşacağınız frekansa taşır.",
+  "deneme": 1
+ },
+ "ici-v4": {
+  "iz": "ccd74ac1",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.6,
+  "duyulan": "Güç katı, sinyali watt düzeyine çıkarış, en çok ısınan yer burasıdır.",
+  "deneme": 3
+ },
+ "ici-v5": {
+  "iz": "59c66689",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Çıkış filtresi harmonik yeri keser, antene yalnızca istenen frekans gider.",
+  "deneme": 1
+ },
  "id-0": {
   "iz": "d5c714fe",
   "puan": 0.952,
@@ -3311,6 +3626,42 @@
   "duyulan": "Fırtına gelmeden anten kablosunu telsizden sökün. Yıldırım yakındayken kabloya dokunmayın.",
   "deneme": 1
  },
+ "kurulum-e1": {
+  "iz": "a79e795c",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Güç kaynağının içi, fişi çekilse bile bir süre leklik tutar, kapağını açmayın.",
+  "deneme": 1
+ },
+ "kurulum-e2": {
+  "iz": "e9df6945",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "3'ün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusunu asla bağlamayın.",
+  "deneme": 1
+ },
+ "kurulum-e3": {
+  "iz": "582c1728",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.6,
+  "duyulan": "Yayındaki antene dokunmak yakar. Güç ve frekans arttıkça antenden daha uzakta durun.",
+  "deneme": 3
+ },
+ "kurulum-e4": {
+  "iz": "54f86d89",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Direğe çıkarken emniyet kemeri takın, yanınızda biri olsun. Yayının kapalı olduğundan emin olun.",
+  "deneme": 1
+ },
  "kurulum-g1": {
   "iz": "eb35b243",
   "puan": 0.929,
@@ -3372,6 +3723,51 @@
   "tohum": 7,
   "sure": 4.9,
   "duyulan": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir.",
+  "deneme": 1
+ },
+ "log-1": {
+  "iz": "3b56489b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Log görüşme defteridir. Kiminle, ne zaman, hangi frekansta konuştuğunuzu yazarsınız.",
+  "deneme": 1
+ },
+ "log-2": {
+  "iz": "e610bd36",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Saat yötisi yazılır. Türkiye saatinden 3 saat geridir.",
+  "deneme": 1
+ },
+ "log-3": {
+  "iz": "98d87d42",
+  "puan": 0.986,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Programlar kaydı adif dosyası olarak verir. Bütün log programları bu dosyaya okur.",
+  "deneme": 1
+ },
+ "log-4": {
+  "iz": "0b110d63",
+  "puan": 0.861,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.9,
+  "duyulan": "Aynı dosyayı LOTW-IQS-LVQRZT'e yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır.",
+  "deneme": 3
+ },
+ "log-5": {
+  "iz": "dbdb478f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Bilgisayar bozulursa defter de gider. Dosyanın bir kopyasını başka yerde saklayın.",
   "deneme": 1
  },
  "modlar-01": {
@@ -4830,6 +5226,42 @@
   "tohum": 7,
   "sure": 6.2,
   "duyulan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
+  "deneme": 1
+ },
+ "swr-p1": {
+  "iz": "64a6d834",
+  "puan": 0.945,
+  "son": 0.571,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "Harmonik yayın frekansının katlarında çıkan istenmeyen sinyaldir. 7 MHz'in ikincisi 14, üçüncüsü 21 MHz'dir.",
+  "deneme": 3
+ },
+ "swr-p2": {
+  "iz": "4ba7425d",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Altak getiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser, verici ile anten arasına takılır.",
+  "deneme": 1
+ },
+ "swr-p3": {
+  "iz": "3fe32817",
+  "puan": 0.975,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Ferrit halka, kablonun dışından akan yüksek fekanslı keser, kabloyu halkadan birkaç tuz geçirin.",
+  "deneme": 1
+ },
+ "swr-p4": {
+  "iz": "b139e1fb",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Konuşunuz şikayet ederse önce gücü düşürüp deneyin. Bazen sorun yayında değil, onun cihazının içindedir.",
   "deneme": 1
  },
  "tanis-01": {
