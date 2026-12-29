@@ -4383,13 +4383,13 @@
   "deneme": 1
  },
  "morsogren-6": {
-  "iz": "4a4183dc",
-  "puan": 0.992,
+  "iz": "8238376a",
+  "puan": 0.955,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.2,
-  "duyulan": "Düz manipüle de kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 5.4,
+  "duyulan": "Straight Maniple de kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
+  "deneme": 3
  },
  "morsogren-7": {
   "iz": "a0196ace",
@@ -4401,12 +4401,12 @@
   "deneme": 1
  },
  "morsogren-8": {
-  "iz": "d900ae06",
-  "puan": 0.968,
+  "iz": "30f18b76",
+  "puan": 0.952,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 4.7,
-  "duyulan": "Kadıl için kiyer gerekir. Kiyer, seslerin boyunu ve arasını kendisi ayarlar.",
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Pedal için Keyer gerekir. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
   "deneme": 3
  },
  "n1mm-01": {
