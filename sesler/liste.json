@@ -4293,12 +4293,12 @@
   "deneme": 1
  },
  "morskisa-1": {
-  "iz": "8f29e6c9",
-  "puan": 0.895,
+  "iz": "70c1db77",
+  "puan": 0.922,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.4,
-  "duyulan": "Ango alfa iki alfa indiya çağırıyor. CQ herkese çağırı ve ebulası K buyurun demektir.",
+  "tohum": 42,
+  "sure": 5.5,
+  "duyulan": "Tango alfa iki alfa india çağırıyor. CQ herkese çağırı. D burası. K buyurun demektir.",
   "deneme": 3
  },
  "morskisa-2": {
@@ -4401,12 +4401,12 @@
   "deneme": 1
  },
  "morsogren-8": {
-  "iz": "4ecc7025",
-  "puan": 0.939,
+  "iz": "d900ae06",
+  "puan": 0.968,
   "son": 1.0,
   "tohum": 42,
-  "sure": 4.8,
-  "duyulan": "Pedo bir kir ister. Kir, seslerin boyunu ve arasını kendisi ayarlar.",
+  "sure": 4.7,
+  "duyulan": "Kadıl için kiyer gerekir. Kiyer, seslerin boyunu ve arasını kendisi ayarlar.",
   "deneme": 3
  },
  "n1mm-01": {
