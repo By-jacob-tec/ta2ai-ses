@@ -1638,39 +1638,39 @@
   "deneme": 1
  },
  "dj-1": {
-  "iz": "0c25c32f",
-  "puan": 0.971,
+  "iz": "d054402e",
+  "puan": 0.951,
   "son": 1.0,
   "tohum": 7,
-  "sure": 3.6,
-  "duyulan": "Yakındayken FM'de dijitalde net duyulur.",
-  "deneme": 1
+  "sure": 4.0,
+  "duyulan": "FM Analog'dur, DMR Dijital, yakındayken ikisi de net duyulur.",
+  "deneme": 3
  },
  "dj-2": {
-  "iz": "93ed23b6",
-  "puan": 0.985,
+  "iz": "efd676c5",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.9,
-  "duyulan": "Uzaklaştıkça FM'de parazit artar, sesi anlamak zorlaşır. Dijital ses hala nettir.",
+  "sure": 6.2,
+  "duyulan": "Uzaklaştıkça analog seste parazit artar, sesi anlamak zorlaşır. Dijital ses hala nettir.",
   "deneme": 1
  },
  "dj-3": {
-  "iz": "14ede70e",
-  "puan": 0.986,
+  "iz": "12da287b",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.8,
-  "duyulan": "Menzilin sınırında dijital ses kesik kesik gelir. FM parazitlidir ama anlaşılır.",
+  "sure": 5.6,
+  "duyulan": "Menzilin sınırında dijital ses kesik kesik gelir. Analog ses parazitlidir ama anlaşılır.",
   "deneme": 1
  },
  "dj-4": {
-  "iz": "670bce62",
-  "puan": 0.988,
+  "iz": "a194436c",
+  "puan": 0.989,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.9,
-  "duyulan": "Sinyal yetmeyince dijital ses tamamen kesilir. FM'de parazitin içinden bazı kelimeler seçilir.",
+  "sure": 6.7,
+  "duyulan": "Sinyal yetmeyince dijital ses tamamen kesilir. Analog sesle parazitin içinden bazı kelimeler seçilir.",
   "deneme": 1
  },
  "ds-apco": {
@@ -1716,6 +1716,51 @@
   "tohum": 7,
   "sure": 4.7,
   "duyulan": "Dört sistem birbirini anlamaz. İki telsizde de aynı sistem olmalı.",
+  "deneme": 1
+ },
+ "echolink-1": {
+  "iz": "0ea77469",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Eko link ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir jöleye bağlanıp oradan yayına çıkarsınız.",
+  "deneme": 1
+ },
+ "echolink-2": {
+  "iz": "6cc1dfa3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Eko link önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır.",
+  "deneme": 1
+ },
+ "echolink-3": {
+  "iz": "9ac55f3b",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Listeden bir role ya da konferans seçin ve bağlanın, önce dinleyin, bosta çağrı işaretinizi söyleyin.",
+  "deneme": 1
+ },
+ "echolink-4": {
+  "iz": "36c858c5",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Konuşma düğmesine basınca bir saniye bekleyin. Uzaktaki röle geç açılış, ilk söz kesilmesin.",
+  "deneme": 1
+ },
+ "echolink-5": {
+  "iz": "f0010357",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Karşı uçta gerçek bir röle yayın yapar. Kurallar havadaki gibidir, çağrı işaretinizi söyleyin.",
   "deneme": 1
  },
  "ek-am": {
@@ -3077,6 +3122,60 @@
   "duyulan": "Contest bitince log dosyanızı Contest'in sitesine yükleyin. 5 görüşme yapmış olsanız bile gönderin.",
   "deneme": 1
  },
+ "hotspot-1": {
+  "iz": "54de92a8",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Hotspot evinizde duran küçük bir roledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "deneme": 2
+ },
+ "hotspot-2": {
+  "iz": "53b5bc05",
+  "puan": 0.994,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.2,
+  "duyulan": "Haspat'ın yayını çok zayıftır. Evin içine yeter. Uzağa giden yol internettir. İnternet kesilirse susar.",
+  "deneme": 2
+ },
+ "hotspot-3": {
+  "iz": "95ea60e4",
+  "puan": 0.917,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.8,
+  "duyulan": "Önce de MR numaranızı alın, sonra Brand Meister sitesinde hotspot için bir şifre belirleyin.",
+  "deneme": 3
+ },
+ "hotspot-4": {
+  "iz": "581ca29a",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Hotspot ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın yan yana duruyorlar.",
+  "deneme": 1
+ },
+ "hotspot-5": {
+  "iz": "d6e98750",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "İlk deneme için perut numarasına konuşun. Mandal'ı bırakınca sesinizi size geri okur.",
+  "deneme": 1
+ },
+ "hotspot-6": {
+  "iz": "28d614cb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 7.2,
+  "duyulan": "Sonra bir konuşma grubu seçin. Türkiye Genel Çağrı Grubu 286'dır. Önce dinleyin, boşsa çağırın.",
+  "deneme": 2
+ },
  "ici-a1": {
   "iz": "463fcadd",
   "puan": 0.986,
@@ -3951,31 +4050,31 @@
   "deneme": 1
  },
  "kurulum-l3": {
-  "iz": "3a63f4f0",
-  "puan": 0.985,
-  "son": 1.0,
+  "iz": "ed79d4e3",
+  "puan": 0.986,
+  "son": 0.929,
   "tohum": 7,
-  "sure": 5.1,
-  "duyulan": "Ortadaki iletkini açın, fişi çevirerek takın. İletken iğnenin ucundan görünmeli.",
+  "sure": 4.8,
+  "duyulan": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken fişin orta ucundan görülmeli.",
   "deneme": 1
  },
  "kurulum-l4": {
-  "iz": "2a9013d9",
-  "puan": 0.984,
+  "iz": "fe437a16",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 4.7,
-  "duyulan": "Dört delikten örgüyü uçtan iğneyi vehimleyin. Havya güçlü, ucu geniş olsun.",
+  "sure": 5.2,
+  "duyulan": "Dört delikten örgüyü uçtan da ortadaki iletkeni lehimleyin. Havya güçlü, ucu geniş olsun.",
   "deneme": 1
  },
  "kurulum-l5": {
-  "iz": "febf5576",
-  "puan": 0.959,
+  "iz": "97f2b12c",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.4,
-  "duyulan": "Multimetre ile ölçün. İğne ile gövde birbirine değmemeli. Kablamın iki ucundaki iğneler ise birbirine bağlı olmalı.",
-  "deneme": 2
+  "sure": 7.9,
+  "duyulan": "Multimetrenin problarını fişin orta ucuna ve gövdesine değdirin, bağlantı olmamalı. Sonra iki fişin orta uçlarını ölçün, bağlı olmalı.",
+  "deneme": 1
  },
  "log-1": {
   "iz": "3b56489b",
