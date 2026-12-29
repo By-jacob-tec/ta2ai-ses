@@ -1584,8 +1584,8 @@
   "okunan": "O em, erkek operatör demektir. Onun da yaşı sorulmaz."
  },
  "kim-03": {
-  "ekran": "XYL, bir telsizcinin eşidir.",
-  "okunan": "İks vay el, bir telsizcinin eşidir."
+  "ekran": "XYL, bir amatör telsizcinin eşidir.",
+  "okunan": "İks vay el, bir amatör telsizcinin eşidir."
  },
  "kim-04": {
   "ekran": "OT, uzun yılların telsizcisidir.",
@@ -3458,5 +3458,125 @@
  "n1mm-11": {
   "ekran": "ADIF dosyasını da alın. Görüşmeler asıl defterinize, oradan LoTW’ye gider.",
   "okunan": "Adif dosyasını da alın. Görüşmeler asıl defterinize, oradan el o ti dabılyuya gider."
+ },
+ "ici-k1": {
+  "ekran": "Yayın kodu üç işarettir. İlki yayının türünü, ikincisi sinyalin biçimini, üçüncüsü ne taşıdığını söyler.",
+  "okunan": "Yayın kodu üç işarettir. İlki yayının türünü, ikincisi sinyalin biçimini, üçüncüsü ne taşıdığını söyler."
+ },
+ "ici-k2": {
+  "ekran": "A1A morstur. İlk A çift yan bant, 1 açıp kapama, son A kulakla dinlenen telgraf demektir.",
+  "okunan": "A bir a morstur. İlk a çift yan bant, bir açıp kapama, son a kulakla dinlenen telgraf demektir."
+ },
+ "ici-k3": {
+  "ekran": "J3E, SSB konuşmadır. J tek yan bant, 3 analog ses, E telefon demektir.",
+  "okunan": "Je üç e, es es bi konuşmadır. Je tek yan bant, üç analog ses, e telefon demektir."
+ },
+ "ici-k4": {
+  "ekran": "F3E, FM konuşmadır. A3E ise AM konuşmadır. Yalnızca ilk harf değişir.",
+  "okunan": "Fe üç e, ef em konuşmadır. A üç e ise a em konuşmadır. Yalnızca ilk harf değişir."
+ },
+ "ici-y1": {
+  "ekran": "A sınıfı yükselteç hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider.",
+  "okunan": "A sınıfı yükselteç hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider."
+ },
+ "ici-y2": {
+  "ekran": "B sınıfında iki transistör sırayla çalışır. Biri dalganın üstünü, öteki altını yükseltir. Daha az ısınır.",
+  "okunan": "B sınıfında iki transistör sırayla çalışır. Biri dalganın üstünü, öteki altını yükseltir. Daha az ısınır."
+ },
+ "ici-y3": {
+  "ekran": "AB sınıfı ikisinin arasıdır. SSB vericilerinde kullanılır, çünkü sesi bozmaz.",
+  "okunan": "A be sınıfı ikisinin arasıdır. Es es bi vericilerinde kullanılır, çünkü sesi bozmaz."
+ },
+ "ici-y4": {
+  "ekran": "C sınıfı dalganın yalnızca tepesinde çalışır. En az o ısınır, ama en çok harmoniği o üretir. FM ve morsta kullanılır.",
+  "okunan": "Ce sınıfı dalganın yalnızca tepesinde çalışır. En az o ısınır, ama en çok harmoniği o üretir. Ef em ve morsta kullanılır."
+ },
+ "elektronik-16": {
+  "ekran": "Pilin akımı hep aynı yöne gider, buna doğru akım denir. Prizin akımı saniyede 50 kez gidip gelir, buna alternatif akım denir.",
+  "okunan": "Pilin akımı hep aynı yöne gider, buna doğru akım denir. Prizin akımı saniyede elli kez gidip gelir, buna alternatif akım denir."
+ },
+ "elektronik-17": {
+  "ekran": "Prizdeki 230 volt, etkin değerdir. Tepe değeri bunun 1,41 katıdır, yaklaşık 325 volt.",
+  "okunan": "Prizdeki iki yüz otuz volt, etkin değerdir. Tepe değeri bunun bir virgül kırk bir katıdır, yaklaşık üç yüz yirmi beş volt."
+ },
+ "elektronik-18": {
+  "ekran": "Transformatörde gerilim, sarım sayısıyla birlikte değişir. Sarım beşte bire inerse gerilim de beşte bire iner.",
+  "okunan": "Transformatörde gerilim, sarım sayısıyla birlikte değişir. Sarım beşte bire inerse gerilim de beşte bire iner."
+ },
+ "elektronik-19": {
+  "ekran": "Zener diyot gerilimi sabit tutar. Gelen gerilim yükselse de çıkış aynı kalır.",
+  "okunan": "Zener diyot gerilimi sabit tutar. Gelen gerilim yükselse de çıkış aynı kalır."
+ },
+ "elektronik-20": {
+  "ekran": "dBm, gücü 1 miliwatta göre anlatır. 1 watt 30 dBm, 100 watt 50 dBm eder.",
+  "okunan": "De be em, gücü bir milivata göre anlatır. Bir vat otuz de be em, yüz vat elli de be em eder."
+ },
+ "programla-1": {
+  "ekran": "Hafıza, sık kullandığınız frekansların listesidir. Bir kez yazarsınız, sonra düğmeyi çevirince gelir.",
+  "okunan": "Hafıza, sık kullandığınız frekansların listesidir. Bir kez yazarsınız, sonra düğmeyi çevirince gelir."
+ },
+ "programla-2": {
+  "ekran": "Röle için üç bilgi gerekir: çıkış frekansı, kaydırma ve ton.",
+  "okunan": "Röle için üç bilgi gerekir: çıkış frekansı, kaydırma ve ton."
+ },
+ "programla-3": {
+  "ekran": "Rölesiz konuşma için yalnızca frekans yeter. Kaydırma ve ton kapalı kalır.",
+  "okunan": "Rölesiz konuşma için yalnızca frekans yeter. Kaydırma ve ton kapalı kalır."
+ },
+ "programla-4": {
+  "ekran": "CHIRP programı, birçok markanın cihazını bilgisayardan programlar. Uygun kablo gerekir.",
+  "okunan": "Çörp programı, birçok markanın cihazını bilgisayardan programlar. Uygun kablo gerekir."
+ },
+ "programla-5": {
+  "ekran": "Önce cihazın içindekini bilgisayara alın ve saklayın. Bir şey bozulursa bu dosyayla geri dönersiniz.",
+  "okunan": "Önce cihazın içindekini bilgisayara alın ve saklayın. Bir şey bozulursa bu dosyayla geri dönersiniz."
+ },
+ "programla-6": {
+  "ekran": "Satırları doldurun: frekans, ad, kaydırma ve ton. Her satır bir hafızadır.",
+  "okunan": "Satırları doldurun: frekans, ad, kaydırma ve ton. Her satır bir hafızadır."
+ },
+ "programla-7": {
+  "ekran": "Bitince cihaza geri yollayın. Yazma sürerken kabloyu çekmeyin, cihazı kapatmayın.",
+  "okunan": "Bitince cihaza geri yollayın. Yazma sürerken kabloyu çekmeyin, cihazı kapatmayın."
+ },
+ "kurulum-l1": {
+  "ekran": "Önce halkayı kabloya geçirin, en çok unutulan iş budur. Sonra dış kılıfı soyun.",
+  "okunan": "Önce halkayı kabloya geçirin, en çok unutulan iş budur. Sonra dış kılıfı soyun."
+ },
+ "kurulum-l2": {
+  "ekran": "Örgüyü ince bir kat kalaylayın. Düz dursun, tel tel kalmasın.",
+  "okunan": "Örgüyü ince bir kat kalaylayın. Düz dursun, tel tel kalmasın."
+ },
+ "kurulum-l3": {
+  "ekran": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, iğnenin ucundan görünmeli.",
+  "okunan": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, iğnenin ucundan görünmeli."
+ },
+ "kurulum-l4": {
+  "ekran": "Dört delikten örgüyü, uçtan iğneyi lehimleyin. Havya güçlü, ucu geniş olsun.",
+  "okunan": "Dört delikten örgüyü, uçtan iğneyi lehimleyin. Havya güçlü, ucu geniş olsun."
+ },
+ "kurulum-l5": {
+  "ekran": "Multimetreyle ölçün. İğne ile gövde birbirine değmemeli. Kablonun iki ucundaki iğneler ise birbirine bağlı olmalı.",
+  "okunan": "Multimetreyle ölçün. İğne ile gövde birbirine değmemeli. Kablonun iki ucundaki iğneler ise birbirine bağlı olmalı."
+ },
+ "dijital-h1": {
+  "ekran": "Hotspot, evinizdeki küçücük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "okunan": "Hatspat, evinizdeki küçücük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar."
+ },
+ "dijital-h2": {
+  "ekran": "Önce DMR numaranızı alın. Sonra BrandMeister sitesinde hotspot için bir şifre belirleyin.",
+  "okunan": "Önce di em ar numaranızı alın. Sonra bırend mayster sitesinde hatspat için bir şifre belirleyin."
+ },
+ "dijital-h3": {
+  "ekran": "Hotspot ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın, yan yana duruyorlar.",
+  "okunan": "Hatspat ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın, yan yana duruyorlar."
+ },
+ "dijital-h4": {
+  "ekran": "EchoLink ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir röleye bağlanıp oradan yayına çıkarsınız.",
+  "okunan": "Eko link ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir röleye bağlanıp oradan yayına çıkarsınız."
+ },
+ "dijital-h5": {
+  "ekran": "EchoLink önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır.",
+  "okunan": "Eko link önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır."
  }
 }
