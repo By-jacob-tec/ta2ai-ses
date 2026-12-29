@@ -4392,22 +4392,22 @@
   "deneme": 1
  },
  "morsogren-7": {
-  "iz": "2fd5695d",
-  "puan": 0.949,
+  "iz": "ab734e8b",
+  "puan": 0.979,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.1,
-  "duyulan": "Yan Big Maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
-  "deneme": 2
+  "sure": 5.9,
+  "duyulan": "İkinci çeşit yambik manipüle. İki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
+  "deneme": 1
  },
  "morsogren-8": {
-  "iz": "419ae367",
-  "puan": 0.958,
+  "iz": "ec902f14",
+  "puan": 0.963,
   "son": 1.0,
   "tohum": 21,
-  "sure": 5.1,
-  "duyulan": "Yambik Maniple için keyir gerekir. Keyir, seslerin boyunu ve arasını kendisi ayarlar.",
-  "deneme": 3
+  "sure": 5.2,
+  "duyulan": "Bu manipüle için keyir gerekir. Keyir, seslerin boyunu ve arasını kendisi ayarlar.",
+  "deneme": 2
  },
  "n1mm-01": {
   "iz": "4eafead7",
