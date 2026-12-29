@@ -3404,8 +3404,8 @@
   "okunan": "Hem reydiyo dölüks tek pakettir. Cihazı yönetir, görüşmeyi yazar. Ücretlidir, satın almadan otuz gün denenir."
  },
  "log-7": {
-  "ekran": "Log4OM ücretsizdir. Görüşmeyi yazar, LoTW, eQSL ve QRZ sitelerine kendisi yükler.",
-  "okunan": "Log for om ücretsizdir. Görüşmeyi yazar. El o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine kendisi yükler."
+  "ekran": "Log4OM görüşmeyi yazar. Gerekli ayarları yapınca LoTW, eQSL ve QRZ sitelerine kendisi gönderir.",
+  "okunan": "Log for om görüşmeyi yazar. Gerekli ayarları yapınca, el o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine kendisi gönderir."
  },
  "log-8": {
   "ekran": "WSJT-X’te gerekli ayarı bir kez yapın. Sonra her FT8 görüşmesi log defterine kendiliğinden düşer.",
@@ -3416,8 +3416,8 @@
   "okunan": "Kontest için ayrı program kullanılır. Bitince kayıtları adif ile asıl defterinize alırsınız."
  },
  "n1mm-01": {
-  "ekran": "N1MM, contest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz.",
-  "okunan": "En bir em em, kontest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz."
+  "ekran": "N1MM, contest için yapılmış bir log programıdır. Günlük defter olarak kullanılmaz.",
+  "okunan": "En bir em em, kontest için yapılmış bir log programıdır. Günlük defter olarak kullanılmaz."
  },
  "n1mm-02": {
   "ekran": "Kurunca çağrı işaretinizi, yer karenizi ve bölge numaralarınızı bir kez yazın.",
