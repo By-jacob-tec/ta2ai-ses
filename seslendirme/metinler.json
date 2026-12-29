@@ -3066,5 +3066,125 @@
  "tanitim-n93c": {
   "ekran": "Yarım dalga anten, dalganın yaklaşık yarısı kadardır. Dalga kısaldıkça anten de kısalır.",
   "okunan": "Yarım dalga anten, dalganın yaklaşık yarısı kadardır. Dalga kısaldıkça anten de kısalır."
+ },
+ "elektronik-01": {
+  "ekran": "Gerilim, elektriği iten kuvvettir. Birimi volttur. Telsizlerin çoğu 13,8 voltla çalışır.",
+  "okunan": "Gerilim, elektriği iten kuvvettir. Birimi volttur. Telsizlerin çoğu on üç virgül sekiz voltla çalışır."
+ },
+ "elektronik-02": {
+  "ekran": "Akım, telden geçen elektriktir. Birimi amperdir. Gerilim artarsa akım da artar.",
+  "okunan": "Akım, telden geçen elektriktir. Birimi amperdir. Gerilim artarsa akım da artar."
+ },
+ "elektronik-03": {
+  "ekran": "Direnç, akımın geçmesini zorlaştırır. Birimi ohmdur. Direnç artarsa akım azalır.",
+  "okunan": "Direnç, akımın geçmesini zorlaştırır. Birimi omdur. Direnç artarsa akım azalır."
+ },
+ "elektronik-04": {
+  "ekran": "Güç, gerilimle akımın çarpımıdır. Birimi watttır. 13,8 volt ile 10 amper, 138 watt eder.",
+  "okunan": "Güç, gerilimle akımın çarpımıdır. Birimi vattır. On üç virgül sekiz volt ile on amper, yüz otuz sekiz vat eder."
+ },
+ "elektronik-05": {
+  "ekran": "Sigorta, akım fazla olunca devreyi keser. Yerine daha büyüğünü takmayın, yangın çıkabilir.",
+  "okunan": "Sigorta, akım fazla olunca devreyi keser. Yerine daha büyüğünü takmayın, yangın çıkabilir."
+ },
+ "elektronik-06": {
+  "ekran": "Direnç, akımı sınırlar. Değerini üstündeki renk halkaları söyler.",
+  "okunan": "Direnç, akımı sınırlar. Değerini üstündeki renk halkaları söyler."
+ },
+ "elektronik-07": {
+  "ekran": "Kondansatör, elektriği kısa süre saklar. İki plaka ve aralarındaki yalıtkandan yapılır. Birimi faraddır.",
+  "okunan": "Kondansatör, elektriği kısa süre saklar. İki plaka ve aralarındaki yalıtkandan yapılır. Birimi faraddır."
+ },
+ "elektronik-08": {
+  "ekran": "Bobin, sarılmış teldir. Akım geçince mıknatıs gibi olur. Yüksek frekans ondan zor geçer. Birimi henridir.",
+  "okunan": "Bobin, sarılmış teldir. Akım geçince mıknatıs gibi olur. Yüksek frekans ondan zor geçer. Birimi henridir."
+ },
+ "elektronik-09": {
+  "ekran": "Diyot, akımı tek yöne geçirir. Alternatif akımı doğru akıma çevirmekte kullanılır.",
+  "okunan": "Diyot, akımı tek yöne geçirir. Alternatif akımı doğru akıma çevirmekte kullanılır."
+ },
+ "elektronik-10": {
+  "ekran": "Transistör, küçük bir akımla büyük bir akımı yönetir. Zayıf sinyali böyle güçlendirir. Üç ucu vardır: emiter, beyz, kollektör.",
+  "okunan": "Transistör, küçük bir akımla büyük bir akımı yönetir. Zayıf sinyali böyle güçlendirir. Üç ucu vardır: emiter, beyz, kolektör."
+ },
+ "elektronik-11": {
+  "ekran": "Transformatör, alternatif gerilimi yükseltir ya da düşürür. Sarım sayısı on kat olursa gerilim de on kat olur.",
+  "okunan": "Transformatör, alternatif gerilimi yükseltir ya da düşürür. Sarım sayısı on kat olursa gerilim de on kat olur."
+ },
+ "elektronik-12": {
+  "ekran": "Bobin ile kondansatör birlikte tek bir frekansı seçer. Buna rezonans denir. Radyo, istasyonları böyle ayırır.",
+  "okunan": "Bobin ile kondansatör birlikte tek bir frekansı seçer. Buna rezonans denir. Radyo, istasyonları böyle ayırır."
+ },
+ "elektronik-13": {
+  "ekran": "Seri bağlı dirençler toplanır. 10 ohm ile 10 ohm, 20 ohm eder.",
+  "okunan": "Seri bağlı dirençler toplanır. On om ile on om, yirmi om eder."
+ },
+ "elektronik-14": {
+  "ekran": "Paralel bağlanınca toplam direnç azalır. 10 ohm ile 10 ohm, 5 ohm eder.",
+  "okunan": "Paralel bağlanınca toplam direnç azalır. On om ile on om, beş om eder."
+ },
+ "elektronik-15": {
+  "ekran": "Kondansatörde tersidir. Paralel bağlılar toplanır, seri bağlanınca toplam azalır.",
+  "okunan": "Kondansatörde tersidir. Paralel bağlılar toplanır, seri bağlanınca toplam azalır."
+ },
+ "kurulum-k1": {
+  "ekran": "Koaksiyel kablonun ortasında iletken, çevresinde yalıtkan ve örgü vardır. Örgü, dışarıdan parazit girmesini azaltır.",
+  "okunan": "Koaksiyel kablonun ortasında iletken, çevresinde yalıtkan ve örgü vardır. Örgü, dışarıdan parazit girmesini azaltır."
+ },
+ "kurulum-k2": {
+  "ekran": "PL-259 fiştir, kablonun ucuna takılır. SO-239 yuvadır, telsizin arkasında durur.",
+  "okunan": "Pe el iki yüz elli dokuz fiştir, kablonun ucuna takılır. Es o iki yüz otuz dokuz yuvadır, telsizin arkasında durur."
+ },
+ "kurulum-k3": {
+  "ekran": "SMA küçüktür, el telsizlerinde bulunur. BNC çeyrek tur çevrilince kilitlenir. N tipi suya dayanır, yüksek frekansta iyidir.",
+  "okunan": "Es em a küçüktür, el telsizlerinde bulunur. Be ne ce çeyrek tur çevrilince kilitlenir. En tipi suya dayanır, yüksek frekansta iyidir."
+ },
+ "kurulum-k4": {
+  "ekran": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir.",
+  "okunan": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir."
+ },
+ "kurulum-g1": {
+  "ekran": "Telsiz en çok akımı yayında çeker. 100 wattlık bir telsiz yayında yaklaşık 20 amper, dinlerken 1 amper ister.",
+  "okunan": "En çok akım yayında çekilir. Yüz vatlık bir telsiz yayında yaklaşık yirmi amper, dinlerken bir amper ister."
+ },
+ "kurulum-g2": {
+  "ekran": "Kırmızı kablo artı, siyah kablo eksidir. Ters bağlamak telsizi bozabilir. Araya mutlaka sigorta koyun.",
+  "okunan": "Kırmızı kablo artı, siyah kablo eksidir. Ters bağlamak cihazı bozabilir. Araya mutlaka sigorta koyun."
+ },
+ "kurulum-g3": {
+  "ekran": "Elektrik olmayan yerde akü kullanılır. 20 amper saatlik bir akü, 10 wattlık bir telsizi bütün gün çalıştırır.",
+  "okunan": "Elektrik olmayan yerde akü kullanılır. Yirmi amper saatlik bir akü, on vatlık bir telsizi bütün gün çalıştırır."
+ },
+ "rst-d1": {
+  "ekran": "Desibel, gücün kaç kat değiştiğini söyler. 3 desibel, yaklaşık iki kat demektir.",
+  "okunan": "Desibel, gücün kaç kat değiştiğini söyler. Üç desibel, yaklaşık iki kat demektir."
+ },
+ "rst-d2": {
+  "ekran": "10 desibel on kat, 20 desibel yüz kattır.",
+  "okunan": "On desibel on kat, yirmi desibel yüz kattır."
+ },
+ "rst-d3": {
+  "ekran": "59 artı 20, S9’dan 20 desibel daha güçlü demektir. Yani gelen güç yüz kat fazladır.",
+  "okunan": "Elli dokuz artı yirmi, es dokuzdan yirmi desibel daha güçlü demektir. Yani gelen güç yüz kat fazladır."
+ },
+ "rst-d4": {
+  "ekran": "Göstergede bir S basamağı 6 desibeldir. Gücünüzü dört katına çıkarırsanız karşıda yalnızca bir basamak artar.",
+  "okunan": "Göstergede bir es basamağı altı desibeldir. Gücünüzü dört katına çıkarırsanız karşıda yalnızca bir basamak artar."
+ },
+ "swr-o1": {
+  "ekran": "Multimetre gerilimi, akımı ve direnci ölçer. Kablo kopuk mu, kısa devre mi, onunla bulursunuz.",
+  "okunan": "Multimetre gerilimi, akımı ve direnci ölçer. Kablo kopuk mu, kısa devre mi, onunla bulursunuz."
+ },
+ "swr-o2": {
+  "ekran": "NanoVNA, antenin SWR değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır.",
+  "okunan": "Nano ve en a, antenin severe değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır."
+ },
+ "swr-o3": {
+  "ekran": "NanoVNA’ya yayın yapan bir telsiz bağlamayın, bozulur. Önce kalibre edin, sonra anteni takın.",
+  "okunan": "Nano ve en aya yayın yapan bir telsiz bağlamayın, bozulur. Önce kalibre edin, sonra anteni takın."
+ },
+ "swr-o4": {
+  "ekran": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Telsizi yayın yapmadan denersiniz.",
+  "okunan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz."
  }
 }
