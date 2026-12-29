@@ -3398,5 +3398,65 @@
  "ftsekiz-17": {
   "ekran": "MSK144 sabır ister. 15 saniye yollar, 15 saniye dinlersiniz. Bir görüşme yirmi dakika sürebilir.",
   "okunan": "Em es ka yüz kırk dört sabır ister. On beş saniye yollar, on beş saniye dinlersiniz. Bir görüşme yirmi dakika sürebilir."
+ },
+ "log-6": {
+  "ekran": "Ham Radio Deluxe tek pakettir. Cihazı yönetir, görüşmeyi yazar. Ücretlidir, satın almadan 30 gün denenir.",
+  "okunan": "Hem reydiyo dölüks tek pakettir. Cihazı yönetir, görüşmeyi yazar. Ücretlidir, satın almadan otuz gün denenir."
+ },
+ "log-7": {
+  "ekran": "Log4OM ücretsizdir. Görüşmeyi yazar, LoTW, eQSL ve QRZ sitelerine kendisi yükler.",
+  "okunan": "Log for o em ücretsizdir. Görüşmeyi yazar. El o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine kendisi yükler."
+ },
+ "log-8": {
+  "ekran": "FT8 görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız.",
+  "okunan": "Ef ti sekiz görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız."
+ },
+ "log-9": {
+  "ekran": "Contest için ayrı program kullanılır. Bitince kayıtları ADIF ile asıl defterinize alırsınız.",
+  "okunan": "Kontest için ayrı program kullanılır. Bitince kayıtları adif ile asıl defterinize alırsınız."
+ },
+ "n1mm-01": {
+  "ekran": "N1MM, contest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz.",
+  "okunan": "En bir em em, kontest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz."
+ },
+ "n1mm-02": {
+  "ekran": "Kurunca çağrı işaretinizi, yer karenizi ve bölge numaralarınızı bir kez yazın.",
+  "okunan": "Kurunca çağrı işaretinizi, yer karenizi ve bölge numaralarınızı bir kez yazın."
+ },
+ "n1mm-03": {
+  "ekran": "Her contest için yeni bir log açın. Listeden contesti, sonra bant ve güç sınıfınızı seçin.",
+  "okunan": "Her kontest için yeni bir log açın. Listeden kontesti, sonra bant ve güç sınıfınızı seçin."
+ },
+ "n1mm-04": {
+  "ekran": "Yollayacağınız bilgiyi de yazın. CQ WW’de bu, bölge numaranızdır. Türkiye için 20.",
+  "okunan": "Yollayacağınız bilgiyi de yazın. Si kyu dünya kontestinde bu, bölge numaranızdır. Türkiye için yirmi."
+ },
+ "n1mm-05": {
+  "ekran": "Çağrı işaretini yazın, boşluk tuşuna basın. İmleç gereken kutuya kendisi geçer.",
+  "okunan": "Çağrı işaretini yazın, boşluk tuşuna basın. İmleç gereken kutuya kendisi geçer."
+ },
+ "n1mm-06": {
+  "ekran": "Enter tuşuna basınca görüşme deftere yazılır. Kutular boşalır, sıradaki istasyona hazırdır.",
+  "okunan": "Enter tuşuna basınca görüşme deftere yazılır. Kutular boşalır, sıradaki istasyona hazırdır."
+ },
+ "n1mm-07": {
+  "ekran": "F1 çağrı yapar, F2 raporu yollar, F3 teşekkür eder. Konuşma contestinde bu tuşlara kendi sesinizi kaydedersiniz.",
+  "okunan": "Ef bir çağrı yapar, ef iki raporu yollar, ef üç teşekkür eder. Konuşma kontestinde bu tuşlara kendi sesinizi kaydedersiniz."
+ },
+ "n1mm-08": {
+  "ekran": "Aynı istasyonla ikinci kez konuşursanız program uyarır. Buna dupe denir, puan getirmez.",
+  "okunan": "Aynı istasyonla ikinci kez konuşursanız program uyarır. Buna dup denir, puan getirmez."
+ },
+ "n1mm-09": {
+  "ekran": "Band map, kimin nerede olduğunu gösterir. Kırmızı yeni çarpan, mavi konuşulabilir, gri konuşulmuş demektir.",
+  "okunan": "Bend mep, kimin nerede olduğunu gösterir. Kırmızı yeni çarpan, mavi konuşulabilir, gri konuşulmuş demektir."
+ },
+ "n1mm-10": {
+  "ekran": "Contest bitince Cabrillo dosyası üretin. Düzenleyene bu dosya gider.",
+  "okunan": "Kontest bitince kabrilo dosyası üretin. Düzenleyene bu dosya gider."
+ },
+ "n1mm-11": {
+  "ekran": "ADIF dosyasını da alın. Görüşmeler asıl defterinize, oradan LoTW’ye gider.",
+  "okunan": "Adif dosyasını da alın. Görüşmeler asıl defterinize, oradan el o ti dabılyuya gider."
  }
 }
