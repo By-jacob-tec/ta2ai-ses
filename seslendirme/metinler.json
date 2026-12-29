@@ -3648,12 +3648,12 @@
   "okunan": "Streyt maniplede kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır."
  },
  "morsogren-7": {
-  "ekran": "Paddle iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
-  "okunan": "Pedıl iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir."
+  "ekran": "Iambic maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
+  "okunan": "Ayambik maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir."
  },
  "morsogren-8": {
-  "ekran": "Paddle bir keyer ister. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
-  "okunan": "Pedıl için keyır gerekir. Keyır, seslerin boyunu ve arasını kendisi ayarlar."
+  "ekran": "Iambic maniple için keyer gerekir. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
+  "okunan": "Ayambik maniple için keyır gerekir. Keyır, seslerin boyunu ve arasını kendisi ayarlar."
  },
  "morskisa-1": {
   "ekran": "TA2AI çağırıyor. CQ herkese çağrı, DE burası, K buyurun demektir.",
