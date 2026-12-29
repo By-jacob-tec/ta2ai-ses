@@ -1664,6 +1664,141 @@
   "duyulan": "QRP düşük güç demektir. Çağrı işaretinin eki değildir sonuna yazılmaz.",
   "deneme": 3
  },
+ "elektronik-01": {
+  "iz": "5b06bc33",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.8,
+  "duyulan": "Gerilim, elektriği iten kuvvettir. Birimi volttur. Telsizlerin çoğu 13,8 voltla çalışır.",
+  "deneme": 3
+ },
+ "elektronik-02": {
+  "iz": "06641590",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Akım telden geçen elektriktir, birim amperdir. Geririm artarsa akım da artar.",
+  "deneme": 1
+ },
+ "elektronik-03": {
+  "iz": "0003eaa8",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "Direnç, akımın geçmesini zorlaştırır. Birimi ohmdur. Direnç artarsa akım azalır.",
+  "deneme": 1
+ },
+ "elektronik-04": {
+  "iz": "a1c0ebf5",
+  "puan": 0.93,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Güç gerilimle akımın çarpımıdır. Birimi watt'tır. 13,8 volt ile 10 amper 138 watt eder.",
+  "deneme": 3
+ },
+ "elektronik-05": {
+  "iz": "30ce0fa7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Sigorta, akım fazla olunca devreyi keser. Yerine daha büyüğünü takmayın yangın çıkabilir.",
+  "deneme": 1
+ },
+ "elektronik-06": {
+  "iz": "3a6fd841",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Direnç akımı sınırlar. Değerini üstündeki renk halkaları söyler.",
+  "deneme": 1
+ },
+ "elektronik-07": {
+  "iz": "9de84cfd",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.0,
+  "duyulan": "Kondansatör, elektriği kısa süre saklar. İki plaka ve aralarındaki yalıtgandan yapılır. Birimi faraddır.",
+  "deneme": 2
+ },
+ "elektronik-08": {
+  "iz": "32c0ab26",
+  "puan": 0.977,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Bobin sarılmış teldir. Akım geçince mıknatıs gibi olur. Yürsek frekans ondan zor geçer. Biri mi henlidir?",
+  "deneme": 1
+ },
+ "elektronik-09": {
+  "iz": "dc584b14",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Diyot, akımı tek yöne geçirir. Alternatif akımı doğru akıma çevirmekte kullanılır.",
+  "deneme": 1
+ },
+ "elektronik-10": {
+  "iz": "cd7a0cd3",
+  "puan": 0.97,
+  "son": 0.857,
+  "tohum": 42,
+  "sure": 8.0,
+  "duyulan": "Transistor, küçük bir akımla büyük bir akımı yönetir. Zayıf sinyali böyle güçlendirir. Üç ucu vardır, emiter, base, kolektör.",
+  "deneme": 3
+ },
+ "elektronik-11": {
+  "iz": "2d6f0ada",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.5,
+  "duyulan": "Transformatör, alternatif gerilimi yükseltir ya da düşürür. Sarım sayısı 10 kat olursa gerilim de 10 kat olur.",
+  "deneme": 1
+ },
+ "elektronik-12": {
+  "iz": "a781d9f0",
+  "puan": 0.995,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "Bobin ile kondansatör birlikte tek bir frekansı seçer. Bunar rezonans denir. Radyo istasyonları böyle ayırır.",
+  "deneme": 1
+ },
+ "elektronik-13": {
+  "iz": "9470feb5",
+  "puan": 0.97,
+  "son": 0.857,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Seri bağlı dirençler toplanır. 10 ohm ile 10 ohm, 20 ohm eder.",
+  "deneme": 3
+ },
+ "elektronik-14": {
+  "iz": "352cfb5b",
+  "puan": 0.973,
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "Paralel bağlanınca toplam direnç azalır. 10 ohm ile 10 ohm, 5 ohm eder.",
+  "deneme": 3
+ },
+ "elektronik-15": {
+  "iz": "65791f9f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Kondansatör de tersidir. Paralel bağlılar toplanır, seri bağlanınca toplam azalır.",
+  "deneme": 1
+ },
  "foxhunt-01": {
   "iz": "da301283",
   "puan": 0.969,
@@ -3176,6 +3311,69 @@
   "duyulan": "Fırtına gelmeden anten kablosunu telsizden sökün. Yıldırım yakındayken kabloya dokunmayın.",
   "deneme": 1
  },
+ "kurulum-g1": {
+  "iz": "eb35b243",
+  "puan": 0.929,
+  "son": 0.714,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "En çok akım yayında çekilir. 100 Watt'lı bir telsiz yayında yaklaşık 20 A, dinlerken 1 A ister.",
+  "deneme": 3
+ },
+ "kurulum-g2": {
+  "iz": "17ad92dc",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Kırmızı kablo artı, siyah kablo eksilir. Ters bağlamak cihazı bozabilir. Araya mutlaka sigorta koyun.",
+  "deneme": 1
+ },
+ "kurulum-g3": {
+  "iz": "7f1cc3fc",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Elektrik olmayan yerde akü kullanılır. 20 amper saatlik bir akü 10 batlık bir telsizi bütün gün çalıştırır.",
+  "deneme": 1
+ },
+ "kurulum-k1": {
+  "iz": "d17c782e",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Akoaksiyel kablonun ortasında iletgen, çevresinde yalıtkan ve örgü vardır. Örgü, dışarıdan parazit girmesini azaltır.",
+  "deneme": 1
+ },
+ "kurulum-k2": {
+  "iz": "6c679f87",
+  "puan": 0.961,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "P-259 fiştir, kablonun ucuna takılır. SO-239 yuvadır, tesisin arkasında durur.",
+  "deneme": 1
+ },
+ "kurulum-k3": {
+  "iz": "24a1e9e6",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 8.1,
+  "duyulan": "SM küçüktür, eritelsizlerinde bulunur ve nece çeyrek tur çevrilince kilitlenir. En tipi suya dayanır, yüksek frekansta iyidir.",
+  "deneme": 1
+ },
+ "kurulum-k4": {
+  "iz": "064c45e7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir.",
+  "deneme": 1
+ },
  "modlar-01": {
   "iz": "fed7dbf0",
   "puan": 0.991,
@@ -4211,6 +4409,42 @@
   "duyulan": "Konteste herkes 5-9-9 verir. Morse uzun olmasın diye 9 yerine n gönderilir. 5-n-n.",
   "deneme": 3
  },
+ "rst-d1": {
+  "iz": "5d80973c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Desibel, gücün kaç kat değiştiğini söyler. 3 desibel yaklaşık 2 kat demektir.",
+  "deneme": 1
+ },
+ "rst-d2": {
+  "iz": "6ff6d59c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "10 desibel 10 kat, 20 desibel 100 kattır.",
+  "deneme": 1
+ },
+ "rst-d3": {
+  "iz": "38af4530",
+  "puan": 0.994,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.5,
+  "duyulan": "59 artı 20, S9'dan 20 desibel daha güçlü demektir. Yani gelen güç 100 kat fazladır.",
+  "deneme": 1
+ },
+ "rst-d4": {
+  "iz": "7cac639b",
+  "puan": 0.995,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "Göstergede bir S basamağı 6 desibeldir. Gücünüzü 4 katına çıkarırsanız karşıda yalnızca bir basamak artar.",
+  "deneme": 1
+ },
  "siniflar-01": {
   "iz": "78142ab1",
   "puan": 0.988,
@@ -4560,6 +4794,42 @@
   "tohum": 7,
   "sure": 6.0,
   "duyulan": "Kablolar ters takılırsa dönen güç çok, giden güç az görünür. Değer saçma çıkarsa önce buna bakın.",
+  "deneme": 1
+ },
+ "swr-o1": {
+  "iz": "ffe05b67",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Multimetre gerilimi, akımı ve direnci ölçer. Kablo kopuk mu, kısa devre mi? Onunla bulursunuz.",
+  "deneme": 1
+ },
+ "swr-o2": {
+  "iz": "0add0c2f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Nano ve ENA, antenin severe değerini frekans frekans çizer. Çukurun dibi antenin en uygun olduğu frekanstır.",
+  "deneme": 1
+ },
+ "swr-o3": {
+  "iz": "ed2b8ec6",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Nano ve Enay'a yayın yapan bir tesis bağlamayın, bozulur. Önce kalibredin, sonra anteni takın.",
+  "deneme": 1
+ },
+ "swr-o4": {
+  "iz": "864aafca",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
   "deneme": 1
  },
  "tanis-01": {
