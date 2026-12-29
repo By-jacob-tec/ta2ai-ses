@@ -3622,5 +3622,57 @@
  "echolink-5": {
   "ekran": "Karşı uçta gerçek bir röle yayın yapar. Kurallar havadaki gibidir, çağrı işaretinizi söyleyin.",
   "okunan": "Karşı uçta gerçek bir röle yayın yapar. Kurallar havadaki gibidir, çağrı işaretinizi söyleyin."
+ },
+ "morsogren-1": {
+  "ekran": "Nokta ve çizgi saymayın. Harfi bir ezgi gibi, tek ses olarak duyun.",
+  "okunan": "Nokta ve çizgi saymayın. Harfi bir ezgi gibi, tek ses olarak duyun."
+ },
+ "morsogren-2": {
+  "ekran": "Harfleri hızlı dinleyin, aralarını uzun tutun. Böylece saymaya vakit kalmaz.",
+  "okunan": "Harfleri hızlı dinleyin, aralarını uzun tutun. Böylece saymaya vakit kalmaz."
+ },
+ "morsogren-3": {
+  "ekran": "İki harfle başlayın: K ve M. Onda dokuzunu bilince bir harf ekleyin.",
+  "okunan": "İki harfle başlayın. Ke ve me. Onda dokuzunu bilince, bir harf ekleyin."
+ },
+ "morsogren-4": {
+  "ekran": "Her gün on beş dakika çalışın. Haftada bir uzun çalışmaktan iyidir.",
+  "okunan": "Her gün on beş dakika çalışın. Haftada bir uzun çalışmaktan iyidir."
+ },
+ "morsogren-5": {
+  "ekran": "Önce almayı öğrenin, göndermeye sonra geçin.",
+  "okunan": "Önce almayı öğrenin, göndermeye sonra geçin."
+ },
+ "morsogren-6": {
+  "ekran": "Düz maniplede kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
+  "okunan": "Düz maniplede kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır."
+ },
+ "morsogren-7": {
+  "ekran": "Paddle iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
+  "okunan": "Pedıl iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir."
+ },
+ "morsogren-8": {
+  "ekran": "Paddle bir keyer ister. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
+  "okunan": "Pedıl bir kiyır ister. Kiyır, seslerin boyunu ve arasını kendisi ayarlar."
+ },
+ "morskisa-1": {
+  "ekran": "TA2AI çağırıyor. CQ herkese çağrı, DE burası, K buyurun demektir.",
+  "okunan": "Tango Alfa İki Alfa İndia çağırıyor. Si kyu herkese çağrı, de e burası, ke buyurun demektir."
+ },
+ "morskisa-2": {
+  "ekran": "TA2SA cevap verir. Önce sizin işaretinizi, sonra kendi işaretini yollar.",
+  "okunan": "Tango Alfa İki Siyera Alfa cevap verir. Önce sizin işaretinizi, sonra kendi işaretini yollar."
+ },
+ "morskisa-3": {
+  "ekran": "Raporu verirsiniz. UR sizin, QTH bulunduğunuz yer demektir.",
+  "okunan": "Raporu verirsiniz. U er sizin, kyu te ha bulunduğunuz yer demektir."
+ },
+ "morskisa-4": {
+  "ekran": "Karşı taraf raporunu yollar. R aldım, BK söz sizde demektir.",
+  "okunan": "Karşı taraf raporunu yollar. Er aldım, be ke söz sizde demektir."
+ },
+ "morskisa-5": {
+  "ekran": "TU teşekkürler, 73 iyi dilekler, SK görüşme bitti demektir.",
+  "okunan": "Te u teşekkürler, yetmiş üç iyi dilekler, es ke görüşme bitti demektir."
  }
 }
