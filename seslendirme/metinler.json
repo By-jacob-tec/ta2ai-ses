@@ -2060,20 +2060,20 @@
   "okunan": "Siz en uzak nereye ulaştınız?"
  },
  "dj-1": {
-  "ekran": "Yakındayken FM de dijital de net duyulur.",
-  "okunan": "Yakındayken, ef em de, dijital de, net duyulur."
+  "ekran": "FM analogdur, DMR dijital. Yakındayken ikisi de net duyulur.",
+  "okunan": "Ef em analogdur, di em ar dijital. Yakındayken ikisi de net duyulur."
  },
  "dj-2": {
-  "ekran": "Uzaklaştıkça FM’de parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir.",
-  "okunan": "Uzaklaştıkça, ef emde parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir."
+  "ekran": "Uzaklaştıkça analog seste parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir.",
+  "okunan": "Uzaklaştıkça analog seste parazit artar, sesi anlamak zorlaşır. Dijital ses hâlâ nettir."
  },
  "dj-3": {
-  "ekran": "Menzilin sınırında dijital ses kesik kesik gelir. FM parazitlidir ama anlaşılır.",
-  "okunan": "Menzilin sınırında, dijital ses kesik kesik gelir. Ef em parazitlidir, ama anlaşılır."
+  "ekran": "Menzilin sınırında dijital ses kesik kesik gelir. Analog ses parazitlidir ama anlaşılır.",
+  "okunan": "Menzilin sınırında dijital ses kesik kesik gelir. Analog ses parazitlidir ama anlaşılır."
  },
  "dj-4": {
-  "ekran": "Sinyal yetmeyince dijital ses tamamen kesilir. FM’de parazitin içinden bazı kelimeler seçilir.",
-  "okunan": "Sinyal yetmeyince, dijital ses tamamen kesilir. Ef emde, parazitin içinden bazı kelimeler seçilir."
+  "ekran": "Sinyal yetmeyince dijital ses tamamen kesilir. Analog seste parazitin içinden bazı kelimeler seçilir.",
+  "okunan": "Sinyal yetmeyince dijital ses tamamen kesilir. Analog seste parazitin içinden bazı kelimeler seçilir."
  },
  "ds-dmr": {
   "ekran": "DMR zamanı ikiye böler. Aynı frekansta iki ayrı konuşma birlikte gider.",
