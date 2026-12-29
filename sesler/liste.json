@@ -1593,13 +1593,13 @@
   "deneme": 1
  },
  "dijital-h1": {
-  "iz": "38183f75",
+  "iz": "54de92a8",
   "puan": 0.963,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.7,
-  "duyulan": "Hotspot evinizdeki küçücük bir jöledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Hotspot evinizde duran küçük bir roledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "deneme": 2
  },
  "dijital-h2": {
   "iz": "95ea60e4",
@@ -3132,12 +3132,12 @@
   "deneme": 1
  },
  "ici-k2": {
-  "iz": "e3d10b5b",
-  "puan": 0.986,
+  "iz": "34936692",
+  "puan": 0.995,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.7,
-  "duyulan": "Abiramors'tur. İlk açif yan bant, bir açıp kapama, sonra kulakla dinlenen telgraf demektir.",
+  "sure": 7.0,
+  "duyulan": "A1A Morse demektir. Baştaki A çift yan bandı bir açıp kapamayı sondaki A kulakla dinlenen telgrafı gösterir.",
   "deneme": 1
  },
  "ici-k3": {
@@ -3249,13 +3249,13 @@
   "deneme": 1
  },
  "ici-y1": {
-  "iz": "ac6929e5",
-  "puan": 0.925,
-  "son": 1.0,
+  "iz": "4a396d49",
+  "puan": 0.965,
+  "son": 0.929,
   "tohum": 7,
-  "sure": 5.0,
-  "duyulan": "Aslında Fükserdeç hiç durmadan çalışır. Ses bozulmaz ama gücün çoğu ısıya gider.",
-  "deneme": 3
+  "sure": 5.8,
+  "duyulan": "Yükselteç asınıfı ise hiç durmadan çalışır. Ses bozulmaz ama gücün çoğulısıya gider.",
+  "deneme": 1
  },
  "ici-y2": {
   "iz": "8947477b",
@@ -3276,12 +3276,12 @@
   "deneme": 1
  },
  "ici-y4": {
-  "iz": "7bfd99ab",
-  "puan": 0.953,
+  "iz": "43014e16",
+  "puan": 0.956,
   "son": 0.857,
-  "tohum": 42,
-  "sure": 7.3,
-  "duyulan": "C sınıfı dalganın yalnızca tepesinde çalışır. En az o sınır ama en çok harmoniyi o üretir. FM ve Morse'da kullanılır.",
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "C sınıfı dalganın yalnızca tepesinde çalışır. En azısından odur ama en çok harmoniyi de o üretir. FM ve Morse'da kullanılır.",
   "deneme": 3
  },
  "id-0": {
