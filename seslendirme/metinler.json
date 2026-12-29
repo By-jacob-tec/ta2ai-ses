@@ -3674,5 +3674,257 @@
  "morskisa-5": {
   "ekran": "TU teşekkürler, 73 iyi dilekler, SK görüşme bitti demektir.",
   "okunan": "Te u teşekkürler, yetmiş üç iyi dilekler, es ke görüşme bitti demektir."
+ },
+ "tanitim-n97a": {
+  "ekran": "Uzun kış gecelerinde uzak ülkeler hangi bantta duyulur?",
+  "okunan": "Uzun kış gecelerinde uzak ülkeler hangi bantta duyulur?"
+ },
+ "tanitim-n97b": {
+  "ekran": "Siz 160 metreyi hiç dinlediniz mi?",
+  "okunan": "Siz yüz altmış metreyi hiç dinlediniz mi?"
+ },
+ "tanitim-n98a": {
+  "ekran": "Güneşle açılıp kapanan bant hangisi?",
+  "okunan": "Güneşle açılıp kapanan bant hangisi?"
+ },
+ "tanitim-n98b": {
+  "ekran": "Siz 15 metrede en uzak nereyi duydunuz?",
+  "okunan": "Siz on beş metrede en uzak nereyi duydunuz?"
+ },
+ "tanitim-n99a": {
+  "ekran": "Küçük antenle bütün dünyaya hangi bantta ulaşılır?",
+  "okunan": "Küçük antenle bütün dünyaya hangi bantta ulaşılır?"
+ },
+ "tanitim-n99b": {
+  "ekran": "Siz 10 metrenin açıldığına denk geldiniz mi?",
+  "okunan": "Siz on metrenin açıldığına denk geldiniz mi?"
+ },
+ "tanitim-n100a": {
+  "ekran": "Hangi banda sihirli bant denir?",
+  "okunan": "Hangi banda sihirli bant denir?"
+ },
+ "tanitim-n100b": {
+  "ekran": "Siz 6 metrede nereyi duydunuz?",
+  "okunan": "Siz altı metrede nereyi duydunuz?"
+ },
+ "tanitim-n101a": {
+  "ekran": "20 metre gündüz neden uzağa gider?",
+  "okunan": "Yirmi metre gündüz neden uzağa gider?"
+ },
+ "tanitim-n101b": {
+  "ekran": "Siz gündüz hangi bandı dinliyorsunuz?",
+  "okunan": "Siz gündüz hangi bandı dinliyorsunuz?"
+ },
+ "tanitim-n102a": {
+  "ekran": "20 metre gece neden susar?",
+  "okunan": "Yirmi metre gece neden susar?"
+ },
+ "tanitim-n102b": {
+  "ekran": "Sizde 20 metre saat kaçta kapanıyor?",
+  "okunan": "Sizde yirmi metre saat kaçta kapanıyor?"
+ },
+ "tanitim-n103a": {
+  "ekran": "80 metre gündüz neden yakında kalır?",
+  "okunan": "Seksen metre gündüz neden yakında kalır?"
+ },
+ "tanitim-n103b": {
+  "ekran": "Siz 80 metreyi gündüz dinlediniz mi?",
+  "okunan": "Siz seksen metreyi gündüz dinlediniz mi?"
+ },
+ "tanitim-n104a": {
+  "ekran": "80 metre gece neden uzağa gider?",
+  "okunan": "Seksen metre gece neden uzağa gider?"
+ },
+ "tanitim-n104b": {
+  "ekran": "Siz gece 80 metrede nereyi duydunuz?",
+  "okunan": "Siz gece seksen metrede nereyi duydunuz?"
+ },
+ "tanitim-n105a": {
+  "ekran": "6 metre yazın neden birden açılır?",
+  "okunan": "Altı metre yazın neden birden açılır?"
+ },
+ "tanitim-n105b": {
+  "ekran": "Siz o açılışı yakaladınız mı?",
+  "okunan": "Siz o açılışı yakaladınız mı?"
+ },
+ "tanitim-n106a": {
+  "ekran": "6 metre bir anda neden susar?",
+  "okunan": "Altı metre bir anda neden susar?"
+ },
+ "tanitim-n106b": {
+  "ekran": "Sizin yakaladığınız açılış kaç dakika sürdü?",
+  "okunan": "Sizin yakaladığınız açılış kaç dakika sürdü?"
+ },
+ "tanitim-n107a": {
+  "ekran": "Bir bandın içinde kim nerede konuşur?",
+  "okunan": "Bir bandın içinde kim nerede konuşur?"
+ },
+ "tanitim-n107b": {
+  "ekran": "Siz band planına bakıyor musunuz?",
+  "okunan": "Siz band planına bakıyor musunuz?"
+ },
+ "tanitim-n108a": {
+  "ekran": "Bandın başı neden mors için ayrılır?",
+  "okunan": "Bandın başı neden mors için ayrılır?"
+ },
+ "tanitim-n108b": {
+  "ekran": "Siz bandın başını hiç dinlediniz mi?",
+  "okunan": "Siz bandın başını hiç dinlediniz mi?"
+ },
+ "tanitim-n109a": {
+  "ekran": "FT8 bandın neresinde duyulur?",
+  "okunan": "Ef ti sekiz bandın neresinde duyulur?"
+ },
+ "tanitim-n109b": {
+  "ekran": "Siz hangi dijital modu kullanıyorsunuz?",
+  "okunan": "Siz hangi dijital modu kullanıyorsunuz?"
+ },
+ "tanitim-n110a": {
+  "ekran": "Bandın en geniş yeri kime ayrılır?",
+  "okunan": "Bandın en geniş yeri kime ayrılır?"
+ },
+ "tanitim-n110b": {
+  "ekran": "Siz en çok hangi frekansta konuşuyorsunuz?",
+  "okunan": "Siz en çok hangi frekansta konuşuyorsunuz?"
+ },
+ "tanitim-n111a": {
+  "ekran": "Bandın hangi yerinde yayın yapılmaz?",
+  "okunan": "Bandın hangi yerinde yayın yapılmaz?"
+ },
+ "tanitim-n111b": {
+  "ekran": "Siz hiç beacon dinlediniz mi?",
+  "okunan": "Siz hiç bikın dinlediniz mi?"
+ },
+ "tanitim-n112a": {
+  "ekran": "Amatörlerin ilk bantları ne zaman verildi?",
+  "okunan": "Amatörlerin ilk bantları ne zaman verildi?"
+ },
+ "tanitim-n112b": {
+  "ekran": "Sizin ilk konuştuğunuz bant hangisiydi?",
+  "okunan": "Sizin ilk konuştuğunuz bant hangisiydi?"
+ },
+ "tanitim-n113a": {
+  "ekran": "15 metre bandı ne zaman eklendi?",
+  "okunan": "On beş metre bandı ne zaman eklendi?"
+ },
+ "tanitim-n113b": {
+  "ekran": "Siz 15 metrede konuştunuz mu?",
+  "okunan": "Siz on beş metrede konuştunuz mu?"
+ },
+ "tanitim-n114a": {
+  "ekran": "Hangi bantlarda contest yapılmaz?",
+  "okunan": "Hangi bantlarda kontest yapılmaz?"
+ },
+ "tanitim-n114b": {
+  "ekran": "Siz bu üç banttan hangisini kullanıyorsunuz?",
+  "okunan": "Siz bu üç banttan hangisini kullanıyorsunuz?"
+ },
+ "tanitim-n115a": {
+  "ekran": "Kısa dalganın en genç bandı hangisi?",
+  "okunan": "Kısa dalganın en genç bandı hangisi?"
+ },
+ "tanitim-n115b": {
+  "ekran": "Siz 60 metreyi hiç dinlediniz mi?",
+  "okunan": "Siz altmış metreyi hiç dinlediniz mi?"
+ },
+ "tanitim-n116a": {
+  "ekran": "Bantları dünyada kim paylaştırır?",
+  "okunan": "Bantları dünyada kim paylaştırır?"
+ },
+ "tanitim-n116b": {
+  "ekran": "Siz bu kuruluşu daha önce duymuş muydunuz?",
+  "okunan": "Siz bu kuruluşu daha önce duymuş muydunuz?"
+ },
+ "tanitim-n117a": {
+  "ekran": "Band planını kim yapar?",
+  "okunan": "Band planını kim yapar?"
+ },
+ "tanitim-n117b": {
+  "ekran": "Siz planın dışında konuşan duyunca ne yapıyorsunuz?",
+  "okunan": "Siz planın dışında konuşan duyunca ne yapıyorsunuz?"
+ },
+ "tanitim-n118a": {
+  "ekran": "Türkiye’de kaç wattla konuşacağınızı kim belirler?",
+  "okunan": "Türkiye'de kaç vatla konuşacağınızı kim belirler?"
+ },
+ "tanitim-n118b": {
+  "ekran": "Siz en çok kaç wattla yayın yapıyorsunuz?",
+  "okunan": "Siz en çok kaç vatla yayın yapıyorsunuz?"
+ },
+ "tanitim-n119a": {
+  "ekran": "100 wattlık bir telsize hangi güç kaynağı gerekir?",
+  "okunan": "Yüz vatlık bir telsize hangi güç kaynağı gerekir?"
+ },
+ "tanitim-n119b": {
+  "ekran": "Sizin güç kaynağınız kaç amper?",
+  "okunan": "Sizin güç kaynağınız kaç amper?"
+ },
+ "tanitim-n120a": {
+  "ekran": "Masada telsizin yeri neresi?",
+  "okunan": "Masada telsizin yeri neresi?"
+ },
+ "tanitim-n120b": {
+  "ekran": "Sizin masanızda telsiz nerede duruyor?",
+  "okunan": "Sizin masanızda telsiz nerede duruyor?"
+ },
+ "tanitim-n121a": {
+  "ekran": "Anteninizin iyi olduğunu ilk nereden görürsünüz?",
+  "okunan": "Anteninizin iyi olduğunu ilk nereden görürsünüz?"
+ },
+ "tanitim-n121b": {
+  "ekran": "Sizin antende SWR kaç?",
+  "okunan": "Sizin antende severe kaç?"
+ },
+ "tanitim-n122a": {
+  "ekran": "Cihazla anten arasına hangi kablo takılır?",
+  "okunan": "Cihazla anten arasına hangi kablo takılır?"
+ },
+ "tanitim-n122b": {
+  "ekran": "Sizin anten kablonuz kaç metre?",
+  "okunan": "Sizin anten kablonuz kaç metre?"
+ },
+ "tanitim-n123a": {
+  "ekran": "Anten nereye asılır?",
+  "okunan": "Anten nereye asılır?"
+ },
+ "tanitim-n123b": {
+  "ekran": "Sizin anteniniz yerden kaç metre yukarıda?",
+  "okunan": "Sizin anteniniz yerden kaç metre yukarıda?"
+ },
+ "tanitim-n124a": {
+  "ekran": "Fırtına yaklaşırken cihazınızı nasıl korursunuz?",
+  "okunan": "Fırtına yaklaşırken cihazınızı nasıl korursunuz?"
+ },
+ "tanitim-n124b": {
+  "ekran": "Siz fırtınada kabloyu söküyor musunuz?",
+  "okunan": "Siz fırtınada kabloyu söküyor musunuz?"
+ },
+ "tanitim-n125a": {
+  "ekran": "Anten telinin boyunu ne belirler?",
+  "okunan": "Anten telinin boyunu ne belirler?"
+ },
+ "tanitim-n125b": {
+  "ekran": "Sizin bahçenize kaç metrelik tel sığar?",
+  "okunan": "Sizin bahçenize kaç metrelik tel sığar?"
+ },
+ "tanitim-n126a": {
+  "ekran": "Dipol antenin boyu nasıl hesaplanır?",
+  "okunan": "Dipol antenin boyu nasıl hesaplanır?"
+ },
+ "tanitim-n126b": {
+  "ekran": "Sizin frekansınız kaç, teliniz kaç metre?",
+  "okunan": "Sizin frekansınız kaç, teliniz kaç metre?"
+ },
+ "tanitim-n111c": {
+  "ekran": "Orası beacon yeridir. Orada yalnızca dinlenir. Beacon durmadan sinyal yollar. Onu duyuyorsanız o bant açıktır.",
+  "okunan": "Orası bikın yeridir. Orada yalnızca dinlenir. Bikın durmadan sinyal yollar. Onu duyuyorsanız o bant açıktır."
+ },
+ "tanitim-n125c": {
+  "ekran": "80 metre bandında yaklaşık 39 metre tel gerekir. 2 metre bandında 1 metre yeter.",
+  "okunan": "Seksen metre bandında yaklaşık otuz dokuz metre tel gerekir. İki metre bandında bir metre yeter."
+ },
+ "tanitim-n126c": {
+  "ekran": "Örnek: 7,1 megahertz. 143 bölü 7,1. Yaklaşık 20 metre.",
+  "okunan": "Örnek: yedi virgül bir megahertz. Yüz kırk üç bölü yedi virgül bir. Yaklaşık yirmi metre."
  }
 }
