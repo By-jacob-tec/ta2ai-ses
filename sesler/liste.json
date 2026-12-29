@@ -5319,13 +5319,13 @@
   "deneme": 1
  },
  "tanitim-n68a": {
-  "iz": "ae35224a",
-  "puan": 0.857,
-  "son": 0.857,
-  "tohum": 42,
-  "sure": 1.7,
-  "duyulan": "Tuğar en ne demek?",
-  "deneme": 3
+  "iz": "6dfad418",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Telsizdeki parazit nereden gelir?",
+  "deneme": 1
  },
  "tanitim-n68b": {
   "iz": "0f202fd5",
@@ -5337,13 +5337,13 @@
   "deneme": 1
  },
  "tanitim-n69a": {
-  "iz": "87b2c844",
-  "puan": 0.786,
-  "son": 0.786,
-  "tohum": 21,
-  "sure": 1.8,
-  "duyulan": "Tu espinel demek?",
-  "deneme": 3
+  "iz": "5e9acbcd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sinyal neden bir gelip bir gidiyor?",
+  "deneme": 1
  },
  "tanitim-n69b": {
   "iz": "122b317c",
@@ -5463,12 +5463,12 @@
   "deneme": 1
  },
  "tanitim-n74a": {
-  "iz": "6cb5b09d",
-  "puan": 0.692,
-  "son": 0.72,
+  "iz": "e965238d",
+  "puan": 0.985,
+  "son": 1.0,
   "tohum": 42,
-  "sure": 1.6,
-  "duyulan": "Q'ar Q ne demek?",
+  "sure": 2.7,
+  "duyulan": "Morse'u hızlandırmak için ne gönderilir?",
   "deneme": 3
  },
  "tanitim-n74b": {
@@ -5490,12 +5490,12 @@
   "deneme": 1
  },
  "tanitim-n75a": {
-  "iz": "8fcd26f4",
-  "puan": 0.8,
-  "son": 0.8,
-  "tohum": 21,
-  "sure": 2.0,
-  "duyulan": "QAR-E ne demek?",
+  "iz": "50e08969",
+  "puan": 0.941,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Şekans doluysa ne gönderilir?",
   "deneme": 3
  },
  "tanitim-n75b": {
@@ -5517,13 +5517,13 @@
   "deneme": 1
  },
  "tanitim-n76a": {
-  "iz": "d8e05e57",
-  "puan": 0.769,
-  "son": 0.769,
-  "tohum": 21,
-  "sure": 1.8,
-  "duyulan": "Gyrie ne demek?",
-  "deneme": 3
+  "iz": "23431dd5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Hazır olduğunuz nasıl söylenir?",
+  "deneme": 1
  },
  "tanitim-n76b": {
   "iz": "4956c873",
@@ -5544,13 +5544,13 @@
   "deneme": 1
  },
  "tanitim-n77a": {
-  "iz": "ece37ed7",
-  "puan": 0.692,
-  "son": 0.72,
-  "tohum": 21,
-  "sure": 2.0,
-  "duyulan": "Jar x ne demek?",
-  "deneme": 3
+  "iz": "7b5c8d51",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Görüşürken bir işiniz çıkarsa ne dersiniz?",
+  "deneme": 1
  },
  "tanitim-n77b": {
   "iz": "d1faa29a",
@@ -5571,13 +5571,13 @@
   "deneme": 1
  },
  "tanitim-n78a": {
-  "iz": "cac583d1",
-  "puan": 0.769,
-  "son": 0.769,
-  "tohum": 21,
-  "sure": 1.8,
-  "duyulan": "Q artı ne demek?",
-  "deneme": 3
+  "iz": "ec7b5fcc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Telsizi kapatmadan önce ne söylenir?",
+  "deneme": 1
  },
  "tanitim-n78b": {
   "iz": "f5f3038c",
@@ -5598,13 +5598,13 @@
   "deneme": 1
  },
  "tanitim-n79a": {
-  "iz": "61480dce",
-  "puan": 0.783,
-  "son": 0.783,
-  "tohum": 42,
-  "sure": 2.0,
-  "duyulan": "TR ne demek?",
-  "deneme": 3
+  "iz": "6a9ea88a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Telsizde tam saat nasıl sorulur?",
+  "deneme": 1
  },
  "tanitim-n79b": {
   "iz": "2990417d",
@@ -5625,13 +5625,13 @@
   "deneme": 3
  },
  "tanitim-n80a": {
-  "iz": "c2a68632",
-  "puan": 0.72,
-  "son": 0.72,
+  "iz": "b251187c",
+  "puan": 0.967,
+  "son": 1.0,
   "tohum": 7,
-  "sure": 1.6,
-  "duyulan": "QR'cı ne demek?",
-  "deneme": 3
+  "sure": 2.2,
+  "duyulan": "Telsizle tam frekans nasıl sorulur?",
+  "deneme": 1
  },
  "tanitim-n80b": {
   "iz": "00afac64",
@@ -5661,31 +5661,31 @@
   "deneme": 3
  },
  "tanitim-n81b": {
-  "iz": "ad7fe469",
-  "puan": 0.896,
-  "son": 0.929,
-  "tohum": 21,
-  "sure": 2.6,
-  "duyulan": "Siz hiç telsizden bir tane dinlediniz mi?",
+  "iz": "457e1c14",
+  "puan": 0.9,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz tersiden büyüten dinlediniz mi?",
   "deneme": 3
  },
  "tanitim-n81c": {
-  "iz": "2909ab03",
-  "puan": 0.971,
-  "son": 0.929,
+  "iz": "b0652051",
+  "puan": 0.972,
+  "son": 1.0,
   "tohum": 7,
-  "sure": 3.1,
-  "duyulan": "Herkese birden sesleniş, cevap beklemez.",
+  "sure": 3.3,
+  "duyulan": "Herkese birden seslenir, cevap beklenmez.",
   "deneme": 1
  },
  "tanitim-n82a": {
-  "iz": "6e893703",
-  "puan": 0.769,
-  "son": 0.769,
-  "tohum": 21,
-  "sure": 1.7,
-  "duyulan": "QAR'ya ne demek?",
-  "deneme": 3
+  "iz": "3251e88a",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Söyleyeceklerimiz bitince ne dersiniz?",
+  "deneme": 1
  },
  "tanitim-n82b": {
   "iz": "5c2ad5cf",
@@ -5724,12 +5724,12 @@
   "deneme": 1
  },
  "tanitim-n84a": {
-  "iz": "9aa8a126",
-  "puan": 0.963,
+  "iz": "267a8eb2",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 2.8,
-  "duyulan": "Amatör testiciler neden birbirine kart yollar?",
+  "sure": 2.4,
+  "duyulan": "İki amatör neden birbirine kart yollar?",
   "deneme": 1
  },
  "tanitim-n84b": {
@@ -5859,13 +5859,13 @@
   "deneme": 1
  },
  "tanitim-n91a": {
-  "iz": "faa5150c",
-  "puan": 0.72,
-  "son": 0.72,
-  "tohum": 21,
-  "sure": 1.4,
-  "duyulan": "İki ösen nedir?",
-  "deneme": 3
+  "iz": "8ed5eff4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Kartpostaya verilmeden nasıl gider?",
+  "deneme": 1
  },
  "tanitim-n91b": {
   "iz": "f104111f",
