@@ -3384,8 +3384,8 @@
   "okunan": "Ef ti dört, ef ti sekizin hızlı kardeşidir. Sıra yedi buçuk saniyedir. Kontestte zaman kazandırır, ama biraz daha güçlü sinyal ister."
  },
  "ftsekiz-14": {
-  "ekran": "RTTY iki nota ile yazı yollar. Saat ayarı istemez. Yazdığınız harf harf karşı ekrana düşer.",
-  "okunan": "Er ti ti vay iki nota ile yazı yollar. Saat ayarı istemez. Yazdığınız harf harf karşı ekrana düşer."
+  "ekran": "İki nota ile yazı yollamaya RTTY denir. Saat ayarı istemez. Harfler karşı ekrana tek tek düşer.",
+  "okunan": "İki nota ile yazı yollamaya, er ti ti vay denir. Saat ayarı istemez. Harfler karşı ekrana tek tek düşer."
  },
  "ftsekiz-15": {
   "ekran": "RTTY en çok contestlerde duyulur. Mesajlar önceden tuşlara yazılır, tek tuşla gider.",
