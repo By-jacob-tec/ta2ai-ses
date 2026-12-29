@@ -3186,5 +3186,197 @@
  "swr-o4": {
   "ekran": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
   "okunan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz."
+ },
+ "ici-a1": {
+  "ekran": "Antene binlerce istasyon aynı anda gelir. Alıcının işi, içlerinden birini seçmektir.",
+  "okunan": "Antene binlerce istasyon aynı anda gelir. Alıcının işi, içlerinden birini seçmektir."
+ },
+ "ici-a2": {
+  "ekran": "Osilatör, belli bir frekansta titreşim üretir. Frekans düğmesini çevirince onu değiştirirsiniz.",
+  "okunan": "Osilatör, belli bir frekansta titreşim üretir. Frekans düğmesini çevirince onu değiştirirsiniz."
+ },
+ "ici-a3": {
+  "ekran": "Mikser iki frekansı karıştırır. Farkları her zaman aynı olan ara frekans çıkar.",
+  "okunan": "Mikser iki frekansı karıştırır. Farkları her zaman aynı olan ara frekans çıkar."
+ },
+ "ici-a4": {
+  "ekran": "Filtre, ara frekansı geçirir, komşu istasyonları keser. Seçicilik budur.",
+  "okunan": "Filtre, ara frekansı geçirir, komşu istasyonları keser. Seçicilik budur."
+ },
+ "ici-a5": {
+  "ekran": "Demodülatör, sinyalin içindeki sesi ayırır. Yükselteç de onu hoparlöre verir.",
+  "okunan": "Demodülatör, sinyalin içindeki sesi ayırır. Yükselteç de onu hoparlöre verir."
+ },
+ "ici-v1": {
+  "ekran": "Mikrofon, sesi zayıf bir elektrik sinyaline çevirir.",
+  "okunan": "Mikrofon, sesi zayıf bir elektrik sinyaline çevirir."
+ },
+ "ici-v2": {
+  "ekran": "Modülatör, sesinizi taşıyıcı dalgaya bindirir.",
+  "okunan": "Modülatör, sesinizi taşıyıcı dalgaya bindirir."
+ },
+ "ici-v3": {
+  "ekran": "Mikser, sinyali konuşacağınız frekansa taşır.",
+  "okunan": "Mikser, sinyali konuşacağınız frekansa taşır."
+ },
+ "ici-v4": {
+  "ekran": "Güç katı, sinyali watt düzeyine çıkarır. En çok ısınan yer burasıdır.",
+  "okunan": "Güç katı, sinyali vat düzeyine çıkarır. En çok ısınan yer burasıdır."
+ },
+ "ici-v5": {
+  "ekran": "Çıkış filtresi harmonikleri keser. Antene yalnızca istenen frekans gider.",
+  "okunan": "Çıkış filtresi harmonikleri keser. Antene yalnızca istenen frekans gider."
+ },
+ "ici-m1": {
+  "ekran": "Taşıyıcı, tek başına ses taşımayan düz bir dalgadır. Sesi ona bindirmeye modülasyon denir.",
+  "okunan": "Taşıyıcı, tek başına ses taşımayan düz bir dalgadır. Sesi ona bindirmeye modülasyon denir."
+ },
+ "ici-m2": {
+  "ekran": "AM’de dalganın boyu sesle büyür ve küçülür. Frekans aynı kalır. Uçak telsizi böyle çalışır.",
+  "okunan": "A emde dalganın boyu sesle büyür ve küçülür. Frekans aynı kalır. Uçak telsizi böyle çalışır."
+ },
+ "ici-m3": {
+  "ekran": "FM’de dalganın boyu aynı kalır, frekansı sesle değişir. Parazit dalganın boyunu bozar, bu yüzden FM temiz duyulur.",
+  "okunan": "Ef emde dalganın boyu aynı kalır, frekansı sesle değişir. Parazit dalganın boyunu bozar, bu yüzden ef em temiz duyulur."
+ },
+ "ici-m4": {
+  "ekran": "SSB’de taşıyıcı ve bir yan bant atılır. Bütün güç sese kalır, dar yerden uzağa gidilir.",
+  "okunan": "Es es bide taşıyıcı ve bir yan bant atılır. Bütün güç sese kalır, dar yerden uzağa gidilir."
+ },
+ "ici-m5": {
+  "ekran": "Morsta taşıyıcı açılır ve kapanır. En dar yeri o kaplar.",
+  "okunan": "Morsta taşıyıcı açılır ve kapanır. En dar yeri o kaplar."
+ },
+ "swr-p1": {
+  "ekran": "Harmonik, yayın frekansının katlarında çıkan istenmeyen sinyaldir. 7 megahertzin ikincisi 14, üçüncüsü 21 megahertzdir.",
+  "okunan": "Harmonik, yayın frekansının katlarında çıkan istenmeyen sinyaldir. Yedi megahertzin ikincisi on dört, üçüncüsü yirmi bir megahertzdir."
+ },
+ "swr-p2": {
+  "ekran": "Alçak geçiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser. Vericiyle anten arasına takılır.",
+  "okunan": "Alçak geçiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser. Vericiyle anten arasına takılır."
+ },
+ "swr-p3": {
+  "ekran": "Ferrit halka, kablonun dışından akan yüksek frekansı keser. Kabloyu halkadan birkaç tur geçirin.",
+  "okunan": "Ferrit halka, kablonun dışından akan yüksek frekansı keser. Kabloyu halkadan birkaç tur geçirin."
+ },
+ "swr-p4": {
+  "ekran": "Komşunuz şikâyet ederse önce gücü düşürüp deneyin. Bazen sorun yayında değil, onun cihazının içindedir.",
+  "okunan": "Komşunuz şikâyet ederse önce gücü düşürüp deneyin. Bazen sorun yayında değil, onun cihazının içindedir."
+ },
+ "kurulum-e1": {
+  "ekran": "Güç kaynağının içi, fişi çekilse bile bir süre elektrik tutar. Kapağını açmayın.",
+  "okunan": "Güç kaynağının içi, fişi çekilse bile bir süre elektrik tutar. Kapağını açmayın."
+ },
+ "kurulum-e2": {
+  "ekran": "Bütün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusuna asla bağlamayın.",
+  "okunan": "Bütün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusuna asla bağlamayın."
+ },
+ "kurulum-e3": {
+  "ekran": "Yayındaki antene dokunmak yakar. Güç ve frekans arttıkça antenden daha uzakta durun.",
+  "okunan": "Yayındaki antene dokunmak yakar. Güç ve frekans arttıkça antenden daha uzakta durun."
+ },
+ "kurulum-e4": {
+  "ekran": "Direğe çıkarken emniyet kemeri takın, yanınızda biri olsun. Yayının kapalı olduğundan emin olun.",
+  "okunan": "Direğe çıkarken emniyet kemeri takın, yanınızda biri olsun. Yayının kapalı olduğundan emin olun."
+ },
+ "anten-u1": {
+  "ekran": "Dikey anten her yöne yayın yapar. Dalgayı yatık gönderir, bu yüzden uzağa iyidir. Altına yere serilen teller ister.",
+  "okunan": "Dikey anten her yöne yayın yapar. Dalgayı yatık gönderir, bu yüzden uzağa iyidir. Altına yere serilen teller ister."
+ },
+ "anten-u2": {
+  "ekran": "Uçtan beslemeli tel, yarım dalga boyundadır. Kablo ortasından değil, ucundan bağlanır. Arada küçük bir transformatör vardır.",
+  "okunan": "Uçtan beslemeli tel, yarım dalga boyundadır. Kablo ortasından değil, ucundan bağlanır. Arada küçük bir transformatör vardır."
+ },
+ "anten-u3": {
+  "ekran": "Dipolün iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
+  "okunan": "Dipolün iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler."
+ },
+ "anten-u4": {
+  "ekran": "Anten uydurucu, vericiye 50 ohm gösterir. Anteni düzeltmez, kablodaki kayıp yerinde kalır.",
+  "okunan": "Anten uydurucu, vericiye elli om gösterir. Anteni düzeltmez, kablodaki kayıp yerinde kalır."
+ },
+ "log-1": {
+  "ekran": "Log, görüşme defteridir. Kiminle, ne zaman, hangi frekansta konuştuğunuzu yazarsınız.",
+  "okunan": "Log, görüşme defteridir. Kiminle, ne zaman, hangi frekansta konuştuğunuzu yazarsınız."
+ },
+ "log-2": {
+  "ekran": "Saat UTC yazılır. Türkiye saatinden üç saat geridir.",
+  "okunan": "Saat yu ti si yazılır. Türkiye saatinden üç saat geridir."
+ },
+ "log-3": {
+  "ekran": "Programlar kaydı ADIF dosyası olarak verir. Bütün log programları bu dosyayı okur.",
+  "okunan": "Programlar kaydı adif dosyası olarak verir. Bütün log programları bu dosyayı okur."
+ },
+ "log-4": {
+  "ekran": "Aynı dosyayı LoTW, eQSL ve QRZ’ye yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır.",
+  "okunan": "Aynı dosyayı el o ti dabılyu, i kyu es el ve kyu ar zete yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır."
+ },
+ "log-5": {
+  "ekran": "Bilgisayar bozulursa defter de gider. Dosyanın bir kopyasını başka yerde saklayın.",
+  "okunan": "Bilgisayar bozulursa defter de gider. Dosyanın bir kopyasını başka yerde saklayın."
+ },
+ "ftsekiz-01": {
+  "ekran": "FT8’de konuşmazsınız, bilgisayarlar kısa mesaj yollar. Kulağınızın duymadığı sinyali bile çözer.",
+  "okunan": "Ef te sekizde konuşmazsınız, bilgisayarlar kısa mesaj yollar. Kulağınızın duymadığı sinyali bile çözer."
+ },
+ "ftsekiz-02": {
+  "ekran": "Sıra 15 saniyede bir değişir. 15 saniye siz yollarsınız, 15 saniye karşı taraf.",
+  "okunan": "Sıra on beş saniyede bir değişir. On beş saniye siz yollarsınız, on beş saniye karşı taraf."
+ },
+ "ftsekiz-03": {
+  "ekran": "Bilgisayarın saati en çok bir saniye şaşabilir. Şaşarsa ekran boş kalır.",
+  "okunan": "Bilgisayarın saati en çok bir saniye şaşabilir. Şaşarsa ekran boş kalır."
+ },
+ "ftsekiz-04": {
+  "ekran": "Yayın türü her bantta USB’dir, 40 metrede bile.",
+  "okunan": "Yayın türü her bantta yu es bidir, kırk metrede bile."
+ },
+ "ftsekiz-05": {
+  "ekran": "Yeni cihazlarda tek bir USB kablosu yeter. Hem sesi hem komutları taşır.",
+  "okunan": "Yeni cihazlarda tek bir u es be kablosu yeter. Hem sesi hem komutları taşır."
+ },
+ "ftsekiz-06": {
+  "ekran": "Eski cihazlarda araya ses arabirimi girer. Bilgisayarın sesini mikrofon girişine uydurur.",
+  "okunan": "Eski cihazlarda araya ses arabirimi girer. Bilgisayarın sesini mikrofon girişine uydurur."
+ },
+ "ftsekiz-07": {
+  "ekran": "Sesi yavaş yavaş açın. ALC göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir.",
+  "okunan": "Sesi yavaş yavaş açın. A le ce göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir."
+ },
+ "ftsekiz-08": {
+  "ekran": "Bilgisayarın bildirim seslerini kapatın. Yoksa onlar da yayına çıkar.",
+  "okunan": "Bilgisayarın bildirim seslerini kapatın. Yoksa onlar da yayına çıkar."
+ },
+ "ftsekiz-09": {
+  "ekran": "Önce birkaç dakika yalnızca dinleyin. Kim nereden geliyor, bakın.",
+  "okunan": "Önce birkaç dakika yalnızca dinleyin. Kim nereden geliyor, bakın."
+ },
+ "ftsekiz-10": {
+  "ekran": "Şelalede boş bir yer seçin. Kendi yerinizde kalın, karşınızdakinin üstüne gitmeniz gerekmez.",
+  "okunan": "Şelalede boş bir yer seçin. Kendi yerinizde kalın, karşınızdakinin üstüne gitmeniz gerekmez."
+ },
+ "ftsekiz-11": {
+  "ekran": "Gücü düşük tutun, 20 ya da 30 watt çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır.",
+  "okunan": "Gücü düşük tutun, yirmi ya da otuz vat çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır."
+ },
+ "ftsekiz-12": {
+  "ekran": "RR73 gelince görüşme biter. Program sorar, kaydedin. Dosyayı sonra log defterinize alın.",
+  "okunan": "Ar ar yetmiş üç gelince görüşme biter. Program sorar, kaydedin. Dosyayı sonra log defterinize alın."
+ },
+ "bant-k1": {
+  "ekran": "DX cluster, duyulan istasyonların canlı listesidir. Çağrı işareti, frekans ve saat yazar.",
+  "okunan": "Di eks klastır, duyulan istasyonların canlı listesidir. Çağrı işareti, frekans ve saat yazar."
+ },
+ "bant-k2": {
+  "ekran": "Bir istasyonu duyunca siz de yazabilirsiniz. Kendinizi yazmayın, hoş karşılanmaz.",
+  "okunan": "Bir istasyonu duyunca siz de yazabilirsiniz. Kendinizi yazmayın, hoş karşılanmaz."
+ },
+ "bant-k3": {
+  "ekran": "PSK Reporter, sinyalinizi kimin duyduğunu haritada gösterir. FT8 ile bir kez çağırın, sonra haritaya bakın.",
+  "okunan": "Pe se ka riportır, sinyalinizi kimin duyduğunu haritada gösterir. Ef te sekiz ile bir kez çağırın, sonra haritaya bakın."
+ },
+ "bant-k4": {
+  "ekran": "WSPR ile görüşme yapılmaz. Birkaç wattla iki dakika yayın yaparsınız, dünya sizi nerede duyduğunu yazar.",
+  "okunan": "Visper ile görüşme yapılmaz. Birkaç vatla iki dakika yayın yaparsınız, dünya sizi nerede duyduğunu yazar."
  }
 }
