@@ -3405,11 +3405,11 @@
  },
  "log-7": {
   "ekran": "Log4OM ücretsizdir. Görüşmeyi yazar, LoTW, eQSL ve QRZ sitelerine kendisi yükler.",
-  "okunan": "Log for o em ücretsizdir. Görüşmeyi yazar. El o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine kendisi yükler."
+  "okunan": "Log for om ücretsizdir. Görüşmeyi yazar. El o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine kendisi yükler."
  },
  "log-8": {
-  "ekran": "FT8 görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız.",
-  "okunan": "Ef ti sekiz görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız."
+  "ekran": "WSJT-X’te gerekli ayarı bir kez yapın. Sonra her FT8 görüşmesi log defterine kendiliğinden düşer.",
+  "okunan": "Dabılyu es cey ti eks programında gerekli ayarı bir kez yapın. Sonra her ef ti sekiz görüşmesi log defterine kendiliğinden düşer."
  },
  "log-9": {
   "ekran": "Contest için ayrı program kullanılır. Bitince kayıtları ADIF ile asıl defterinize alırsınız.",
