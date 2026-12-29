@@ -3252,12 +3252,12 @@
   "okunan": "Harmonik, yayın frekansının katlarında çıkan istenmeyen sinyaldir. Yedi megahertzin ikincisi on dört, üçüncüsü yirmi bir megahertzdir."
  },
  "swr-p2": {
-  "ekran": "Alçak geçiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser. Vericiyle anten arasına takılır.",
-  "okunan": "Alçak geçiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser. Vericiyle anten arasına takılır."
+  "ekran": "Alçak geçiren filtre, sizin frekansınızı geçirir, üstündeki harmonikleri keser. Vericiyle anten arasına takılır.",
+  "okunan": "Alçak geçiren filtre, sizin frekansınızı geçirir, üstündeki harmonikleri keser. Vericiyle anten arasına takılır."
  },
  "swr-p3": {
-  "ekran": "Ferrit halka, kablonun dışından akan yüksek frekansı keser. Kabloyu halkadan birkaç tur geçirin.",
-  "okunan": "Ferrit halka, kablonun dışından akan yüksek frekansı keser. Kabloyu halkadan birkaç tur geçirin."
+  "ekran": "Ferrit halka, kablonun dışından akan parazit akımını keser. Kabloyu halkanın içinden üç dört kez dolayın.",
+  "okunan": "Ferrit halka, kablonun dışından akan parazit akımını keser. Kabloyu halkanın içinden üç dört kez dolayın."
  },
  "swr-p4": {
   "ekran": "Komşunuz şikâyet ederse önce gücü düşürüp deneyin. Bazen sorun yayında değil, onun cihazının içindedir.",
@@ -3268,8 +3268,8 @@
   "okunan": "Güç kaynağının içi, fişi çekilse bile bir süre elektrik tutar. Kapağını açmayın."
  },
  "kurulum-e2": {
-  "ekran": "Bütün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusuna asla bağlamayın.",
-  "okunan": "Bütün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusuna asla bağlamayın."
+  "ekran": "Cihazların hepsini tek bir toprak noktasına bağlayın. Doğalgaz borusu toprak yerine asla kullanılmaz.",
+  "okunan": "Cihazların hepsini tek bir toprak noktasına bağlayın. Doğalgaz borusu toprak yerine asla kullanılmaz."
  },
  "kurulum-e3": {
   "ekran": "Yayındaki antene dokunmak yakar. Güç ve frekans arttıkça antenden daha uzakta durun.",
@@ -3288,8 +3288,8 @@
   "okunan": "Uçtan beslemeli tel, yarım dalga boyundadır. Kablo ortasından değil, ucundan bağlanır. Arada küçük bir transformatör vardır."
  },
  "anten-u3": {
-  "ekran": "Dipolün iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
-  "okunan": "Dipolün iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler."
+  "ekran": "Dipol antenin iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
+  "okunan": "Dipol antenin iki kolu eştir, kablo ise eş değildir. Balun ikisini uyumlu yapar, kablonun yayın yapmasını önler."
  },
  "anten-u4": {
   "ekran": "Anten uydurucu, vericiye 50 ohm gösterir. Anteni düzeltmez, kablodaki kayıp yerinde kalır.",
@@ -3308,8 +3308,8 @@
   "okunan": "Programlar kaydı adif dosyası olarak verir. Bütün log programları bu dosyayı okur."
  },
  "log-4": {
-  "ekran": "Aynı dosyayı LoTW, eQSL ve QRZ’ye yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır.",
-  "okunan": "Aynı dosyayı el o ti dabılyu, i kyu es el ve kyu ar zete yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır."
+  "ekran": "Aynı dosya LoTW, eQSL ve QRZ sitelerine yüklenir. Karşı taraf da yüklediyse görüşme onaylanır.",
+  "okunan": "Aynı dosya, el o ti dabılyu, i kyu es el, ve kyu ar zet sitelerine yüklenir. Karşı taraf da yüklediyse görüşme onaylanır."
  },
  "log-5": {
   "ekran": "Bilgisayar bozulursa defter de gider. Dosyanın bir kopyasını başka yerde saklayın.",
@@ -3356,8 +3356,8 @@
   "okunan": "Şelalede boş bir yer seçin. Kendi yerinizde kalın, karşınızdakinin üstüne gitmeniz gerekmez."
  },
  "ftsekiz-11": {
-  "ekran": "Gücü düşük tutun, 20 ya da 30 watt çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır.",
-  "okunan": "Gücü düşük tutun, yirmi ya da otuz vat çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır."
+  "ekran": "Gücü az tutun, çoğu zaman 30 watt yeter. Yayın uzun sürdüğü için cihaz ısınır.",
+  "okunan": "Gücü az tutun, çoğu zaman otuz vatlık güç yeter. Yayın uzun sürdüğü için cihaz ısınır."
  },
  "ftsekiz-12": {
   "ekran": "RR73 gelince görüşme biter. Program sorar, kaydedin. Dosyayı sonra log defterinize alın.",
