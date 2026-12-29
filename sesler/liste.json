@@ -1592,6 +1592,51 @@
   "duyulan": "Ses denemesi özel çağrıyla yapılır. Konuşursunuz, sesiniz size geri gelir.",
   "deneme": 1
  },
+ "dijital-h1": {
+  "iz": "38183f75",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Hotspot evinizdeki küçücük bir jöledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "deneme": 1
+ },
+ "dijital-h2": {
+  "iz": "95ea60e4",
+  "puan": 0.917,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.8,
+  "duyulan": "Önce de MR numaranızı alın, sonra Brand Meister sitesinde hotspot için bir şifre belirleyin.",
+  "deneme": 3
+ },
+ "dijital-h3": {
+  "iz": "581ca29a",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Hotspot ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın yan yana duruyorlar.",
+  "deneme": 1
+ },
+ "dijital-h4": {
+  "iz": "0ea77469",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Eko link ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir jöleye bağlanıp oradan yayına çıkarsınız.",
+  "deneme": 1
+ },
+ "dijital-h5": {
+  "iz": "6cc1dfa3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Eko link önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır.",
+  "deneme": 1
+ },
  "dj-1": {
   "iz": "0c25c32f",
   "puan": 0.971,
@@ -1870,6 +1915,51 @@
   "sure": 5.4,
   "duyulan": "Kondansatör de tersidir. Paralel bağlılar toplanır, seri bağlanınca toplam azalır.",
   "deneme": 1
+ },
+ "elektronik-16": {
+  "iz": "60dcc340",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Pilin akımı hep aynı yöne gider, buna doğru akım denir. Trizin akımı saniyede 50 kez gidip girer, buna alternatif akım denir.",
+  "deneme": 1
+ },
+ "elektronik-17": {
+  "iz": "9e2945b6",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.9,
+  "duyulan": "Prizdeki 230 volt etkin değerdir. Tepe değeri bunun 1,41 katıdır. Yaklaşık 325 volt.",
+  "deneme": 1
+ },
+ "elektronik-18": {
+  "iz": "1b281fd4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 7.0,
+  "duyulan": "Transformatörde gerilim sarım sayısıyla birlikte değişir. Sarım 5'te 1'e inerse gerilim de 5'te 1'e iner.",
+  "deneme": 2
+ },
+ "elektronik-19": {
+  "iz": "7e73ca8f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Zener diyot gerilimi sabit tutar. Gelen gerilim yükselse de çıkış aynı kalır.",
+  "deneme": 1
+ },
+ "elektronik-20": {
+  "iz": "01ac0f22",
+  "puan": 0.797,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "dBm, gücü 1 mW'a göre anlatır. 1 W 30 dBm, 100 W 50 dBm eder.",
+  "deneme": 3
  },
  "foxhunt-01": {
   "iz": "da301283",
@@ -3032,6 +3122,42 @@
   "duyulan": "Demodülatör sinyalin içindeki sesi ayırır. Üpselteş de onu hoparlöre verir.",
   "deneme": 1
  },
+ "ici-k1": {
+  "iz": "6adc1899",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.4,
+  "duyulan": "Yayın kodu 3 işarettir. İlki yayının türünü, ikincisi sinyalin biçimini, üçüncüsü ne taşıdığını söyler.",
+  "deneme": 1
+ },
+ "ici-k2": {
+  "iz": "e3d10b5b",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Abiramors'tur. İlk açif yan bant, bir açıp kapama, sonra kulakla dinlenen telgraf demektir.",
+  "deneme": 1
+ },
+ "ici-k3": {
+  "iz": "46d5aca3",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Y3E, SS bir konuşmadır. Y tek yan bant, 3 analog ses, e-telefon demektir.",
+  "deneme": 3
+ },
+ "ici-k4": {
+  "iz": "8dadcf39",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "F3E, FM konuşmadır. A3E ise AM konuşmadır. Yalnızca ilk harf değişir.",
+  "deneme": 1
+ },
  "ici-m1": {
   "iz": "07eae4be",
   "puan": 1.0,
@@ -3121,6 +3247,42 @@
   "sure": 4.7,
   "duyulan": "Çıkış filtresi harmonik yeri keser, antene yalnızca istenen frekans gider.",
   "deneme": 1
+ },
+ "ici-y1": {
+  "iz": "ac6929e5",
+  "puan": 0.925,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Aslında Fükserdeç hiç durmadan çalışır. Ses bozulmaz ama gücün çoğu ısıya gider.",
+  "deneme": 3
+ },
+ "ici-y2": {
+  "iz": "8947477b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "B sınıfında iki transistör sırayla çalışır. Biri dalganın üstünü, öteki altını yükseltir. Daha az ısınır.",
+  "deneme": 1
+ },
+ "ici-y3": {
+  "iz": "63aa60e3",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "ABES sınıfı ikisinin arasıdır. SSB vericilerinde kullanılır çünkü sesi bozmaz.",
+  "deneme": 1
+ },
+ "ici-y4": {
+  "iz": "7bfd99ab",
+  "puan": 0.953,
+  "son": 0.857,
+  "tohum": 42,
+  "sure": 7.3,
+  "duyulan": "C sınıfı dalganın yalnızca tepesinde çalışır. En az o sınır ama en çok harmoniyi o üretir. FM ve Morse'da kullanılır.",
+  "deneme": 3
  },
  "id-0": {
   "iz": "d5c714fe",
@@ -3402,12 +3564,12 @@
   "deneme": 1
  },
  "kim-03": {
-  "iz": "ac08d53d",
-  "puan": 0.863,
+  "iz": "4ee1c93f",
+  "puan": 0.889,
   "son": 1.0,
   "tohum": 7,
-  "sure": 2.8,
-  "duyulan": "XYL bir telsizcinin eşidir.",
+  "sure": 3.2,
+  "duyulan": "XYL bir amatör telsizcinin eşidir.",
   "deneme": 3
  },
  "kim-04": {
@@ -3769,6 +3931,51 @@
   "sure": 4.9,
   "duyulan": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir.",
   "deneme": 1
+ },
+ "kurulum-l1": {
+  "iz": "13f0ec3b",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Önce halkayı kabloya geçirin. En çok unutulan iş bu duş. Sonra dış kılıfı soyun.",
+  "deneme": 1
+ },
+ "kurulum-l2": {
+  "iz": "42c6ed1f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Örgüyü ince bir kat kalaylayın. Düz dursun, tel tel kalmasın.",
+  "deneme": 1
+ },
+ "kurulum-l3": {
+  "iz": "3a63f4f0",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Ortadaki iletkini açın, fişi çevirerek takın. İletken iğnenin ucundan görünmeli.",
+  "deneme": 1
+ },
+ "kurulum-l4": {
+  "iz": "2a9013d9",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Dört delikten örgüyü uçtan iğneyi vehimleyin. Havya güçlü, ucu geniş olsun.",
+  "deneme": 1
+ },
+ "kurulum-l5": {
+  "iz": "febf5576",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.4,
+  "duyulan": "Multimetre ile ölçün. İğne ile gövde birbirine değmemeli. Kablamın iki ucundaki iğneler ise birbirine bağlı olmalı.",
+  "deneme": 2
  },
  "log-1": {
   "iz": "3b56489b",
@@ -4408,6 +4615,69 @@
   "sure": 5.5,
   "duyulan": "UTC günü Türkiye'de gece saat 3'te değişir. 10 görüşme aynı UTC gününde olmalı.",
   "deneme": 3
+ },
+ "programla-1": {
+  "iz": "e82a37d2",
+  "puan": 0.988,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Hafıza, sık kullandığınız frekansların listesidir. Bir kez yazarsınız, sonra düğmeyi çevirince geliş.",
+  "deneme": 1
+ },
+ "programla-2": {
+  "iz": "fb0836f5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Röle için 3 bilgi gerekir, çıkış frekansı, kaydırma ve ton.",
+  "deneme": 1
+ },
+ "programla-3": {
+  "iz": "22abe3b6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.4,
+  "duyulan": "Rölesiz konuşma için yalnızca frekans yeter, kaydırma ve ton kapalı kalır.",
+  "deneme": 1
+ },
+ "programla-4": {
+  "iz": "03f600ee",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Çörp programı birçok markanın cihazını bilgisayardan programlar. Uygun kablo gerekir.",
+  "deneme": 1
+ },
+ "programla-5": {
+  "iz": "96bac4f5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Önce cihazın içindekini bilgisayara alın ve saklayın. Bir şey bozulursa bu dosyayla geri dönersiniz.",
+  "deneme": 1
+ },
+ "programla-6": {
+  "iz": "b2c80afc",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.7,
+  "duyulan": "Satırları doldurun, frekens, ad, kaydırma ve ton. Her satır bir hafızadır.",
+  "deneme": 1
+ },
+ "programla-7": {
+  "iz": "8796c25b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Bitince cihaza geri yollayın. Yazma sürerken kabloyu çekmeyin, cihazı kapatmayın.",
+  "deneme": 1
  },
  "ps-0": {
   "iz": "82e08bc7",
