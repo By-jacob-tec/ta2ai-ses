@@ -2776,16 +2776,16 @@
   "okunan": "Aynı frekansta iki kişi konuşursa, ikisi de anlaşılmaz."
  },
  "tanitim-n68a": {
-  "ekran": "QRN ne demek?",
-  "okunan": "Kyu ar en ne demek?"
+  "ekran": "Telsizdeki parazit nereden gelir?",
+  "okunan": "Telsizdeki parazit nereden gelir?"
  },
  "tanitim-n68b": {
   "ekran": "Sizde parazit en çok ne zaman artıyor?",
   "okunan": "Sizde parazit en çok ne zaman artıyor?"
  },
  "tanitim-n69a": {
-  "ekran": "QSB ne demek?",
-  "okunan": "Kyu es bi ne demek?"
+  "ekran": "Sinyal neden bir gelip bir gidiyor?",
+  "okunan": "Sinyal neden bir gelip bir gidiyor?"
  },
  "tanitim-n69b": {
   "ekran": "Siz bunu en çok hangi bantta duyuyorsunuz?",
@@ -2840,8 +2840,8 @@
   "okunan": "Morsa yeni başlayan bunu gönderir, karşısındaki yavaşlar."
  },
  "tanitim-n74a": {
-  "ekran": "QRQ ne demek?",
-  "okunan": "Kyu ar kyu ne demek?"
+  "ekran": "Morsu hızlandırmak için ne gönderilir?",
+  "okunan": "Morsu hızlandırmak için ne gönderilir?"
  },
  "tanitim-n74b": {
   "ekran": "Siz morsu ne kadar hızlı anlıyorsunuz?",
@@ -2852,8 +2852,8 @@
   "okunan": "Morsu iyi bilenler bunu gönderir, karşısındaki hızlanır."
  },
  "tanitim-n75a": {
-  "ekran": "QRL ne demek?",
-  "okunan": "Kyu ar el ne demek?"
+  "ekran": "Frekans doluysa ne gönderilir?",
+  "okunan": "Frekans doluysa ne gönderilir?"
  },
  "tanitim-n75b": {
   "ekran": "Siz çağrıdan önce soruyor musunuz?",
@@ -2864,8 +2864,8 @@
   "okunan": "Soru olarak da gönderilir: Bu frekans dolu mu?"
  },
  "tanitim-n76a": {
-  "ekran": "QRV ne demek?",
-  "okunan": "Kyu ar vi ne demek?"
+  "ekran": "Hazır olduğunuz nasıl söylenir?",
+  "okunan": "Hazır olduğunuz nasıl söylenir?"
  },
  "tanitim-n76b": {
   "ekran": "Siz akşamları hangi bantta oluyorsunuz?",
@@ -2876,8 +2876,8 @@
   "okunan": "Akşam kırk metrede hazırım, diye arkadaşınıza haber verirsiniz."
  },
  "tanitim-n77a": {
-  "ekran": "QRX ne demek?",
-  "okunan": "Kyu ar eks ne demek?"
+  "ekran": "Görüşürken bir işiniz çıkarsa ne dersiniz?",
+  "okunan": "Görüşürken bir işiniz çıkarsa ne dersiniz?"
  },
  "tanitim-n77b": {
   "ekran": "Sizin görüşmenizi en çok ne bölüyor?",
@@ -2888,8 +2888,8 @@
   "okunan": "Kapı çaldı. Karşınızdaki frekansta sizi bekler."
  },
  "tanitim-n78a": {
-  "ekran": "QRT ne demek?",
-  "okunan": "Kyu ar ti ne demek?"
+  "ekran": "Telsizi kapatmadan önce ne söylenir?",
+  "okunan": "Telsizi kapatmadan önce ne söylenir?"
  },
  "tanitim-n78b": {
   "ekran": "Siz telsizi en geç saat kaçta kapattınız?",
@@ -2900,8 +2900,8 @@
   "okunan": "Bunu söyleyen istasyonu artık çağırmayın, telsizini kapatıyor."
  },
  "tanitim-n79a": {
-  "ekran": "QTR ne demek?",
-  "okunan": "Kyu, ti, ar ne demek?"
+  "ekran": "Telsizde tam saat nasıl sorulur?",
+  "okunan": "Telsizde tam saat nasıl sorulur?"
  },
  "tanitim-n79b": {
   "ekran": "Siz saatinizi nereden ayarlıyorsunuz?",
@@ -2912,8 +2912,8 @@
   "okunan": "Kayıt defterine saat her zaman yu ti si yazılır."
  },
  "tanitim-n80a": {
-  "ekran": "QRG ne demek?",
-  "okunan": "Kyu ar ci ne demek?"
+  "ekran": "Telsizde tam frekans nasıl sorulur?",
+  "okunan": "Telsizde tam frekans nasıl sorulur?"
  },
  "tanitim-n80b": {
   "ekran": "Sizin en sevdiğiniz frekans hangisi?",
@@ -2928,16 +2928,16 @@
   "okunan": "Kyu es ti ne demek?"
  },
  "tanitim-n81b": {
-  "ekran": "Siz hiç telsizden bülten dinlediniz mi?",
-  "okunan": "Siz hiç telsizden bülten dinlediniz mi?"
+  "ekran": "Siz telsizden bülten dinlediniz mi?",
+  "okunan": "Siz telsizden bülten dinlediniz mi?"
  },
  "tanitim-n81c": {
-  "ekran": "Herkese birden seslenir, cevap beklemez.",
-  "okunan": "Herkese birden seslenir, cevap beklemez."
+  "ekran": "Herkese birden seslenilir, cevap beklenmez.",
+  "okunan": "Herkese birden seslenilir, cevap beklenmez."
  },
  "tanitim-n82a": {
-  "ekran": "QRU ne demek?",
-  "okunan": "Kyu ar yu ne demek?"
+  "ekran": "Söyleyecekleriniz bitince ne dersiniz?",
+  "okunan": "Söyleyecekleriniz bitince ne dersiniz?"
  },
  "tanitim-n82b": {
   "ekran": "Siz görüşmeyi nasıl bitiriyorsunuz?",
@@ -2956,8 +2956,8 @@
   "okunan": "Siz en çok hangisini duyuyorsunuz?"
  },
  "tanitim-n84a": {
-  "ekran": "Amatör telsizciler neden birbirine kart yollar?",
-  "okunan": "Amatör telsizciler neden birbirine kart yollar?"
+  "ekran": "İki amatör neden birbirine kart yollar?",
+  "okunan": "İki amatör neden birbirine kart yollar?"
  },
  "tanitim-n84b": {
   "ekran": "Size en uzak kart nereden geldi?",
@@ -3012,8 +3012,8 @@
   "okunan": "Siz kaç ülkeyi onaylattınız?"
  },
  "tanitim-n91a": {
-  "ekran": "eQSL nedir?",
-  "okunan": "İ kyu es el nedir?"
+  "ekran": "Kart postaya verilmeden nasıl gider?",
+  "okunan": "Kart postaya verilmeden nasıl gider?"
  },
  "tanitim-n91b": {
   "ekran": "Siz kâğıt kartı mı, ekrandaki kartı mı seviyorsunuz?",
