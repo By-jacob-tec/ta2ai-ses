@@ -2250,13 +2250,13 @@
   "deneme": 3
  },
  "ftsekiz-14": {
-  "iz": "771d4c48",
-  "puan": 0.956,
+  "iz": "1a00ebad",
+  "puan": 0.969,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 5.9,
-  "duyulan": "Ert itibari iki nota ile yazı yollaş, saat ayarı istemez, yazdığınız harf harf karşı ekrana düşer.",
-  "deneme": 3
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "İki nota ile yazı yollamaya RTTY denir. Saat ayarı istemez. Harfler karşı ekrana tek tek düşer.",
+  "deneme": 1
  },
  "ftsekiz-15": {
   "iz": "385e2cf2",
