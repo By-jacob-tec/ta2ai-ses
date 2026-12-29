@@ -3348,22 +3348,22 @@
   "deneme": 1
  },
  "kurulum-k2": {
-  "iz": "6c679f87",
-  "puan": 0.961,
+  "iz": "0d3f8748",
+  "puan": 0.978,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.7,
-  "duyulan": "P-259 fiştir, kablonun ucuna takılır. SO-239 yuvadır, tesisin arkasında durur.",
+  "sure": 6.1,
+  "duyulan": "P-259 fiştir. Kablonun ucuna takılır. SO-239 yuvadır. Cihazın arkasında durur.",
   "deneme": 1
  },
  "kurulum-k3": {
-  "iz": "24a1e9e6",
+  "iz": "766d7b04",
   "puan": 0.963,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 8.1,
-  "duyulan": "SM küçüktür, eritelsizlerinde bulunur ve nece çeyrek tur çevrilince kilitlenir. En tipi suya dayanır, yüksek frekansta iyidir.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 9.6,
+  "duyulan": "SMA küçük konnektördür. Elde taşınan tesislerde bulunur. BNC çeyrek tur çevrilince kilitlenir. N tipi suya dayanır, yüksek frekansta iyidir.",
+  "deneme": 2
  },
  "kurulum-k4": {
   "iz": "064c45e7",
@@ -4815,12 +4815,12 @@
   "deneme": 1
  },
  "swr-o3": {
-  "iz": "ed2b8ec6",
-  "puan": 0.974,
+  "iz": "eddab619",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.8,
-  "duyulan": "Nano ve Enay'a yayın yapan bir tesis bağlamayın, bozulur. Önce kalibredin, sonra anteni takın.",
+  "sure": 6.3,
+  "duyulan": "Nano ve en ayı yayın yapan cihaza bağlamayın bozulur. Önce kalibrasyonunu yapın, sonra anteni takın.",
   "deneme": 1
  },
  "swr-o4": {
