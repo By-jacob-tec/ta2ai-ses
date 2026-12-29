@@ -3825,12 +3825,12 @@
   "deneme": 3
  },
  "log-7": {
-  "iz": "5901b3c7",
-  "puan": 0.846,
+  "iz": "693820be",
+  "puan": 0.824,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 6.7,
-  "duyulan": "LogForum ücretsizdir. Görüşmeyi yazar, elotw, iqsl ve qrz sitelerine kendisi yükler.",
+  "tohum": 42,
+  "sure": 7.8,
+  "duyulan": "Log4on görüşmeyi yazar. Gerekli ayarları yapınca, LOTW, IQSL ve QRZ sitelerine kendisi gönderir.",
   "deneme": 3
  },
  "log-8": {
@@ -3987,13 +3987,13 @@
   "deneme": 1
  },
  "n1mm-01": {
-  "iz": "91c25332",
-  "puan": 0.963,
+  "iz": "4eafead7",
+  "puan": 0.952,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.7,
-  "duyulan": "Enbil MM Contest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz.",
-  "deneme": 1
+  "sure": 4.4,
+  "duyulan": "M1MM, Contest için yapılmış bir log programıdır. Günlük defter olarak kullanılmaz.",
+  "deneme": 3
  },
  "n1mm-02": {
   "iz": "512331a2",
