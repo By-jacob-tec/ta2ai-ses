@@ -3464,8 +3464,8 @@
   "okunan": "Yayın kodu üç işarettir. İlki yayının türünü, ikincisi sinyalin biçimini, üçüncüsü ne taşıdığını söyler."
  },
  "ici-k2": {
-  "ekran": "A1A morstur. İlk A çift yan bant, 1 açıp kapama, son A kulakla dinlenen telgraf demektir.",
-  "okunan": "A bir a morstur. İlk a çift yan bant, bir açıp kapama, son a kulakla dinlenen telgraf demektir."
+  "ekran": "A1A, mors demektir. Baştaki A çift yan bandı, 1 açıp kapamayı, sondaki A kulakla dinlenen telgrafı gösterir.",
+  "okunan": "A, bir, a, mors demektir. Baştaki a çift yan bandı, bir açıp kapamayı, sondaki a kulakla dinlenen telgrafı gösterir."
  },
  "ici-k3": {
   "ekran": "J3E, SSB konuşmadır. J tek yan bant, 3 analog ses, E telefon demektir.",
@@ -3476,8 +3476,8 @@
   "okunan": "Fe üç e, ef em konuşmadır. A üç e ise a em konuşmadır. Yalnızca ilk harf değişir."
  },
  "ici-y1": {
-  "ekran": "A sınıfı yükselteç hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider.",
-  "okunan": "A sınıfı yükselteç hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider."
+  "ekran": "Yükselteç A sınıfıysa hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider.",
+  "okunan": "Yükselteç A sınıfıysa hiç durmadan çalışır. Ses bozulmaz, ama gücün çoğu ısıya gider."
  },
  "ici-y2": {
   "ekran": "B sınıfında iki transistör sırayla çalışır. Biri dalganın üstünü, öteki altını yükseltir. Daha az ısınır.",
@@ -3488,8 +3488,8 @@
   "okunan": "A be sınıfı ikisinin arasıdır. Es es bi vericilerinde kullanılır, çünkü sesi bozmaz."
  },
  "ici-y4": {
-  "ekran": "C sınıfı dalganın yalnızca tepesinde çalışır. En az o ısınır, ama en çok harmoniği o üretir. FM ve morsta kullanılır.",
-  "okunan": "Ce sınıfı dalganın yalnızca tepesinde çalışır. En az o ısınır, ama en çok harmoniği o üretir. Ef em ve morsta kullanılır."
+  "ekran": "C sınıfı dalganın yalnızca tepesinde çalışır. En az ısınan odur, ama en çok harmoniği de o üretir. FM ve morsta kullanılır.",
+  "okunan": "Ce sınıfı dalganın yalnızca tepesinde çalışır. En az ısınan odur, ama en çok harmoniği de o üretir. Ef em ve morsta kullanılır."
  },
  "elektronik-16": {
   "ekran": "Pilin akımı hep aynı yöne gider, buna doğru akım denir. Prizin akımı saniyede 50 kez gidip gelir, buna alternatif akım denir.",
@@ -3560,8 +3560,8 @@
   "okunan": "Multimetreyle ölçün. İğne ile gövde birbirine değmemeli. Kablonun iki ucundaki iğneler ise birbirine bağlı olmalı."
  },
  "dijital-h1": {
-  "ekran": "Hotspot, evinizdeki küçücük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
-  "okunan": "Hatspat, evinizdeki küçücük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar."
+  "ekran": "Hotspot, evinizde duran küçük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "okunan": "Hatspat, evinizde duran küçük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar."
  },
  "dijital-h2": {
   "ekran": "Önce DMR numaranızı alın. Sonra BrandMeister sitesinde hotspot için bir şifre belirleyin.",
