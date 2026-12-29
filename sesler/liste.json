@@ -4860,13 +4860,22 @@
   "deneme": 1
  },
  "tanitim-n46b": {
-  "iz": "8c630b2c",
-  "puan": 0.962,
+  "iz": "99d65422",
+  "puan": 0.947,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 2.8,
+  "duyulan": "Siz öyle de en son kime konuştunuz?",
+  "deneme": 3
+ },
+ "tanitim-n46c": {
+  "iz": "0fb1ff8c",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 2.2,
-  "duyulan": "Rölede ilk yiminle konuştunuz.",
-  "deneme": 2
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Rölede size ilk kim cevap verdi?",
+  "deneme": 1
  },
  "tanitim-n47a": {
   "iz": "5a839a7e",
@@ -5220,12 +5229,21 @@
   "deneme": 1
  },
  "tanitim-n64c": {
-  "iz": "ee86e512",
-  "puan": 0.78,
-  "son": 0.929,
+  "iz": "2f655e86",
+  "puan": 0.847,
+  "son": 1.0,
   "tohum": 7,
-  "sure": 3.6,
-  "duyulan": "Q, T, H, Barton. Yani ben Barton'dayım.",
+  "sure": 3.2,
+  "duyulan": "QTH Ankara, yani ben Ankara'dayım.",
+  "deneme": 3
+ },
+ "tanitim-n64d": {
+  "iz": "5f26a87e",
+  "puan": 0.897,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "QTH Ankara deyince Ankara'dayım demiş olursunuz.",
   "deneme": 3
  },
  "tanitim-n65a": {
