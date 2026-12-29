@@ -4383,31 +4383,31 @@
   "deneme": 1
  },
  "morsogren-6": {
-  "iz": "8238376a",
-  "puan": 0.955,
-  "son": 1.0,
-  "tohum": 21,
-  "sure": 5.4,
-  "duyulan": "Straight Maniple de kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
-  "deneme": 3
- },
- "morsogren-7": {
-  "iz": "e73cd8cb",
-  "puan": 1.0,
-  "son": 1.0,
-  "tohum": 7,
-  "sure": 4.2,
-  "duyulan": "Ayambik maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
-  "deneme": 1
- },
- "morsogren-8": {
-  "iz": "34c3d403",
-  "puan": 0.972,
+  "iz": "3c0ea5f7",
+  "puan": 0.985,
   "son": 1.0,
   "tohum": 7,
   "sure": 5.2,
-  "duyulan": "Ayambik Maniple için Keyer gerekir. Keyer, seslerin boyunu ve arasını kendisi ayarlar.",
+  "duyulan": "Stray manipüle de kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
   "deneme": 1
+ },
+ "morsogren-7": {
+  "iz": "2fd5695d",
+  "puan": 0.949,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Yan Big Maniple iki yana basılır. Bir yanı kısa, öteki yanı uzun ses verir.",
+  "deneme": 2
+ },
+ "morsogren-8": {
+  "iz": "419ae367",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.1,
+  "duyulan": "Yambik Maniple için keyir gerekir. Keyir, seslerin boyunu ve arasını kendisi ayarlar.",
+  "deneme": 3
  },
  "n1mm-01": {
   "iz": "4eafead7",
