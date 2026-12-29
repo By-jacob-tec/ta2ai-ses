@@ -45,12 +45,12 @@
   "deneme": 1
  },
  "anten-u3": {
-  "iz": "628c734d",
-  "puan": 0.966,
+  "iz": "9b9995ea",
+  "puan": 0.978,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.4,
-  "duyulan": "Diporun iki kolu eştir, kablo ise eş değildir. Balon ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
+  "sure": 6.6,
+  "duyulan": "Dipol antenin iki kolu eşdir, kablo ise eş değildir. Balın ikisini uyumlu yapar, kablonun yayın yapmasını önler.",
   "deneme": 1
  },
  "anten-u4": {
@@ -2223,12 +2223,12 @@
   "deneme": 1
  },
  "ftsekiz-11": {
-  "iz": "f86fac0d",
-  "puan": 0.967,
+  "iz": "bd5ed547",
+  "puan": 0.978,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.4,
-  "duyulan": "Gücü düşüp tutun. 20 ya da 30 saat çoğu zaman yeter. Yayın uzun sürdüğü için cihaz ısınır.",
+  "sure": 5.1,
+  "duyulan": "Gücü az tutun, çoğu zaman 30 wattlık güç yeter. Yayın uzun sürdüğü için cihaz ısınır.",
   "deneme": 1
  },
  "ftsekiz-12": {
@@ -3636,12 +3636,12 @@
   "deneme": 1
  },
  "kurulum-e2": {
-  "iz": "e9df6945",
-  "puan": 0.97,
+  "iz": "dd3f43ea",
+  "puan": 1.0,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.2,
-  "duyulan": "3'ün cihazların gövdesini tek bir toprak noktasına bağlayın. Doğalgaz borusunu asla bağlamayın.",
+  "sure": 6.3,
+  "duyulan": "Cihazların hepsini tek bir toprak noktasına bağlayın. Doğalgaz borusu toprak yerine asla kullanılmaz.",
   "deneme": 1
  },
  "kurulum-e3": {
@@ -3753,12 +3753,12 @@
   "deneme": 1
  },
  "log-4": {
-  "iz": "0b110d63",
-  "puan": 0.861,
+  "iz": "0d2b1c6e",
+  "puan": 0.862,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 6.9,
-  "duyulan": "Aynı dosyayı LOTW-IQS-LVQRZT'e yüklersiniz. Karşı taraf da yüklediyse görüşme onaylanır.",
+  "tohum": 7,
+  "sure": 7.7,
+  "duyulan": "Aynı dosya, elotw, iqsl ve qrz sitelerine yüklenir. Karşı tarafta yüklediyse görüşme onaylanır.",
   "deneme": 3
  },
  "log-5": {
@@ -5238,21 +5238,21 @@
   "deneme": 3
  },
  "swr-p2": {
-  "iz": "4ba7425d",
-  "puan": 0.966,
+  "iz": "90e34c88",
+  "puan": 0.99,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 6.2,
-  "duyulan": "Altak getiren filtre, yayınınızı bırakır, üstündeki harmonikleri keser, verici ile anten arasına takılır.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 6.5,
+  "duyulan": "Alçak geçiren filtre sizin frekansınızı geçirir, üstündeki harmonikleri keser, verici ile anten arasına takılır.",
+  "deneme": 2
  },
  "swr-p3": {
-  "iz": "3fe32817",
-  "puan": 0.975,
+  "iz": "3b22e015",
+  "puan": 0.989,
   "son": 0.929,
   "tohum": 7,
-  "sure": 4.8,
-  "duyulan": "Ferrit halka, kablonun dışından akan yüksek fekanslı keser, kabloyu halkadan birkaç tuz geçirin.",
+  "sure": 5.3,
+  "duyulan": "Ferit halka kablonun dışından akan parazit akımını keser. Kabloyu halkanın içinden 3-4 kez olayın.",
   "deneme": 1
  },
  "swr-p4": {
