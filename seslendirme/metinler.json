@@ -3548,16 +3548,16 @@
   "okunan": "Örgüyü ince bir kat kalaylayın. Düz dursun, tel tel kalmasın."
  },
  "kurulum-l3": {
-  "ekran": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, iğnenin ucundan görünmeli.",
-  "okunan": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, iğnenin ucundan görünmeli."
+  "ekran": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, fişin orta ucundan görünmeli.",
+  "okunan": "Ortadaki iletkeni açın, fişi çevirerek takın. İletken, fişin orta ucundan görünmeli."
  },
  "kurulum-l4": {
-  "ekran": "Dört delikten örgüyü, uçtan iğneyi lehimleyin. Havya güçlü, ucu geniş olsun.",
-  "okunan": "Dört delikten örgüyü, uçtan iğneyi lehimleyin. Havya güçlü, ucu geniş olsun."
+  "ekran": "Dört delikten örgüyü, uçtan da ortadaki iletkeni lehimleyin. Havya güçlü, ucu geniş olsun.",
+  "okunan": "Dört delikten örgüyü, uçtan da ortadaki iletkeni lehimleyin. Havya güçlü, ucu geniş olsun."
  },
  "kurulum-l5": {
-  "ekran": "Multimetreyle ölçün. İğne ile gövde birbirine değmemeli. Kablonun iki ucundaki iğneler ise birbirine bağlı olmalı.",
-  "okunan": "Multimetreyle ölçün. İğne ile gövde birbirine değmemeli. Kablonun iki ucundaki iğneler ise birbirine bağlı olmalı."
+  "ekran": "Multimetrenin problarını fişin orta ucuna ve gövdesine değdirin, bağlantı olmamalı. Sonra iki fişin orta uçlarını ölçün, bağlı olmalı.",
+  "okunan": "Multimetrenin problarını fişin orta ucuna ve gövdesine değdirin, bağlantı olmamalı. Sonra iki fişin orta uçlarını ölçün, bağlı olmalı."
  },
  "dijital-h1": {
   "ekran": "Hotspot, evinizde duran küçük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
@@ -3578,5 +3578,49 @@
  "dijital-h5": {
   "ekran": "EchoLink önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır.",
   "okunan": "Eko link önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır."
+ },
+ "hotspot-1": {
+  "ekran": "Hotspot, evinizde duran küçük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar.",
+  "okunan": "Hatspat, evinizde duran küçük bir röledir. Elinizdeki cihazı internet üzerinden dünyaya bağlar."
+ },
+ "hotspot-2": {
+  "ekran": "Hotspotun yayını çok zayıftır, evin içine yeter. Uzağa giden yol internettir, internet kesilirse susar.",
+  "okunan": "Hatspatın yayını çok zayıftır, evin içine yeter. Uzağa giden yol internettir, internet kesilirse susar."
+ },
+ "hotspot-3": {
+  "ekran": "Önce DMR numaranızı alın. Sonra BrandMeister sitesinde hotspot için bir şifre belirleyin.",
+  "okunan": "Önce di em ar numaranızı alın. Sonra bırend mayster sitesinde hatspat için bir şifre belirleyin."
+ },
+ "hotspot-4": {
+  "ekran": "Hotspot ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın, yan yana duruyorlar.",
+  "okunan": "Hatspat ile cihazınız aynı frekansta ve aynı renk kodunda olmalı. Cihazın gücünü en düşüğe alın, yan yana duruyorlar."
+ },
+ "hotspot-5": {
+  "ekran": "İlk deneme için Parrot numarasına konuşun. Mandalı bırakınca sesinizi size geri okur.",
+  "okunan": "İlk deneme için perıt numarasına konuşun. Mandalı bırakınca sesinizi size geri okur."
+ },
+ "hotspot-6": {
+  "ekran": "Sonra bir konuşma grubu seçin. Türkiye genel çağrı grubu 286’dır. Önce dinleyin, boşsa çağırın.",
+  "okunan": "Sonra bir konuşma grubu seçin. Türkiye genel çağrı grubu iki yüz seksen altıdır. Önce dinleyin, boşsa çağırın."
+ },
+ "echolink-1": {
+  "ekran": "EchoLink ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir röleye bağlanıp oradan yayına çıkarsınız.",
+  "okunan": "Eko link ile telefondan ya da bilgisayardan konuşursunuz. Uzaktaki bir röleye bağlanıp oradan yayına çıkarsınız."
+ },
+ "echolink-2": {
+  "ekran": "EchoLink önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır.",
+  "okunan": "Eko link önce belgenizi görmek ister. Çağrı işaretiniz onaylanınca açılır."
+ },
+ "echolink-3": {
+  "ekran": "Listeden bir röle ya da konferans seçin ve bağlanın. Önce dinleyin, boşsa çağrı işaretinizi söyleyin.",
+  "okunan": "Listeden bir röle ya da konferans seçin ve bağlanın. Önce dinleyin, boşsa çağrı işaretinizi söyleyin."
+ },
+ "echolink-4": {
+  "ekran": "Konuşma düğmesine basınca bir saniye bekleyin. Uzaktaki röle geç açılır, ilk söz kesilmesin.",
+  "okunan": "Konuşma düğmesine basınca bir saniye bekleyin. Uzaktaki röle geç açılır, ilk söz kesilmesin."
+ },
+ "echolink-5": {
+  "ekran": "Karşı uçta gerçek bir röle yayın yapar. Kurallar havadaki gibidir, çağrı işaretinizi söyleyin.",
+  "okunan": "Karşı uçta gerçek bir röle yayın yapar. Kurallar havadaki gibidir, çağrı işaretinizi söyleyin."
  }
 }
