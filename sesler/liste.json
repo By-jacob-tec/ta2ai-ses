@@ -3815,6 +3815,42 @@
   "duyulan": "Bilgisayar bozulursa defter de gider. Dosyanın bir kopyasını başka yerde saklayın.",
   "deneme": 1
  },
+ "log-6": {
+  "iz": "339f94a9",
+  "puan": 0.978,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 7.0,
+  "duyulan": "Hem Radio Dölüks tek pakettir. Cihazı yönetir görüşmeyi yazar, ücretlidir, satın almadan 30 gün denenir.",
+  "deneme": 3
+ },
+ "log-7": {
+  "iz": "43d9369a",
+  "puan": 0.83,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 7.7,
+  "duyulan": "Logforge, o en ücretsizdir. Görüşmeyi yazar. LOTW, EQSL ve QRZ sitelerine kendisi yükler.",
+  "deneme": 3
+ },
+ "log-8": {
+  "iz": "a0380bc0",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "FT8 görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız.",
+  "deneme": 1
+ },
+ "log-9": {
+  "iz": "50d1bfe5",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Contest için ayrı program kullanılır. Bitince kayıtları adif ile asıl defterinize alırsınız.",
+  "deneme": 1
+ },
  "modlar-01": {
   "iz": "fed7dbf0",
   "puan": 0.991,
@@ -3949,6 +3985,105 @@
   "sure": 5.0,
   "duyulan": "Yalnızca iki harfle başlayın, onları tanıyınca yenisini ekleyin. Günde 10 dakika yeter.",
   "deneme": 1
+ },
+ "n1mm-01": {
+  "iz": "91c25332",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Enbil MM Contest için yapılmış ücretsiz bir log programıdır. Günlük defter olarak kullanılmaz.",
+  "deneme": 1
+ },
+ "n1mm-02": {
+  "iz": "512331a2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Kurunca çağrı işaretinizi, yer karenizi ve bölge numaralarınızı bir kez yazın.",
+  "deneme": 1
+ },
+ "n1mm-03": {
+  "iz": "058de993",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Her kontest için yeni bir log açın. Listeden kontesti sonra band ve güç sınıfınızı seçin.",
+  "deneme": 1
+ },
+ "n1mm-04": {
+  "iz": "f5e92027",
+  "puan": 0.964,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.5,
+  "duyulan": "Yollayacağınız bilgiyle yazın. Sikü Dünya Kontestinde bu bölge numaranızdır. Türkiye için 20.",
+  "deneme": 2
+ },
+ "n1mm-05": {
+  "iz": "1cebdd9c",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Çağrı işaretini yazın. Boşluk tuşuna basın. İnneç gereken kutuya kendisi geçer.",
+  "deneme": 1
+ },
+ "n1mm-06": {
+  "iz": "9f880fab",
+  "puan": 0.987,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Enter tuşuna basınca görüşme deftere yazılır, kutular boşalır, sıradaki istasyonu hazırdır.",
+  "deneme": 1
+ },
+ "n1mm-07": {
+  "iz": "8382ceac",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 8.2,
+  "duyulan": "F1 çağrı yapar, F2 rapor yollar, F3 teşekkür eder. Konuşma kontestinde bu tuşlara kendi sesinizi kaydedersiniz.",
+  "deneme": 1
+ },
+ "n1mm-08": {
+  "iz": "49e66253",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Aynı istasyonla ikinci kez konuşursanız program uyarış. Buna duk denir, puan getirmez.",
+  "deneme": 1
+ },
+ "n1mm-09": {
+  "iz": "082dc2b9",
+  "puan": 0.983,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "BenMap kimin nerede olduğunu gösterir. Kırmızı yeni çarpan, mavi konuşulabilir, gri konuşulmuş demektir.",
+  "deneme": 1
+ },
+ "n1mm-10": {
+  "iz": "69a02cb8",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Contest bitince kabrilo dosyası üretin. Düzenleyene bu dosya gider.",
+  "deneme": 1
+ },
+ "n1mm-11": {
+  "iz": "c28eba3a",
+  "puan": 0.923,
+  "son": 0.714,
+  "tohum": 21,
+  "sure": 4.9,
+  "duyulan": "Adif dosyasını da alın. Görüşmeler asıl defterinize, oradan LOTW'ya gider.",
+  "deneme": 3
  },
  "onay-01": {
   "iz": "ca94abcf",
