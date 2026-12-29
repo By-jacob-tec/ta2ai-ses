@@ -3825,22 +3825,22 @@
   "deneme": 3
  },
  "log-7": {
-  "iz": "43d9369a",
-  "puan": 0.83,
+  "iz": "5901b3c7",
+  "puan": 0.846,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 7.7,
-  "duyulan": "Logforge, o en ücretsizdir. Görüşmeyi yazar. LOTW, EQSL ve QRZ sitelerine kendisi yükler.",
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "LogForum ücretsizdir. Görüşmeyi yazar, elotw, iqsl ve qrz sitelerine kendisi yükler.",
   "deneme": 3
  },
  "log-8": {
-  "iz": "a0380bc0",
-  "puan": 0.987,
+  "iz": "a1114d88",
+  "puan": 0.9,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.3,
-  "duyulan": "FT8 görüşmesi bitince kayıt, log programına kendiliğinden düşer. Elle yazmazsınız.",
-  "deneme": 1
+  "sure": 7.3,
+  "duyulan": "WSJ-TX programında gerekli ayarı bir kez yapın. Sonra her FT8 görüşmesi log defterine kendiliğinden düşer.",
+  "deneme": 3
  },
  "log-9": {
   "iz": "50d1bfe5",
