@@ -5291,6 +5291,690 @@
   "duyulan": "Sizin kaç QSL kartınız var?",
   "deneme": 3
  },
+ "tanitim-n67a": {
+  "iz": "bb9b208c",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "QRM ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n67b": {
+  "iz": "0c564879",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin bölgede en çok hangi bant karışıyor?",
+  "deneme": 1
+ },
+ "tanitim-n67c": {
+  "iz": "1a62aa42",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Aynı frekansta iki kişi konuşursa ikisi de anlaşılmaz.",
+  "deneme": 1
+ },
+ "tanitim-n68a": {
+  "iz": "ae35224a",
+  "puan": 0.857,
+  "son": 0.857,
+  "tohum": 42,
+  "sure": 1.7,
+  "duyulan": "Tuğar en ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n68b": {
+  "iz": "0f202fd5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizde parazit en çok ne zaman artıyor?",
+  "deneme": 1
+ },
+ "tanitim-n69a": {
+  "iz": "87b2c844",
+  "puan": 0.786,
+  "son": 0.786,
+  "tohum": 21,
+  "sure": 1.8,
+  "duyulan": "Tu espinel demek?",
+  "deneme": 3
+ },
+ "tanitim-n69b": {
+  "iz": "122b317c",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz bunu en çok hangi banta duyuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n69c": {
+  "iz": "5634255c",
+  "puan": 0.987,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Suç telsizinizde değil, değişen ionosferdir.",
+  "deneme": 1
+ },
+ "tanitim-n70a": {
+  "iz": "608e2e81",
+  "puan": 0.72,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QSY ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n70b": {
+  "iz": "2b18b892",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz en çok hangi banta konuşuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n70c": {
+  "iz": "acc25b22",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.2,
+  "duyulan": "Frekans doluysa yeni frekansı söylersiniz, birlikte oraya geçersiniz.",
+  "deneme": 1
+ },
+ "tanitim-n71a": {
+  "iz": "18f6a79d",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.5,
+  "duyulan": "QRP ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n71b": {
+  "iz": "d46e52a4",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz Beşbapla nereye ulaştınız?",
+  "deneme": 3
+ },
+ "tanitim-n72a": {
+  "iz": "1bf9a073",
+  "puan": 0.783,
+  "son": 0.783,
+  "tohum": 7,
+  "sure": 1.5,
+  "duyulan": "QR o ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n72b": {
+  "iz": "4fff2e29",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.1,
+  "duyulan": "Siz kaç batla konuşuyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n72c": {
+  "iz": "88ad1fd0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Gücü artırırken belgenizin izin verdiği sınırı geçmeyin.",
+  "deneme": 1
+ },
+ "tanitim-n73a": {
+  "iz": "10f83b44",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QRS ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n73b": {
+  "iz": "4180c25b",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Siz Morse öğreniyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n73c": {
+  "iz": "08505942",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Morsa yeni başlayan bunu gönderir, karşısındaki yavaşlar.",
+  "deneme": 1
+ },
+ "tanitim-n74a": {
+  "iz": "6cb5b09d",
+  "puan": 0.692,
+  "son": 0.72,
+  "tohum": 42,
+  "sure": 1.6,
+  "duyulan": "Q'ar Q ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n74b": {
+  "iz": "678f893e",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz Morst'u ne kadar hızlı anlıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n74c": {
+  "iz": "8959210a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Morsu iyi bilenler bunu gönderir. Karşısındaki hızlanır.",
+  "deneme": 1
+ },
+ "tanitim-n75a": {
+  "iz": "8fcd26f4",
+  "puan": 0.8,
+  "son": 0.8,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "QAR-E ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n75b": {
+  "iz": "e55bc360",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz çağrıdan önce soruyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n75c": {
+  "iz": "14865f1e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Soru olarak da gönderilir. Bu frekans dolu mu?",
+  "deneme": 1
+ },
+ "tanitim-n76a": {
+  "iz": "d8e05e57",
+  "puan": 0.769,
+  "son": 0.769,
+  "tohum": 21,
+  "sure": 1.8,
+  "duyulan": "Gyrie ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n76b": {
+  "iz": "4956c873",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz akşamları hangi bantta oluyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n76c": {
+  "iz": "9a0cf05e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "''Akşam 40 metrede hazırım'' diye arkadaşınıza haber verirsiniz.",
+  "deneme": 1
+ },
+ "tanitim-n77a": {
+  "iz": "ece37ed7",
+  "puan": 0.692,
+  "son": 0.72,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Jar x ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n77b": {
+  "iz": "d1faa29a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin görüşmenizi en çok ne bölüyor?",
+  "deneme": 1
+ },
+ "tanitim-n77c": {
+  "iz": "f10e62b0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Kapı çaldı. Karşınızdaki frekansta sizi bekler.",
+  "deneme": 1
+ },
+ "tanitim-n78a": {
+  "iz": "cac583d1",
+  "puan": 0.769,
+  "son": 0.769,
+  "tohum": 21,
+  "sure": 1.8,
+  "duyulan": "Q artı ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n78b": {
+  "iz": "f5f3038c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Siz telsizi en geç saat kaçta kapattınız?",
+  "deneme": 1
+ },
+ "tanitim-n78c": {
+  "iz": "ec8553d1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.0,
+  "duyulan": "Bunu söyleyen istasyonu artık çağırmayın. Telsizini kapatıyor.",
+  "deneme": 1
+ },
+ "tanitim-n79a": {
+  "iz": "61480dce",
+  "puan": 0.783,
+  "son": 0.783,
+  "tohum": 42,
+  "sure": 2.0,
+  "duyulan": "TR ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n79b": {
+  "iz": "2990417d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz saatinizi nereden ayarlıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n79c": {
+  "iz": "fd98ec8e",
+  "puan": 0.933,
+  "son": 0.714,
+  "tohum": 42,
+  "sure": 3.0,
+  "duyulan": "Kayıt defterine saat her zaman UTC yazılır.",
+  "deneme": 3
+ },
+ "tanitim-n80a": {
+  "iz": "c2a68632",
+  "puan": 0.72,
+  "son": 0.72,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QR'cı ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n80b": {
+  "iz": "00afac64",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin en sevdiğiniz frekans hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n80c": {
+  "iz": "b4449319",
+  "puan": 0.889,
+  "son": 0.571,
+  "tohum": 21,
+  "sure": 4.4,
+  "duyulan": "Buluşmak için tam frekansı söylersiniz. 7,130 MHz.",
+  "deneme": 3
+ },
+ "tanitim-n81a": {
+  "iz": "2759341f",
+  "puan": 0.75,
+  "son": 0.75,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "QST ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n81b": {
+  "iz": "ad7fe469",
+  "puan": 0.896,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Siz hiç telsizden bir tane dinlediniz mi?",
+  "deneme": 3
+ },
+ "tanitim-n81c": {
+  "iz": "2909ab03",
+  "puan": 0.971,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Herkese birden sesleniş, cevap beklemez.",
+  "deneme": 1
+ },
+ "tanitim-n82a": {
+  "iz": "6e893703",
+  "puan": 0.769,
+  "son": 0.769,
+  "tohum": 21,
+  "sure": 1.7,
+  "duyulan": "QAR'ya ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n82b": {
+  "iz": "5c2ad5cf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz görüşmeyi nasıl bitiriyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n82c": {
+  "iz": "e08b6420",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Söyleyecekleriniz bitince, görüşmeyi böyle kapatırsınız.",
+  "deneme": 1
+ },
+ "tanitim-n83a": {
+  "iz": "a09be6b9",
+  "puan": 0.941,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "YL OM 73 ve 88 ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n83b": {
+  "iz": "a8b10146",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz en çok hangisini duyuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n84a": {
+  "iz": "9aa8a126",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Amatör testiciler neden birbirine kart yollar?",
+  "deneme": 1
+ },
+ "tanitim-n84b": {
+  "iz": "28bd92ef",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Size en uzak kart nereden geldi?",
+  "deneme": 2
+ },
+ "tanitim-n85a": {
+  "iz": "7da91fa1",
+  "puan": 0.893,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.9,
+  "duyulan": "QSL kartının ön yüzünde ne olur?",
+  "deneme": 3
+ },
+ "tanitim-n85b": {
+  "iz": "bbe0155a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin kartınızda hangi resim var?",
+  "deneme": 1
+ },
+ "tanitim-n86a": {
+  "iz": "130a00da",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Kartın arka yüzüne ne yazılır?",
+  "deneme": 2
+ },
+ "tanitim-n86b": {
+  "iz": "24f9a753",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz kartınızı elle mi yazıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n87a": {
+  "iz": "33862e82",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Kark dünyanın öbür ucuna nasıl gider?",
+  "deneme": 3
+ },
+ "tanitim-n87b": {
+  "iz": "53e13054",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz kartınızı nasıl yolluyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n88a": {
+  "iz": "3cb6debe",
+  "puan": 0.906,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Kendi QSL kartınızı kendiniz yapın.",
+  "deneme": 3
+ },
+ "tanitim-n88b": {
+  "iz": "df1ff5a9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin kartınız hangi renk olsun?",
+  "deneme": 1
+ },
+ "tanitim-n88c": {
+  "iz": "90dc2c43",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Tasarım seçin, bilgilerinizi yazın, kartınız hazır, indirip bastırın.",
+  "deneme": 1
+ },
+ "tanitim-n89a": {
+  "iz": "332f40de",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Görüşme internetten nasıl onaylanır?",
+  "deneme": 1
+ },
+ "tanitim-n89b": {
+  "iz": "02576b20",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz görüşmelerinizi internete yazıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n90a": {
+  "iz": "865edac9",
+  "puan": 0.615,
+  "son": 0.522,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "LOTW nedir?",
+  "deneme": 3
+ },
+ "tanitim-n90b": {
+  "iz": "2f247f3a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz kaç ülkeyi onaylattınız?",
+  "deneme": 1
+ },
+ "tanitim-n91a": {
+  "iz": "faa5150c",
+  "puan": 0.72,
+  "son": 0.72,
+  "tohum": 21,
+  "sure": 1.4,
+  "duyulan": "İki ösen nedir?",
+  "deneme": 3
+ },
+ "tanitim-n91b": {
+  "iz": "f104111f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Siz kağıt kartımı, ekrandaki kartımı seviyorsunuz.",
+  "deneme": 1
+ },
+ "tanitim-n92a": {
+  "iz": "814762fe",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.5,
+  "duyulan": "Bir çağrı işaretinin sahibi nasıl bulunur?",
+  "deneme": 2
+ },
+ "tanitim-n92b": {
+  "iz": "74ce0665",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz kendi sayfanıza ne yazdınız?",
+  "deneme": 1
+ },
+ "tanitim-n93a": {
+  "iz": "8cacbad6",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Rekans yükselince antenneden küçülür.",
+  "deneme": 1
+ },
+ "tanitim-n93b": {
+  "iz": "4100ee04",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin en uzun anteniniz kaç metre?",
+  "deneme": 1
+ },
+ "tanitim-n93c": {
+  "iz": "97d008fd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Yarım dalga anten dalganın yaklaşık yarısı kadardır. Dalga kısaldıkça anten de kısalır.",
+  "deneme": 1
+ },
+ "tanitim-n94a": {
+  "iz": "17a2d01d",
+  "puan": 0.972,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Günün her saatinde konuşulan band hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n94b": {
+  "iz": "fc0c4c72",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz 40 metrede en çok saat kaçta oluyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n95a": {
+  "iz": "65abfb4e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Uzak ülkelere en kolay hangi bantta ulaşılır?",
+  "deneme": 1
+ },
+ "tanitim-n95b": {
+  "iz": "686e32a3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz 20 metrede en uzak nereyi duydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n96a": {
+  "iz": "8729d347",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Hava kararınca hangi bant açılır?",
+  "deneme": 1
+ },
+ "tanitim-n96b": {
+  "iz": "1a9bf297",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz geceleri hangi bantta oluyorsunuz?",
+  "deneme": 1
+ },
  "tanitim-swa": {
   "iz": "f1140d2c",
   "puan": 1.0,
