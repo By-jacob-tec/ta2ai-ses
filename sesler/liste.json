@@ -4292,6 +4292,123 @@
   "duyulan": "Yalnızca iki harfle başlayın, onları tanıyınca yenisini ekleyin. Günde 10 dakika yeter.",
   "deneme": 1
  },
+ "morskisa-1": {
+  "iz": "8f29e6c9",
+  "puan": 0.895,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.4,
+  "duyulan": "Ango alfa iki alfa indiya çağırıyor. CQ herkese çağırı ve ebulası K buyurun demektir.",
+  "deneme": 3
+ },
+ "morskisa-2": {
+  "iz": "2b85ae4e",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.5,
+  "duyulan": "Ango alfa ikisi yere alfa cevap verir. Önce sizin işaretinizi sonra kendi işaretini yollar.",
+  "deneme": 2
+ },
+ "morskisa-3": {
+  "iz": "4756a087",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.8,
+  "duyulan": "Raporu verirsiniz. Bu er sizin köteha bulunduğunuz yer demektir.",
+  "deneme": 1
+ },
+ "morskisa-4": {
+  "iz": "d7300e20",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 4.5,
+  "duyulan": "Karşı taraf raporunu yollaş. Eraldım, beke söz sizde demektir.",
+  "deneme": 2
+ },
+ "morskisa-5": {
+  "iz": "898f693e",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.3,
+  "duyulan": "Teo teşekkürler, 73 iyi dilekler eski görüşme bitti demektir.",
+  "deneme": 1
+ },
+ "morsogren-1": {
+  "iz": "a55bfd34",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.7,
+  "duyulan": "Nokta ve çizgi saymayın, harfi bir ezgi gibi tek ses olarak duyun.",
+  "deneme": 2
+ },
+ "morsogren-2": {
+  "iz": "71df1119",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Harçileri hızlı dinleyin, aralarını uzun tutun, böylece saymaya vakit kalmaz.",
+  "deneme": 1
+ },
+ "morsogren-3": {
+  "iz": "425c1b27",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "İki harfle başlayın. Keveme. Onda dokuzunu bilince bir harf ekleyin.",
+  "deneme": 1
+ },
+ "morsogren-4": {
+  "iz": "b7c0a404",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.5,
+  "duyulan": "Her gün 15 dakika çalışın. Haftada bir uzun çalışmaktan iyidir.",
+  "deneme": 1
+ },
+ "morsogren-5": {
+  "iz": "d7d4bc87",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Önce almayı öğrenin, göndermeye sonra geçin.",
+  "deneme": 1
+ },
+ "morsogren-6": {
+  "iz": "4a4183dc",
+  "puan": 0.992,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Düz manipüle de kısa ve uzun sesi eliniz yapar. Başlamak için en sade olanıdır.",
+  "deneme": 1
+ },
+ "morsogren-7": {
+  "iz": "a0196ace",
+  "puan": 0.961,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 4.1,
+  "duyulan": "Pedal iki yana basılır. Bir yanı kısa, öteki yana uzun ses verir.",
+  "deneme": 1
+ },
+ "morsogren-8": {
+  "iz": "4ecc7025",
+  "puan": 0.939,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 4.8,
+  "duyulan": "Pedo bir kir ister. Kir, seslerin boyunu ve arasını kendisi ayarlar.",
+  "deneme": 3
+ },
  "n1mm-01": {
   "iz": "4eafead7",
   "puan": 0.952,
