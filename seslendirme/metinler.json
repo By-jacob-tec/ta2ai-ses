@@ -1272,8 +1272,8 @@
   "okunan": "Rölenin frekansını yazın. Bu, röleyi duyduğunuz frekanstır: yüz kırk beş altı yüz megahertz."
  },
  "rgir-2": {
-  "ekran": "Kaydırmayı eksi 600 kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
-  "okunan": "Kaydırmayı eksi altı yüz kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner."
+  "ekran": "Offseti eksi 600 kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner.",
+  "okunan": "Ofseti eksi altı yüz kilohertz yapın. Mandala basınca telsiz kendiliğinden aşağı iner."
  },
  "rgir-3": {
   "ekran": "Rölenin tonunu girin. Çoğunda 88,5 hertzdir. Ton yanlışsa röle açılmaz.",
@@ -1300,8 +1300,8 @@
   "okunan": "Dağın arkasındaysanız sesiniz röleye ulaşmaz. Araya, iki yanı da gören bir yere krosbant istasyonu konur."
  },
  "rgir-6": {
-  "ekran": "UHF rölede kaydırma eksi 7,6 megahertzdir. 439,400’ü dinler, 431,800’den konuşursunuz.",
-  "okunan": "Uhafe rölede kaydırma eksi yedi virgül altı megahertzdir. dört yüz otuz dokuz dört yüzü dinler, dört yüz otuz bir sekiz yüzden konuşursunuz."
+  "ekran": "UHF rölede offset eksi 7,6 megahertzdir. 439,400’ü dinler, 431,800’den konuşursunuz.",
+  "okunan": "Uhafe rölede ofset eksi yedi virgül altı megahertzdir. dört yüz otuz dokuz dört yüzü dinler, dört yüz otuz bir sekiz yüzden konuşursunuz."
  },
  "bant-4": {
   "ekran": "Siz UHF’den konuşursunuz. Crossband UHF’den duyduğunu aynı anda VHF’ye, yani röleye aktarır.",
@@ -1884,8 +1884,8 @@
   "okunan": "Röle, duyduğu sinyali güçlendirip yeniden yayan istasyondur."
  },
  "soz-kay": {
-  "ekran": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır.",
-  "okunan": "Kaydırma, röleyle konuşurken başka frekanstan yayın yapmaktır."
+  "ekran": "Offset, röleyle konuşurken başka frekanstan yayın yapmaktır.",
+  "okunan": "Ofset, röleyle konuşurken başka frekanstan yayın yapmaktır."
  },
  "tanitim-swa": {
   "ekran": "Belgeniz yok mu? Yine de bugün başlayabilirsiniz.",
@@ -3516,12 +3516,12 @@
   "okunan": "Hafıza, sık kullandığınız frekansların listesidir. Bir kez yazarsınız, sonra düğmeyi çevirince gelir."
  },
  "programla-2": {
-  "ekran": "Röle için üç bilgi gerekir: çıkış frekansı, kaydırma ve ton.",
-  "okunan": "Röle için üç bilgi gerekir: çıkış frekansı, kaydırma ve ton."
+  "ekran": "Röle için üç bilgi gerekir: çıkış frekansı, offset ve ton.",
+  "okunan": "Röle için üç bilgi gerekir: çıkış frekansı, ofset ve ton."
  },
  "programla-3": {
-  "ekran": "Rölesiz konuşma için yalnızca frekans yeter. Kaydırma ve ton kapalı kalır.",
-  "okunan": "Rölesiz konuşma için yalnızca frekans yeter. Kaydırma ve ton kapalı kalır."
+  "ekran": "Rölesiz konuşma için yalnızca frekans yeter. Offset ve ton kapalı kalır.",
+  "okunan": "Rölesiz konuşma için yalnızca frekans yeter. Ofset ve ton kapalı kalır."
  },
  "programla-4": {
   "ekran": "CHIRP programı, birçok markanın cihazını bilgisayardan programlar. Uygun kablo gerekir.",
@@ -3532,8 +3532,8 @@
   "okunan": "Önce cihazın içindekini bilgisayara alın ve saklayın. Bir şey bozulursa bu dosyayla geri dönersiniz."
  },
  "programla-6": {
-  "ekran": "Satırları doldurun: frekans, ad, kaydırma ve ton. Her satır bir hafızadır.",
-  "okunan": "Satırları doldurun: frekans, ad, kaydırma ve ton. Her satır bir hafızadır."
+  "ekran": "Satırları doldurun: frekans, ad, offset ve ton. Her satır bir hafızadır.",
+  "okunan": "Satırları doldurun: frekans, ad, ofset ve ton. Her satır bir hafızadır."
  },
  "programla-7": {
   "ekran": "Bitince cihaza geri yollayın. Yazma sürerken kabloyu çekmeyin, cihazı kapatmayın.",
