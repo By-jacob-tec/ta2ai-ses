@@ -3132,23 +3132,23 @@
   "okunan": "Koaksiyel kablonun ortasında iletken, çevresinde yalıtkan ve örgü vardır. Örgü, dışarıdan parazit girmesini azaltır."
  },
  "kurulum-k2": {
-  "ekran": "PL-259 fiştir, kablonun ucuna takılır. SO-239 yuvadır, telsizin arkasında durur.",
-  "okunan": "Pe el iki yüz elli dokuz fiştir, kablonun ucuna takılır. Es o iki yüz otuz dokuz yuvadır, telsizin arkasında durur."
+  "ekran": "PL-259 fiştir, kablonun ucuna takılır. SO-239 yuvadır, cihazın arkasında durur.",
+  "okunan": "Pe el iki yüz elli dokuz fiştir, kablonun ucuna takılır. Es o iki yüz otuz dokuz yuvadır, cihazın arkasında durur."
  },
  "kurulum-k3": {
-  "ekran": "SMA küçüktür, el telsizlerinde bulunur. BNC çeyrek tur çevrilince kilitlenir. N tipi suya dayanır, yüksek frekansta iyidir.",
-  "okunan": "Es em a küçüktür, el telsizlerinde bulunur. Be ne ce çeyrek tur çevrilince kilitlenir. En tipi suya dayanır, yüksek frekansta iyidir."
+  "ekran": "SMA küçük konnektördür, elde taşınan telsizlerde bulunur. BNC, çeyrek tur çevrilince kilitlenir. N tipi suya dayanır, yüksek frekansta iyidir.",
+  "okunan": "Es em a küçük konnektördür, elde taşınan telsizlerde bulunur. Be ne ce, çeyrek tur çevrilince kilitlenir. En tipi suya dayanır, yüksek frekansta iyidir."
  },
  "kurulum-k4": {
   "ekran": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir.",
   "okunan": "Kablo uzadıkça ve frekans yükseldikçe güç yolda kaybolur. Kalın kablo daha az kaybettirir."
  },
  "kurulum-g1": {
-  "ekran": "Telsiz en çok akımı yayında çeker. 100 wattlık bir telsiz yayında yaklaşık 20 amper, dinlerken 1 amper ister.",
+  "ekran": "En çok akım yayında çekilir. 100 wattlık bir telsiz yayında yaklaşık 20 amper, dinlerken 1 amper ister.",
   "okunan": "En çok akım yayında çekilir. Yüz vatlık bir telsiz yayında yaklaşık yirmi amper, dinlerken bir amper ister."
  },
  "kurulum-g2": {
-  "ekran": "Kırmızı kablo artı, siyah kablo eksidir. Ters bağlamak telsizi bozabilir. Araya mutlaka sigorta koyun.",
+  "ekran": "Kırmızı kablo artı, siyah kablo eksidir. Ters bağlamak cihazı bozabilir. Araya mutlaka sigorta koyun.",
   "okunan": "Kırmızı kablo artı, siyah kablo eksidir. Ters bağlamak cihazı bozabilir. Araya mutlaka sigorta koyun."
  },
  "kurulum-g3": {
@@ -3180,11 +3180,11 @@
   "okunan": "Nano ve en a, antenin severe değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır."
  },
  "swr-o3": {
-  "ekran": "NanoVNA’ya yayın yapan bir telsiz bağlamayın, bozulur. Önce kalibre edin, sonra anteni takın.",
-  "okunan": "Nano ve en aya yayın yapan bir telsiz bağlamayın, bozulur. Önce kalibre edin, sonra anteni takın."
+  "ekran": "NanoVNA’yı yayın yapan cihaza bağlamayın, bozulur. Önce kalibrasyonunu yapın, sonra anteni takın.",
+  "okunan": "Nano ve en ayı yayın yapan cihaza bağlamayın, bozulur. Önce kalibrasyonunu yapın, sonra anteni takın."
  },
  "swr-o4": {
-  "ekran": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Telsizi yayın yapmadan denersiniz.",
+  "ekran": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
   "okunan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz."
  }
 }
