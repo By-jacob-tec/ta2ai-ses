@@ -3926,5 +3926,45 @@
  "tanitim-n126c": {
   "ekran": "Örnek: 7,1 megahertz. 143 bölü 7,1. Yaklaşık 20 metre.",
   "okunan": "Örnek: yedi virgül bir megahertz. Yüz kırk üç bölü yedi virgül bir. Yaklaşık yirmi metre."
+ },
+ "balun-01": {
+  "ekran": "Telsiz ve kablo 50 ohm ister. Antenin ohmu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar.",
+  "okunan": "Cihaz ve kablo elli om ister. Antenin omu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar."
+ },
+ "balun-02": {
+  "ekran": "Dipolün iki kolu birbirine eştir, kablonun iki teli eş değildir. Balun bu ikisini birbirine bağlar.",
+  "okunan": "Dipolün iki kolu birbirine eştir, kablonun iki teli eş değildir. Balun bu ikisini birbirine bağlar."
+ },
+ "balun-03": {
+  "ekran": "Tek telli antende iki yan da eş değildir. Orada kullanılan transformatörün adı unundur.",
+  "okunan": "Tek telli antende iki yan da eş değildir. Orada kullanılan transformatörün adı, unun."
+ },
+ "balun-04": {
+  "ekran": "Oran, sarım sayısından gelir. Sarım 7 kat artarsa ohm 7 kere 7, yani 49 kat artar.",
+  "okunan": "Oran, sarım sayısından gelir. Sarım yedi kat artarsa, om yedi kere yedi, yani kırk dokuz kat artar."
+ },
+ "balun-05": {
+  "ekran": "Akım kablonun dışından geri dönerse kablo da yayın yapar. Kabloyu ferrit halkaya dolayın, bu akım kesilir.",
+  "okunan": "Akım kablonun dışından geri dönerse kablo da yayın yapar. Kabloyu ferrit halkaya dolayın, bu akım kesilir."
+ },
+ "balun-06": {
+  "ekran": "1:1 balun ohmu değiştirmez. Ortadan beslenen dipolde, akımın kablonun dışından dönmesini önler.",
+  "okunan": "Bire bir balun omu değiştirmez. Ortadan beslenen dipolde, akımın kablonun dışından dönmesini önler."
+ },
+ "balun-07": {
+  "ekran": "4:1 balun 200 ohmu 50 ohma indirir. Ortasından değil, biraz yandan beslenen dipolde kullanılır.",
+  "okunan": "Dörde bir balun, iki yüz omu elli oma indirir. Ortasından değil, biraz yandan beslenen dipolde kullanılır."
+ },
+ "balun-08": {
+  "ekran": "9:1 unun 450 ohmu 50 ohma indirir. Rastgele boyda tele takılır. Çoğu zaman tuner de gerekir.",
+  "okunan": "Dokuza bir unun, dört yüz elli omu elli oma indirir. Rastgele boyda tele takılır. Çoğu zaman tünır da gerekir."
+ },
+ "balun-09": {
+  "ekran": "49:1 unun 2450 ohmu 50 ohma indirir. Yarım dalga boyunda, ucundan beslenen telde kullanılır.",
+  "okunan": "Kırk dokuza bir unun, iki bin dört yüz elli omu elli oma indirir. Yarım dalga boyunda, ucundan beslenen telde kullanılır."
+ },
+ "balun-10": {
+  "ekran": "Yanlış oran takılırsa SWR yükselir. Gücün çoğu geri döner, antene az güç gider.",
+  "okunan": "Yanlış oran takılırsa severe yükselir. Gücün çoğu geri döner, antene az güç gider."
  }
 }
