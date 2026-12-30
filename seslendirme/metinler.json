@@ -1769,7 +1769,7 @@
  },
  "tus-f4": {
   "ekran": "RF kazancı, alıcının hassasiyetidir. Bant çok gürültülüyse biraz kısın.",
-  "okunan": "Er ef kazancı, alıcının hassasiyetidir. Bant çok gürültülüyse biraz kısın."
+  "okunan": "Aref kazancı, alıcının hassasiyetidir. Bant çok gürültülüyse biraz kısın."
  },
  "tus-f5": {
   "ekran": "NB, Noise Blanker, tık tık eden paraziti siler. NR, Noise Reduction, arkadaki hışırtıyı azaltır.",
@@ -1785,7 +1785,7 @@
  },
  "tus-f8": {
   "ekran": "Mikrofon kazancı. ALC göstergesi sınırı aşmasın, yoksa sesiniz bozulur.",
-  "okunan": "Mikrofon kazancı. A el ce göstergesi sınırı aşmasın, yoksa sesiniz bozulur."
+  "okunan": "Mikrofon kazancı. Alece göstergesi sınırı aşmasın, yoksa sesiniz bozulur."
  },
  "qok-1": {
   "ekran": "Uydu, Dünya’nın üçte birini görür: Brezilya’dan Tayland’a, Norveç’ten Güney Afrika’ya.",
@@ -1821,7 +1821,7 @@
  },
  "soz-hf": {
   "ekran": "HF, kısa dalgadır: 3 ile 30 megahertz arası. Dalgası gökyüzünden sekip uzağa gidebilir.",
-  "okunan": "Ha fe, kısa dalgadır. Üç ile otuz megahertz arası. Dalgası gökyüzünden sekip uzağa gidebilir."
+  "okunan": "Heçef, kısa dalgadır. Üç ile otuz megahertz arası. Dalgası gökyüzünden sekip uzağa gidebilir."
  },
  "soz-utc": {
   "ekran": "UTC, bütün dünyanın ortak saatidir. Türkiye saati ondan 3 saat ileridir.",
@@ -3341,7 +3341,7 @@
  },
  "ftsekiz-07": {
   "ekran": "Sesi yavaş yavaş açın. ALC göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir.",
-  "okunan": "Sesi yavaş yavaş açın. A le ce göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir."
+  "okunan": "Sesi yavaş yavaş açın. Alece göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir."
  },
  "ftsekiz-08": {
   "ekran": "Bilgisayarın bildirim seslerini kapatın. Yoksa onlar da yayına çıkar.",
@@ -4001,7 +4001,7 @@
  },
  "polar-04": {
   "ekran": "HF’te sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez.",
-  "okunan": "Ha fede sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez."
+  "okunan": "Heçefte sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez."
  },
  "polar-05": {
   "ekran": "Anten gücü çoğaltmaz, bir yöne toplar. Buna kazanç denir, el fenerinin aynası gibidir.",
@@ -4009,7 +4009,7 @@
  },
  "polar-06": {
   "ekran": "Kazanç dBi ile yazılır. Dipolün kazancı 2,15 dBi’dir. dBd ise dipole göre ölçüdür, 2,15 daha küçük çıkar.",
-  "okunan": "Kazanç, de be i ile yazılır. Dipolün kazancı iki virgül on beş de be idir. De be de ise dipole göre ölçüdür, iki virgül on beş daha küçük çıkar."
+  "okunan": "Kazanç, dibiay ile yazılır. Dipolün kazancı iki virgül on beş dibiaydır. Dibidi ise dipole göre ölçüdür, iki virgül on beş daha küçük çıkar."
  },
  "mikses-01": {
   "ekran": "Mikrofonu ağzınızdan birkaç santimetre uzakta tutun. Her zamanki sesinizle konuşun, bağırmak sesi bozar.",
@@ -4017,7 +4017,7 @@
  },
  "mikses-02": {
   "ekran": "Konuşurken ALC göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın.",
-  "okunan": "Konuşurken a el si göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın."
+  "okunan": "Konuşurken alece göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın."
  },
  "mikses-03": {
   "ekran": "Kompresör, sesin zayıf yerlerini yükseltir. Uzaktaki sizi daha kolay anlar. Çok açılırsa odanın sesi de yükselir.",
