@@ -2412,12 +2412,12 @@
   "deneme": 1
  },
  "ftsekiz-07": {
-  "iz": "b4541e64",
-  "puan": 1.0,
+  "iz": "1fab65f7",
+  "puan": 0.982,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.7,
-  "duyulan": "Sesi yavaş yavaş açın. Alece göstergesi kıpırdamaya başlayınca biraz kısın yoksa yayın kirlenir.",
+  "sure": 5.4,
+  "duyulan": "Sesi yavaş yavaş açın, annece göstergesi kıpırdamaya başlayınca biraz kısın, yoksa yayın kirlenir.",
   "deneme": 1
  },
  "ftsekiz-08": {
@@ -4302,12 +4302,12 @@
   "deneme": 1
  },
  "mikses-02": {
-  "iz": "e6613e54",
-  "puan": 0.974,
+  "iz": "6677e4a1",
+  "puan": 0.994,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.6,
-  "duyulan": "Konuşurken ASC göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın.",
+  "sure": 5.5,
+  "duyulan": "Konuşurken alece göstergesine bakın. Çizgi işareti yeri aşıyorsa mikrofon kazancını kısın.",
   "deneme": 1
  },
  "mikses-03": {
@@ -5049,12 +5049,12 @@
   "deneme": 2
  },
  "polar-04": {
-  "iz": "a54da2d6",
-  "puan": 1.0,
+  "iz": "67ef75e5",
+  "puan": 0.98,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.8,
-  "duyulan": "Hafe'de sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez.",
+  "sure": 5.6,
+  "duyulan": "HF'te sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez.",
   "deneme": 1
  },
  "polar-05": {
@@ -5067,12 +5067,12 @@
   "deneme": 1
  },
  "polar-06": {
-  "iz": "bf71eeb3",
-  "puan": 0.938,
+  "iz": "0d1267bc",
+  "puan": 0.875,
   "son": 1.0,
   "tohum": 7,
-  "sure": 9.2,
-  "duyulan": "Kazanç debe i ile yazılır. Dipolün kazancı 2,15 debeyidir. Debede ise dipole göre ölçüdür. 2,15 daha küçük çıkar.",
+  "sure": 8.4,
+  "duyulan": "Kazanç, DBI ile yazılır. Dipol'ün kazancı 2,15 DBI'dir. Dibidi ise dipole göre ölçüdür, 2,15 daha küçük çıkar.",
   "deneme": 3
  },
  "programla-1": {
@@ -5913,12 +5913,12 @@
   "deneme": 1
  },
  "soz-hf": {
-  "iz": "0b1d7a6c",
-  "puan": 0.959,
+  "iz": "224e5aa3",
+  "puan": 0.939,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 6.0,
-  "duyulan": "Hafe kısa dalgadır. 3 ile 30 MHz arası. Dalgası gökyüzünden sekip uzağa gidebilir.",
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "HETF kısa dalgadır. 3 ile 30 MHz arası. Dalgası gökyüzünden sekip uzağa gidebilir.",
   "deneme": 3
  },
  "soz-iyon": {
@@ -9000,12 +9000,12 @@
   "deneme": 3
  },
  "tus-f4": {
-  "iz": "bcacacd6",
-  "puan": 0.984,
+  "iz": "48593f20",
+  "puan": 0.959,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 5.1,
-  "duyulan": "RF kazancı alıcının hassasiyetidir, bant çok gürültülüyse biraz kısın.",
+  "tohum": 21,
+  "sure": 4.4,
+  "duyulan": "ARF kazancı alıcına hassasiyetidir. Bantok gürültülüyse biraz kısın.",
   "deneme": 3
  },
  "tus-f5": {
@@ -9036,13 +9036,13 @@
   "deneme": 3
  },
  "tus-f8": {
-  "iz": "78298676",
-  "puan": 0.992,
+  "iz": "7bd72feb",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 7,
-  "sure": 5.0,
-  "duyulan": "Mikrofon kazancı. A-Ece göstergesi sınırı aşmasın yoksa sesiniz bozulur.",
-  "deneme": 1
+  "tohum": 21,
+  "sure": 5.1,
+  "duyulan": "Mikrofon kazancı. Alece göstergesi sınırı aşmasın yoksa sesiniz bozulur.",
+  "deneme": 2
  },
  "tus-h1": {
   "iz": "8ac77436",
