@@ -4905,12 +4905,12 @@
   "deneme": 3
  },
  "nano-1": {
-  "iz": "c7a0b385",
-  "puan": 1.0,
+  "iz": "08185b15",
+  "puan": 0.974,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.8,
-  "duyulan": "Nano ve ENA, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez.",
+  "sure": 7.5,
+  "duyulan": "NanoVNA, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez.",
   "deneme": 1
  },
  "nano-2": {
@@ -6507,30 +6507,30 @@
   "deneme": 1
  },
  "swr-o2": {
-  "iz": "0add0c2f",
-  "puan": 1.0,
+  "iz": "0b1b155d",
+  "puan": 0.972,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.4,
-  "duyulan": "Nano ve ENA, antenin severe değerini frekans frekans çizer. Çukurun dibi antenin en uygun olduğu frekanstır.",
+  "sure": 7.2,
+  "duyulan": "NanoVNA, antenin severe değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır.",
   "deneme": 1
  },
  "swr-o3": {
-  "iz": "eddab619",
-  "puan": 1.0,
+  "iz": "6c801379",
+  "puan": 0.982,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.3,
-  "duyulan": "Nano ve en ayı yayın yapan cihaza bağlamayın bozulur. Önce kalibrasyonunu yapın, sonra anteni takın.",
+  "sure": 5.7,
+  "duyulan": "Nanoveneyi yayın yapan cihaza bağlamayın, bozuluş. Önce kalibrasyonunu yapın, sonra anteni takın.",
   "deneme": 1
  },
  "swr-o4": {
-  "iz": "864aafca",
-  "puan": 1.0,
+  "iz": "b54342c3",
+  "puan": 0.977,
   "son": 1.0,
   "tohum": 7,
-  "sure": 6.2,
-  "duyulan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
+  "sure": 6.9,
+  "duyulan": "Dummy Load anten yerine takılır ve gücü ısıya çevirir. Böylece cihazı havaya yayın yapmadan denersiniz.",
   "deneme": 1
  },
  "swr-p1": {
