@@ -3928,7 +3928,7 @@
   "okunan": "Örnek: yedi virgül bir megahertz. Yüz kırk üç bölü yedi virgül bir. Yaklaşık yirmi metre."
  },
  "balun-01": {
-  "ekran": "Telsiz ve kablo 50 ohm ister. Antenin ohmu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar.",
+  "ekran": "Cihaz ve kablo 50 ohm ister. Antenin ohmu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar.",
   "okunan": "Cihaz ve kablo elli om ister. Antenin omu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar."
  },
  "balun-02": {
@@ -3966,5 +3966,25 @@
  "balun-10": {
   "ekran": "Yanlış oran takılırsa SWR yükselir. Gücün çoğu geri döner, antene az güç gider.",
   "okunan": "Yanlış oran takılırsa severe yükselir. Gücün çoğu geri döner, antene az güç gider."
+ },
+ "rf-1": {
+  "ekran": "Radyo dalgası, röntgen gibi iyonlaştırıcı değildir. Ama güçlü olduğu yerde vücudu ısıtır, antene dokunan yanar.",
+  "okunan": "Radyo dalgası, röntgen gibi iyonlaştırıcı değildir. Ama güçlü olduğu yerde vücudu ısıtır, antene dokunan yanar."
+ },
+ "rf-2": {
+  "ekran": "Antenden uzaklaştıkça etki hızla azalır. Uzaklık iki katına çıkınca dörtte bire iner.",
+  "okunan": "Antenden uzaklaştıkça etki hızla azalır. Uzaklık iki katına çıkınca dörtte bire iner."
+ },
+ "rf-3": {
+  "ekran": "SSB’de güç konuştukça gelir, susunca gider. FM’de hep tamdır. Aynı güçte FM için daha uzakta durulur.",
+  "okunan": "Es es bide güç konuştukça gelir, susunca gider. Ef emde hep tamdır. Aynı güçte ef em için daha uzakta durulur."
+ },
+ "rf-4": {
+  "ekran": "Yagi, gücü önünde toplar. İnsanların durduğu yöne çevirip yayın yapmayın.",
+  "okunan": "Yagi, gücü önünde toplar. İnsanların durduğu yöne çevirip yayın yapmayın."
+ },
+ "rf-5": {
+  "ekran": "El telsizinin antenini başınızdan uzak tutun. Kısa konuşun, yetiyorsa düşük güç seçin.",
+  "okunan": "El telsizinin antenini başınızdan uzak tutun. Kısa konuşun, yetiyorsa düşük güç seçin."
  }
 }
