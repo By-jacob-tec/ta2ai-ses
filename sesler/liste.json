@@ -7280,6 +7280,15 @@
   "duyulan": "Sizin en iyi bandınızı da severek aç.",
   "deneme": 1
  },
+ "tanitim-n141a": {
+  "iz": "5c419a73",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Severi 2 olunca cihaz ne yapar?",
+  "deneme": 1
+ },
  "tanitim-n141b": {
   "iz": "5b52fb3d",
   "puan": 1.0,
@@ -7296,6 +7305,15 @@
   "tohum": 7,
   "sure": 2.9,
   "duyulan": "Severe 3 ise yayına devam edilir mi?",
+  "deneme": 1
+ },
+ "tanitim-n142b": {
+  "iz": "71b5c7a8",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Siz severe yüksek çıkınca ikneye bakıyorsunuz.",
   "deneme": 1
  },
  "tanitim-n143a": {
@@ -7316,6 +7334,15 @@
   "duyulan": "Sizin kablonuz hiç koptu mu?",
   "deneme": 1
  },
+ "tanitim-n144a": {
+  "iz": "9aff79f1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Severe metrenin hangi ucu antene gider?",
+  "deneme": 1
+ },
  "tanitim-n144b": {
   "iz": "5e2b5eb5",
   "puan": 1.0,
@@ -7325,6 +7352,24 @@
   "duyulan": "Siz severe metreyi sürekli takılı mı tutuyorsunuz?",
   "deneme": 1
  },
+ "tanitim-n145a": {
+  "iz": "c04f595e",
+  "puan": 0.879,
+  "son": 0.786,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Severe metredeki x10 ve x100 ne demek?",
+  "deneme": 3
+ },
+ "tanitim-n145b": {
+  "iz": "01360978",
+  "puan": 0.947,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz kaç wattla ölçüm yapıyorsunuz?",
+  "deneme": 3
+ },
  "tanitim-n146a": {
   "iz": "d19b6832",
   "puan": 1.0,
@@ -7332,6 +7377,24 @@
   "tohum": 7,
   "sure": 2.8,
   "duyulan": "Severe metrede neden iki ibre var?",
+  "deneme": 1
+ },
+ "tanitim-n146b": {
+  "iz": "1bb1dd98",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Sizin ölçü aletiniz tek ibreli mi, çift ibreli mi?",
+  "deneme": 1
+ },
+ "tanitim-n147a": {
+  "iz": "afc493ff",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "İki ibreden severe nasıl okunur?",
   "deneme": 1
  },
  "tanitim-n147b": {
@@ -7343,6 +7406,24 @@
   "duyulan": "Siz ebrelerin kesiştiği yere bakıyor muydunuz?",
   "deneme": 1
  },
+ "tanitim-n148a": {
+  "iz": "d297bd44",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.4,
+  "duyulan": "Severimetre saçma değer gösterirse neye bakılır?",
+  "deneme": 2
+ },
+ "tanitim-n148b": {
+  "iz": "19a28d87",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.1,
+  "duyulan": "Siz hiç ters taktınız mı?",
+  "deneme": 2
+ },
  "tanitim-n149a": {
   "iz": "ee6c18dc",
   "puan": 0.889,
@@ -7352,6 +7433,24 @@
   "duyulan": "HF'te neden SSB ile konuşulur?",
   "deneme": 3
  },
+ "tanitim-n149b": {
+  "iz": "e4b9e374",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.3,
+  "duyulan": "Siz SSB ile en uzak nereyle konuştunuz?",
+  "deneme": 3
+ },
+ "tanitim-n150a": {
+  "iz": "0f7e8e65",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "40 metrede hangi yan bant kullanılır?",
+  "deneme": 1
+ },
  "tanitim-n150b": {
   "iz": "735fe4f5",
   "puan": 1.0,
@@ -7359,6 +7458,2022 @@
   "tohum": 7,
   "sure": 2.8,
   "duyulan": "Sizin 40 metrede sevdiğiniz frekans hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n151a": {
+  "iz": "83b3d25d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "20 metrede hangi yan bant kullanılır?",
+  "deneme": 1
+ },
+ "tanitim-n151b": {
+  "iz": "c5c77970",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Siz 20 metrede en çok nereyle konuşuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n152a": {
+  "iz": "7d304f12",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "El telsizinin sesi neden temizdir?",
+  "deneme": 1
+ },
+ "tanitim-n152b": {
+  "iz": "98a90315",
+  "puan": 0.921,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Siz en çok hangi relay dinliyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n153a": {
+  "iz": "cf1f4685",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "En eski konuşma modu hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n153b": {
+  "iz": "67e287f9",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz A.M. yayın dinliyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n154a": {
+  "iz": "70d10ecf",
+  "puan": 0.97,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Zayıf sinyalde kulak hangi moda ayırır?",
+  "deneme": 2
+ },
+ "tanitim-n154b": {
+  "iz": "dfaf46a5",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.7,
+  "duyulan": "Siz Morse biliyor musunuz?",
+  "deneme": 2
+ },
+ "tanitim-n155a": {
+  "iz": "4d1d227a",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "İçi notayla yazı yollanır mı?",
+  "deneme": 3
+ },
+ "tanitim-n155b": {
+  "iz": "8a05a860",
+  "puan": 0.889,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Siz ATTY kontestine katıldınız mı?",
+  "deneme": 3
+ },
+ "tanitim-n156a": {
+  "iz": "87338b8f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Kulağın duymadığı sinyal nasıl çözülür?",
+  "deneme": 1
+ },
+ "tanitim-n156b": {
+  "iz": "8a5c538e",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Siz FT8 ile en uzak nereye ulaştınız?",
+  "deneme": 1
+ },
+ "tanitim-n157a": {
+  "iz": "da5d0b45",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Efti sekizin hızlı kardeşi hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n157b": {
+  "iz": "29b73f1d",
+  "puan": 0.946,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Siz FT4 mü, FT8 mi kullanıyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n158a": {
+  "iz": "1e518205",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Fotoğraf radyo dalgasıyla gider mi?",
+  "deneme": 2
+ },
+ "tanitim-n158b": {
+  "iz": "78f22503",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Siz hiç resim aldınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n159a": {
+  "iz": "a73ec956",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Eksik kalan resim nasıl tamamlanır?",
+  "deneme": 1
+ },
+ "tanitim-n159b": {
+  "iz": "c741be07",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Siz dijital resim denediniz mi?",
+  "deneme": 2
+ },
+ "tanitim-n160a": {
+  "iz": "a0517162",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.3,
+  "duyulan": "Bütün Morse kaç sesten oluşur?",
+  "deneme": 3
+ },
+ "tanitim-n160b": {
+  "iz": "31323a5e",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Sizin çağrı işaretiniz Morse'da nasıl duyuluyor?",
+  "deneme": 1
+ },
+ "tanitim-n161a": {
+  "iz": "41f7cf38",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Morse noktalarını saymalı mı, dinlemeli mi?",
+  "deneme": 1
+ },
+ "tanitim-n161b": {
+  "iz": "fdf88618",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sizin en sevdiğiniz harf hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n162a": {
+  "iz": "57ba323d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Morsta susmak neden önemli?",
+  "deneme": 1
+ },
+ "tanitim-n162b": {
+  "iz": "b05a7c84",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz harfleri birbirine karıştırıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n163a": {
+  "iz": "efc2ef7e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.1,
+  "duyulan": "Morsa kaç harfle başlanır?",
+  "deneme": 3
+ },
+ "tanitim-n163b": {
+  "iz": "0fc98547",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz ilk hangi harfleri öğrendiniz?",
+  "deneme": 1
+ },
+ "tanitim-n164a": {
+  "iz": "b7229d16",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "En kısa sürede en çok kim görüşür?",
+  "deneme": 1
+ },
+ "tanitim-n164b": {
+  "iz": "377da647",
+  "puan": 0.737,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz CQ Worldbyte'a katıldınız mı?",
+  "deneme": 3
+ },
+ "tanitim-n165a": {
+  "iz": "c5b5b788",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "İlk kontestinizi nasıl seçersiniz?",
+  "deneme": 2
+ },
+ "tanitim-n165b": {
+  "iz": "f0520f85",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sizin ilk kontestiniz hangisiydi?",
+  "deneme": 1
+ },
+ "tanitim-n166a": {
+  "iz": "a23af510",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Contest kuralında hangi dört şeye bakılır?",
+  "deneme": 1
+ },
+ "tanitim-n166b": {
+  "iz": "fcf0f6b4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz kuralı önceden okuyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n167a": {
+  "iz": "6ea958b6",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Kontesten bir gün önce ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n167b": {
+  "iz": "f1a65d40",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz hangi log programını kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n168a": {
+  "iz": "6c72e2bc",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.8,
+  "duyulan": "Contest başlayınca hemen çağrı yapılır mı?",
+  "deneme": 3
+ },
+ "tanitim-n168b": {
+  "iz": "d33dfb5b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz önce dinliyor musunuz? Hemen çağırıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n169a": {
+  "iz": "df900761",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Konteste çağrı işareti kaç kez söylenir?",
+  "deneme": 1
+ },
+ "tanitim-n169b": {
+  "iz": "dbf245dd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz kaçıncı çağrıda duyuluyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n170a": {
+  "iz": "8c49772a",
+  "puan": 0.889,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.6,
+  "duyulan": "Morse'da 599 yerine neden 5 enen gönderilir?",
+  "deneme": 3
+ },
+ "tanitim-n170b": {
+  "iz": "1fcba9c6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz Beşenen'i ilk duyunca ne sandınız?",
+  "deneme": 1
+ },
+ "tanitim-n171a": {
+  "iz": "29e9d759",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "5 görüşme yaptınız. Log gönderilir mi?",
+  "deneme": 1
+ },
+ "tanitim-n171b": {
+  "iz": "b49b2676",
+  "puan": 0.985,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz son konteste kaç görüşme yaptınız?",
+  "deneme": 1
+ },
+ "tanitim-n172a": {
+  "iz": "f8b623ac",
+  "puan": 0.744,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.3,
+  "duyulan": "CQ ve Earlbyte'de çarpan neden bu kadar önemli?",
+  "deneme": 3
+ },
+ "tanitim-n172b": {
+  "iz": "9dc1022e",
+  "puan": 0.784,
+  "son": 0.786,
+  "tohum": 21,
+  "sure": 3.2,
+  "duyulan": "Sizin en yükseksi Q Worldwide puanınız kaç?",
+  "deneme": 3
+ },
+ "tanitim-n173a": {
+  "iz": "19f1ccde",
+  "puan": 0.966,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Çağrı işaretinizin ön iki hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n173b": {
+  "iz": "5f22dd5e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "Sizin ön ekiniz ne?",
+  "deneme": 1
+ },
+ "tanitim-n174a": {
+  "iz": "1da43c27",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Aynı ülke iki kez çarpan getirir mi?",
+  "deneme": 1
+ },
+ "tanitim-n174b": {
+  "iz": "42b4cfae",
+  "puan": 0.78,
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Sizin en iyi WPX sonucunuz kaç?",
+  "deneme": 3
+ },
+ "tanitim-n175a": {
+  "iz": "181b3f6e",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Konteste tek başınıza hangi kategoriye girersiniz?",
+  "deneme": 1
+ },
+ "tanitim-n175b": {
+  "iz": "f6c9d0cb",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Siz tek banta mı? Bütün bantlarda mı yarışıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n176a": {
+  "iz": "7979f3cc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Bir ekip tek sinyalle nasıl yarışır?",
+  "deneme": 1
+ },
+ "tanitim-n176b": {
+  "iz": "c1efccf3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.1,
+  "duyulan": "Siz hiç ekiple yarıştınız mı?",
+  "deneme": 2
+ },
+ "tanitim-n177a": {
+  "iz": "2cb7686a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Aynı anda iki sinyal hangi kategoride verilir?",
+  "deneme": 1
+ },
+ "tanitim-n177b": {
+  "iz": "57c7aebd",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin ekibiniz kaç kişi olurdu?",
+  "deneme": 1
+ },
+ "tanitim-n178a": {
+  "iz": "405d7d85",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Altı bantta aynı anda kim çalışır?",
+  "deneme": 1
+ },
+ "tanitim-n178b": {
+  "iz": "ac119625",
+  "puan": 0.983,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz böyle bir istasyon gezdiniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n179a": {
+  "iz": "07bd1ecc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Ayrı evlerden tek ekip olunur mu?",
+  "deneme": 1
+ },
+ "tanitim-n179b": {
+  "iz": "4878633e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz kimlerle ekip kurardınız?",
+  "deneme": 1
+ },
+ "tanitim-n180a": {
+  "iz": "f8955440",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.2,
+  "duyulan": "Telsizle tilki nasıl avlanır?",
+  "deneme": 3
+ },
+ "tanitim-n180b": {
+  "iz": "2dd196be",
+  "puan": 0.878,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 1.9,
+  "duyulan": "Siz Fox Hunt yaptınız mı?",
+  "deneme": 3
+ },
+ "tanitim-n181a": {
+  "iz": "7d9274a0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Saklı vericinin yönü nasıl bulunur?",
+  "deneme": 1
+ },
+ "tanitim-n181b": {
+  "iz": "d26110ed",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Sizin yön anteniniz var mı?",
+  "deneme": 1
+ },
+ "tanitim-n182a": {
+  "iz": "c8b13d5e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Tilkinin yeri haritada nasıl çıkar?",
+  "deneme": 1
+ },
+ "tanitim-n182b": {
+  "iz": "2355a7af",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz haritayla mı, telefonla mı arıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n183a": {
+  "iz": "6f348eaf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sinyal her yönden güçlü gelirse ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n183b": {
+  "iz": "fee4382e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz zayıflatıcı yerine ne kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n184a": {
+  "iz": "cb03b68c",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Foxhunt yarışında kaç tilki saklanır?",
+  "deneme": 3
+ },
+ "tanitim-n184b": {
+  "iz": "5c56a84c",
+  "puan": 0.925,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin şehrinizde Foxhunt yapılıyor mu?",
+  "deneme": 3
+ },
+ "tanitim-n185a": {
+  "iz": "71da75cf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Göktaşının iziyle görüşme yapılır mı?",
+  "deneme": 1
+ },
+ "tanitim-n185b": {
+  "iz": "2cb4f012",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz meteor yansıması denediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n186a": {
+  "iz": "7e11ab37",
+  "puan": 0.952,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Sinyal uçaktan yansırma.",
+  "deneme": 3
+ },
+ "tanitim-n186b": {
+  "iz": "5e830c51",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin üstünüzden çok uçak geçiyor mu?",
+  "deneme": 1
+ },
+ "tanitim-n187a": {
+  "iz": "0fd80b2f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Fırtına bulutu işe yarar mı?",
+  "deneme": 1
+ },
+ "tanitim-n187b": {
+  "iz": "cf6b0731",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz yağmurlu havada uzağı duydunuz mu?",
+  "deneme": 1
+ },
+ "tanitim-n188a": {
+  "iz": "014f1ae1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Aya sinyal gönderip geri almak kaç saniye sürer?",
+  "deneme": 1
+ },
+ "tanitim-n188b": {
+  "iz": "671bec86",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz aydan dönen sinyali duydunuz mu?",
+  "deneme": 1
+ },
+ "tanitim-n189a": {
+  "iz": "14564964",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Amatörlerin gökte hiç kıpırdamayan uydusu nerede?",
+  "deneme": 1
+ },
+ "tanitim-n189b": {
+  "iz": "0dad2e7c",
+  "puan": 0.933,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz ki o yüzü dinlediniz mi?",
+  "deneme": 3
+ },
+ "tanitim-n190a": {
+  "iz": "343d651a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Uyduya hangi frekanstan seslenilir?",
+  "deneme": 1
+ },
+ "tanitim-n190b": {
+  "iz": "9a4d7f8d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizin çanağınız kaç santim?",
+  "deneme": 1
+ },
+ "tanitim-n191a": {
+  "iz": "4a74ee5b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Sesiniz uydudan ne kadar sonra döner?",
+  "deneme": 1
+ },
+ "tanitim-n191b": {
+  "iz": "e658ebf4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz kendi sesinizi uydudan duydunuz mu?",
+  "deneme": 1
+ },
+ "tanitim-n192a": {
+  "iz": "c4bf4753",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Tek sıçramada nereden nereye gidilir?",
+  "deneme": 1
+ },
+ "tanitim-n192b": {
+  "iz": "9f075f18",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz bu uydudan kime konuşmak isterdiniz?",
+  "deneme": 1
+ },
+ "tanitim-n193a": {
+  "iz": "574da4f5",
+  "puan": 0.923,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Televizyon çanayıda uydu dinlenir mi?",
+  "deneme": 3
+ },
+ "tanitim-n193b": {
+  "iz": "44d294a2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizin evde boşta çanak var mı?",
+  "deneme": 1
+ },
+ "tanitim-n194a": {
+  "iz": "5b34304b",
+  "puan": 0.9,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "10 GHz ince kablodan nasıl geçer?",
+  "deneme": 3
+ },
+ "tanitim-n194b": {
+  "iz": "88d41c60",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.7,
+  "duyulan": "Siz hangi el NB'yi kullanıyorsunuz?",
+  "deneme": 2
+ },
+ "tanitim-n195a": {
+  "iz": "45d3ccb5",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Elen bir elektriğini nereden alır?",
+  "deneme": 1
+ },
+ "tanitim-n195b": {
+  "iz": "1dc3aa71",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz bayastiği hazır mı aldınız? Yaptınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n196a": {
+  "iz": "efc9cbd5",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Ucuz bir adıcıyla uydu dinlenir mi?",
+  "deneme": 1
+ },
+ "tanitim-n196b": {
+  "iz": "7d8e3e6b",
+  "puan": 0.939,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin SDR alıcınız hangisi?",
+  "deneme": 3
+ },
+ "tanitim-n197a": {
+  "iz": "06d94b2e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Uydu sinyali bilgisayarda nasıl ses olur?",
+  "deneme": 1
+ },
+ "tanitim-n197b": {
+  "iz": "baff06d8",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz hangi SDR programını kullanıyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n198a": {
+  "iz": "c2f7a482",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Uydudan konuşmak için ne gerekir?",
+  "deneme": 2
+ },
+ "tanitim-n198b": {
+  "iz": "1483e440",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz uydudan konuştunuz mu?",
+  "deneme": 1
+ },
+ "tanitim-n199a": {
+  "iz": "59f69fca",
+  "puan": 0.912,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Esti örün çıkışı neden tek başına yetmez?",
+  "deneme": 3
+ },
+ "tanitim-n199b": {
+  "iz": "38fefdd4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz ön yükselteç kullanıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n200a": {
+  "iz": "9a33f393",
+  "puan": 0.986,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Anten takılı değilken yükselte çalışır mı?",
+  "deneme": 1
+ },
+ "tanitim-n200b": {
+  "iz": "b6652cf4",
+  "puan": 0.957,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.3,
+  "duyulan": "Siz kaç batla çıkıyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n201a": {
+  "iz": "f081424b",
+  "puan": 0.943,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.7,
+  "duyulan": "Tanığın önüne hangi verici anten takılır?",
+  "deneme": 3
+ },
+ "tanitim-n201b": {
+  "iz": "28263ae9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz Potim'i Helis mi seçerdiniz?",
+  "deneme": 1
+ },
+ "tanitim-n202a": {
+  "iz": "13cb0133",
+  "puan": 0.96,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Uyucudan konuşurken neden kulaklık takılır?",
+  "deneme": 2
+ },
+ "tanitim-n202b": {
+  "iz": "0ba81012",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz kendi sesinizi duyunca şaşırdınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n203a": {
+  "iz": "82fc9f15",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Televizyon çanağına hangi uydu anteni uyar?",
+  "deneme": 1
+ },
+ "tanitim-n203b": {
+  "iz": "b60c5f5d",
+  "puan": 0.977,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Sizin çanağınız offset mi?",
+  "deneme": 1
+ },
+ "tanitim-n204a": {
+  "iz": "9bee0d97",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Parabol çanakta anten nereye bakar?",
+  "deneme": 1
+ },
+ "tanitim-n204b": {
+  "iz": "f40d0827",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Siz parabol çanak buldunuz mu?",
+  "deneme": 2
+ },
+ "tanitim-n205a": {
+  "iz": "6e588db4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Uyduda frekansınız kayıyorsa neye bakılır?",
+  "deneme": 1
+ },
+ "tanitim-n205b": {
+  "iz": "b3ffee86",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz frekansı elle mi düzeltiyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n206a": {
+  "iz": "b4719cde",
+  "puan": 0.94,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.5,
+  "duyulan": "Tango Alpha 2 Alpha india istasyonunda hangi cihazlar var?",
+  "deneme": 3
+ },
+ "tanitim-n206b": {
+  "iz": "3bcdb22b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin istasyonunuzda hangi cihaz var?",
+  "deneme": 1
+ },
+ "tanitim-n206c": {
+  "iz": "2c7797a0",
+  "puan": 0.795,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 9.1,
+  "duyulan": "Üç cihazlar Icom 7300, Icom 705 ve Kenwood da S2000. Kulede 2 AG, HF için tek tel anten çalışır. Bir de QO100 çanağı var.",
+  "deneme": 3
+ },
+ "tanitim-n207a": {
+  "iz": "00e16cd7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Belgesiz dinlemek için ne gerekir?",
+  "deneme": 1
+ },
+ "tanitim-n207b": {
+  "iz": "cbd764bc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz ilk hangi radyoyla dinlediniz?",
+  "deneme": 1
+ },
+ "tanitim-n208a": {
+  "iz": "2f64920a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Radyosu olmayan amatörleri nereden dinler?",
+  "deneme": 1
+ },
+ "tanitim-n208b": {
+  "iz": "cd84f5df",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz internetten hangi rükeyi dinlediniz?",
+  "deneme": 1
+ },
+ "tanitim-n209a": {
+  "iz": "aee19c17",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Duyduğunuz istasyon için ne not alırsınız?",
+  "deneme": 1
+ },
+ "tanitim-n209b": {
+  "iz": "c11142b1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin defterinizde kaç ülke var?",
+  "deneme": 1
+ },
+ "tanitim-n210a": {
+  "iz": "f49b4346",
+  "puan": 0.906,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Yalnız dinleyene QSL kartı gelir mi?",
+  "deneme": 3
+ },
+ "tanitim-n210b": {
+  "iz": "eb9589e4",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz de ilk kart nereden geldi?",
+  "deneme": 1
+ },
+ "tanitim-n211a": {
+  "iz": "0f534a24",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Dinleyicinin de belgesi olur mu?",
+  "deneme": 1
+ },
+ "tanitim-n211b": {
+  "iz": "91ee14a6",
+  "puan": 0.824,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.4,
+  "duyulan": "Sizin SW el belgeniz var mı?",
+  "deneme": 3
+ },
+ "tanitim-n212a": {
+  "iz": "bfadbb32",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Belgeyi aldınız ilk hafta ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n212b": {
+  "iz": "c68bab25",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz ilk hafta ne yaptınız?",
+  "deneme": 1
+ },
+ "tanitim-n213a": {
+  "iz": "7273499f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Mikrofonu alınca dili tutulan ne yapar?",
+  "deneme": 1
+ },
+ "tanitim-n213b": {
+  "iz": "d6beb731",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz ilk görüşmede heyecanlandınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n214a": {
+  "iz": "1fb7a046",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.7,
+  "duyulan": "Belge aldıktan sonra üçüncü hafta ne yapılır?",
+  "deneme": 2
+ },
+ "tanitim-n214b": {
+  "iz": "25d10bc9",
+  "puan": 0.857,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizinki ORZ sayfanız var mı?",
+  "deneme": 3
+ },
+ "tanitim-n215a": {
+  "iz": "b9ceb53b",
+  "puan": 0.951,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Amatör telsizi neden derneğe uğraş?",
+  "deneme": 3
+ },
+ "tanitim-n215b": {
+  "iz": "c2a00ec3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz bir derneğe üye misiniz?",
+  "deneme": 1
+ },
+ "tanitim-n216a": {
+  "iz": "0b85830e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "İlk ayın sonunda ne yaparsınız?",
+  "deneme": 1
+ },
+ "tanitim-n216b": {
+  "iz": "80e1c028",
+  "puan": 0.862,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Siz x içiyonuzu ne zaman yaptınız?",
+  "deneme": 3
+ },
+ "tanitim-n217a": {
+  "iz": "d7262f9e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "İlk görüşmede ne diyeceğinizi nasıl hatırlarsınız?",
+  "deneme": 1
+ },
+ "tanitim-n217b": {
+  "iz": "7571abd3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz kartınıza ne yazardınız?",
+  "deneme": 1
+ },
+ "tanitim-n217c": {
+  "iz": "78d9c414",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Adınızı, yerinizi ve raporu bir kağıda yazın. Karda sitemizde doldurup yazdırabilirsiniz.",
+  "deneme": 1
+ },
+ "tanitim-n218a": {
+  "iz": "d2b2c783",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Mandala basar basmaz konuşulur mu?",
+  "deneme": 1
+ },
+ "tanitim-n218b": {
+  "iz": "87110484",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz bastıktan sonra bekliyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n219a": {
+  "iz": "eef1999f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.1,
+  "duyulan": "Ses düğmesini açınca karşı taraf da yüksek duyar mı?",
+  "deneme": 2
+ },
+ "tanitim-n219b": {
+  "iz": "b13f2e1f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz kulaklık kullanıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n220a": {
+  "iz": "49df1548",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Boştaki hışırtı nasıl kesilir?",
+  "deneme": 1
+ },
+ "tanitim-n220b": {
+  "iz": "41de696f",
+  "puan": 0.873,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.3,
+  "duyulan": "Siz square'ci kaçta tutuyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n221a": {
+  "iz": "233a3a08",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.8,
+  "duyulan": "VFO ile hafıza arasında ne fark var?",
+  "deneme": 3
+ },
+ "tanitim-n221b": {
+  "iz": "c3f0b286",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Sizin hafızanızda kaç frekans var?",
+  "deneme": 1
+ },
+ "tanitim-n222a": {
+  "iz": "150a7004",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Yakın roleye hangi güç yeter?",
+  "deneme": 3
+ },
+ "tanitim-n222b": {
+  "iz": "b37ff8d2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz hangi gücü kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n223a": {
+  "iz": "57ebdf53",
+  "puan": 0.909,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.5,
+  "duyulan": "Skullet hangi noktaya ayarlanır?",
+  "deneme": 3
+ },
+ "tanitim-n223b": {
+  "iz": "538901f5",
+  "puan": 0.933,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.1,
+  "duyulan": "Siz Squelch'i ne sıklıkla değiştiriyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n223c": {
+  "iz": "d2b6a650",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Kışırtı kesilene kadar yavaşça açın, tam orada bırakın. Fazlası zayıf istasyonu da susturur.",
+  "deneme": 1
+ },
+ "tanitim-n224a": {
+  "iz": "819ce73c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.3,
+  "duyulan": "Ses bozuk duyuluyorsa hangi düğme çevrilir?",
+  "deneme": 1
+ },
+ "tanitim-n224b": {
+  "iz": "4bbb12ec",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz rekansı hızlı mı? Yavaş mı çeviriyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n225a": {
+  "iz": "2475451b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Bandı değiştirince anten de değişir mi?",
+  "deneme": 1
+ },
+ "tanitim-n225b": {
+  "iz": "4ed993a2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin anteniniz kaç bantta çalışıyor?",
+  "deneme": 1
+ },
+ "tanitim-n226a": {
+  "iz": "7caa3fec",
+  "puan": 0.877,
+  "son": 0.786,
+  "tohum": 42,
+  "sure": 3.2,
+  "duyulan": "Hangi banta LSP hangisinde USB seçilir?",
+  "deneme": 3
+ },
+ "tanitim-n226b": {
+  "iz": "11ccc968",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz yanlış yan bantta kaldınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n227a": {
+  "iz": "0aa782a1",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.9,
+  "duyulan": "Ban çok gürültülüyse hangi düğme kısılır?",
+  "deneme": 2
+ },
+ "tanitim-n227b": {
+  "iz": "3c6d1fb8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz aref kazancını kısıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n228a": {
+  "iz": "80f2abe1",
+  "puan": 0.973,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Tıp tık eden parazit hangi düğmeyle silinir?",
+  "deneme": 1
+ },
+ "tanitim-n228b": {
+  "iz": "8e5d58a7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Sizde hangi parazit var?",
+  "deneme": 1
+ },
+ "tanitim-n229a": {
+  "iz": "5317fbbf",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Bir frekansta dinleyip başkasında nasıl çağrılır?",
+  "deneme": 1
+ },
+ "tanitim-n229b": {
+  "iz": "29bd88fb",
+  "puan": 0.977,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Siz Split kullandınız mı?",
+  "deneme": 2
+ },
+ "tanitim-n230a": {
+  "iz": "2ac8976e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Anteni cihaza ne uydurur?",
+  "deneme": 1
+ },
+ "tanitim-n230b": {
+  "iz": "094313b6",
+  "puan": 0.909,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Sizin tünürünüz içeride mi, dışarıda mı?",
+  "deneme": 3
+ },
+ "tanitim-n231a": {
+  "iz": "012f15df",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sesiniz neden bozuk çıkar?",
+  "deneme": 1
+ },
+ "tanitim-n231b": {
+  "iz": "9aa388c1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Size hiç sesiniz bozuk dediler mi?",
+  "deneme": 1
+ },
+ "tanitim-n232a": {
+  "iz": "e937f14e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Evin neresinde telsiz daha iyi çeker?",
+  "deneme": 2
+ },
+ "tanitim-n232b": {
+  "iz": "59ebd51c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sizin evde en iyi yer neresi?",
+  "deneme": 1
+ },
+ "tanitim-n233a": {
+  "iz": "c0a42ab6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Balkona hangi küçük anten konur?",
+  "deneme": 1
+ },
+ "tanitim-n233b": {
+  "iz": "a069599b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin balkonunuz hangi yöne bakıyor?",
+  "deneme": 1
+ },
+ "tanitim-n234a": {
+  "iz": "d1535271",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Balkondan dünyaya ulaşılır mı?",
+  "deneme": 1
+ },
+ "tanitim-n234b": {
+  "iz": "7ddc8d05",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz balkondan en uzak nereye ulaştınız?",
+  "deneme": 1
+ },
+ "tanitim-n235a": {
+  "iz": "061de73d",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Halka anteni neden dokunulmaz?",
+  "deneme": 1
+ },
+ "tanitim-n235b": {
+  "iz": "4ae5f244",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz halk anten denediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n236a": {
+  "iz": "646cd062",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Apartman çatısına anten koymak için izin gerekir mi?",
+  "deneme": 1
+ },
+ "tanitim-n236b": {
+  "iz": "e2380009",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin komşularınız izin verdi mi?",
+  "deneme": 1
+ },
+ "tanitim-n237a": {
+  "iz": "eda498a1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Evde sinyal yoksa ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n237b": {
+  "iz": "e71b903b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Siz açık havada nerede kuruyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n238a": {
+  "iz": "f1316010",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Bandın açık olduğu nasıl anlaşılır?",
+  "deneme": 1
+ },
+ "tanitim-n238b": {
+  "iz": "ab5eb1c2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz önce hangi bandı dinliyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n239a": {
+  "iz": "879f2baf",
+  "puan": 0.945,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Güneş, HF bantlarını nasıl açar?",
+  "deneme": 3
+ },
+ "tanitim-n239b": {
+  "iz": "35f6226b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz güneş akısına bakıyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n240a": {
+  "iz": "77aee859",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Güneşteki leke telsizi etkiler mi?",
+  "deneme": 2
+ },
+ "tanitim-n240b": {
+  "iz": "ac8eb7e6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Siz 10 metrenin canlandığını fark ettiniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n241a": {
+  "iz": "2646439e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Manyetik fırtına bandı nasıl etkiler?",
+  "deneme": 1
+ },
+ "tanitim-n241b": {
+  "iz": "6e5b335e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Bugün sizde ka sayısı kaç?",
+  "deneme": 1
+ },
+ "tanitim-n242a": {
+  "iz": "49c51553",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Uydu ufka inince ne olur?",
+  "deneme": 1
+ },
+ "tanitim-n242b": {
+  "iz": "8cd2f383",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 1.9,
+  "duyulan": "Sizin güney ufkunuz açık mı?",
+  "deneme": 3
+ },
+ "tanitim-n243a": {
+  "iz": "b54452ea",
+  "puan": 0.929,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Q o yüz ile Amerika'ya ulaşılır mı?",
+  "deneme": 3
+ },
+ "tanitim-n243b": {
+  "iz": "c207fa14",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 3.1,
+  "duyulan": "Siz bu uydudan en çok hangi ülkeyi duyuyorsunuz?",
+  "deneme": 2
+ },
+ "tanitim-n244a": {
+  "iz": "5709cfeb",
+  "puan": 0.947,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.2,
+  "duyulan": "Ankara'dan Q o yüz için çanak nereye çevrilir?",
+  "deneme": 3
+ },
+ "tanitim-n244b": {
+  "iz": "be27867b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.6,
+  "duyulan": "Sizin iliniz neresi?",
+  "deneme": 1
+ },
+ "tanitim-n244c": {
+  "iz": "b2d5fe02",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.8,
+  "duyulan": "Ankara'dan pusulada 191 derece yani güneye yakın. Çanak 43 derece yukarı bakar. İlinizi sitemize yazın, açısı çıksın.",
+  "deneme": 1
+ },
+ "tanitim-n245a": {
+  "iz": "046b1658",
+  "puan": 0.935,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Ki o yüzden nerelerde yayın yapılmaz?",
+  "deneme": 3
+ },
+ "tanitim-n245b": {
+  "iz": "52854cc3",
+  "puan": 0.923,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 1.8,
+  "duyulan": "Siz bir kına duydunuz mu?",
+  "deneme": 3
+ },
+ "tanitim-n246a": {
+  "iz": "17677484",
+  "puan": 0.915,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Ki o yüzden Morse nerede gönderilir?",
+  "deneme": 3
+ },
+ "tanitim-n246b": {
+  "iz": "747191a2",
+  "puan": 0.98,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.2,
+  "duyulan": "Siz uydudan morst duydunuz mu?",
+  "deneme": 2
+ },
+ "tanitim-n247a": {
+  "iz": "ae520703",
+  "puan": 0.929,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Ki o yüzden dijital modlar nerede?",
+  "deneme": 3
+ },
+ "tanitim-n247b": {
+  "iz": "b1cace32",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz uydudan FT8 denediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n248a": {
+  "iz": "132f0769",
+  "puan": 0.863,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Çünkü o yüzden en geniş yer kimin?",
+  "deneme": 3
+ },
+ "tanitim-n248b": {
+  "iz": "e7295c32",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Siz uydudan en çok hangi dilde konuşuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n249a": {
+  "iz": "5f80fc35",
+  "puan": 0.929,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Q o yüzde kontest nerede yapılır?",
+  "deneme": 3
+ },
+ "tanitim-n249b": {
+  "iz": "0fef1471",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz uydu kontestine katıldınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n250a": {
+  "iz": "a5acc59d",
+  "puan": 0.936,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "HF hangi frekansların adı?",
+  "deneme": 3
+ },
+ "tanitim-n250b": {
+  "iz": "b182956d",
+  "puan": 0.958,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz en çok hangi HF bandını seviyorsunuz?",
+  "deneme": 3
+ },
+ "tanitim-n251a": {
+  "iz": "acb4629e",
+  "puan": 0.9,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "MHz saniyede kaç titreşim demek?",
+  "deneme": 3
+ },
+ "tanitim-n251b": {
+  "iz": "9b7bbcfe",
+  "puan": 0.81,
+  "son": 0.571,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin roleniz kaç MHz?",
+  "deneme": 3
+ },
+ "tanitim-n252a": {
+  "iz": "582ad26a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Bütün dünya hangi saati kullanır?",
+  "deneme": 1
+ },
+ "tanitim-n252b": {
+  "iz": "eca7157f",
+  "puan": 0.967,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Siz logo hangi saatle yazıyorsunuz?",
+  "deneme": 2
+ },
+ "tanitim-n253a": {
+  "iz": "16495b1c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Kısa dalgayı gökten geri çeviren ne?",
+  "deneme": 1
+ },
+ "tanitim-n253b": {
+  "iz": "7168a79e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Siz en uzak sekmeyi nerede duydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n254a": {
+  "iz": "7245ad11",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Uzak istasyona ne denir?",
+  "deneme": 1
+ },
+ "tanitim-n254b": {
+  "iz": "faee441e",
+  "puan": 0.923,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin en uzakta eksiniz neresi?",
+  "deneme": 3
+ },
+ "tanitim-n255a": {
+  "iz": "57f29387",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Herkes aynı anda çağırırsa ne yapılır?",
+  "deneme": 1
+ },
+ "tanitim-n255b": {
+  "iz": "713c2a10",
+  "puan": 0.928,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz Pylab'da kaçıncı çağrıda duyuldunuz?",
+  "deneme": 3
+ },
+ "tanitim-n256a": {
+  "iz": "e08c6b61",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Yüz ülkeyle görüşene hangi ödül verilir?",
+  "deneme": 3
+ },
+ "tanitim-n256b": {
+  "iz": "605b548f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Siz kaç ülkeyle görüştünüz?",
+  "deneme": 1
+ },
+ "tanitim-n257a": {
+  "iz": "7f88f9eb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Konuşurken en yüksek güce ne denir?",
+  "deneme": 2
+ },
+ "tanitim-n257b": {
+  "iz": "243ae0f9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.3,
+  "duyulan": "Sizin cihazınız kaç vat?",
+  "deneme": 3
+ },
+ "tanitim-n258a": {
+  "iz": "155379e7",
+  "puan": 0.978,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Telsiz neden 50 ohm ister?",
+  "deneme": 2
+ },
+ "tanitim-n258b": {
+  "iz": "608f0481",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz anteninizin omunu ölçtünüz mü?",
+  "deneme": 1
+ },
+ "tanitim-n259a": {
+  "iz": "0a1ec963",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.8,
+  "duyulan": "Anten gücü çoğaltır mı?",
+  "deneme": 2
+ },
+ "tanitim-n259b": {
+  "iz": "31e43c27",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin anteninizin kazancı kaç?",
+  "deneme": 1
+ },
+ "tanitim-n260a": {
+  "iz": "1cc41728",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Antenin dibindeki kutu ne işe yarar?",
+  "deneme": 1
+ },
+ "tanitim-n260b": {
+  "iz": "d5de9c2b",
+  "puan": 0.962,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin anteninizde balon var mı?",
   "deneme": 1
  },
  "tanitim-n37a": {
