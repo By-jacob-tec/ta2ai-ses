@@ -422,6 +422,96 @@
   "duyulan": "Sonunda 13 varsa hava istasyonudur.",
   "deneme": 2
  },
+ "balun-01": {
+  "iz": "904ae41f",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 7.4,
+  "duyulan": "Cihaz ve kablo 50 ohm ister. Antenin ohmu ise çoğu zaman farklıdır. Aradaki küçük transformatör ikisini uyumlu yapar.",
+  "deneme": 2
+ },
+ "balun-02": {
+  "iz": "e1d3439d",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Dipolün iki kolu birbirine eştir, kablonun iki teli eş değildir. Balın bu ikisini birbirine bağlar.",
+  "deneme": 1
+ },
+ "balun-03": {
+  "iz": "9b647f91",
+  "puan": 0.978,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.0,
+  "duyulan": "Tek telli anten de iki anda eş değildir. Orada kullanılan transformatörün adı, onun.",
+  "deneme": 1
+ },
+ "balun-04": {
+  "iz": "72599392",
+  "puan": 0.987,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Oran sarım sayısından gelir. Sarım 7 kat artarsa 17 kere 7 yani 49 kat artar.",
+  "deneme": 1
+ },
+ "balun-05": {
+  "iz": "d611b955",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.1,
+  "duyulan": "Akım kablomun dışından geri dönerse kablo da yayın yapar. Kabloyu ferrit halkaya dolayın bu akım kesilir.",
+  "deneme": 1
+ },
+ "balun-06": {
+  "iz": "08ac798a",
+  "puan": 0.964,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Birebir balın umu değiştirmez. Ortadan beslenen dipol de akımın kablomun dışından dönmesini önler.",
+  "deneme": 1
+ },
+ "balun-07": {
+  "iz": "32c69bef",
+  "puan": 0.955,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.3,
+  "duyulan": "Dörde bir balın 200 ohma 50 ohma indiriş ortasından değil biraz yandan beslenen dipolde kullanılır.",
+  "deneme": 3
+ },
+ "balun-08": {
+  "iz": "c6c90177",
+  "puan": 0.966,
+  "son": 0.857,
+  "tohum": 21,
+  "sure": 6.9,
+  "duyulan": "9'a bir unun 450 ohmu 50 ohma indirir, rastgele boyda tele takılır. Çoğu zaman tünür de gerekir.",
+  "deneme": 3
+ },
+ "balun-09": {
+  "iz": "dec92d2f",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 7.4,
+  "duyulan": "49'a bir unun 2450 ohmu 50 ohma indirir. Yarım dalga boyunda ucundan beslenen tel de kullanılır.",
+  "deneme": 2
+ },
+ "balun-10": {
+  "iz": "1fb0ac38",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Yanlış oran takılırsa severe yükselir. Gücün çoğu geri döner, antene az güç gider.",
+  "deneme": 1
+ },
  "bandplani-01": {
   "iz": "ffd687dd",
   "puan": 1.0,
