@@ -4054,5 +4054,85 @@
  "loc-05": {
   "ekran": "FT8’de ve VHF contestlerinde locator verilir. İki kareden aradaki uzaklık hesaplanır.",
   "okunan": "Ef ti sekizde ve vehafe kontestlerinde lokeytır verilir. İki kareden aradaki uzaklık hesaplanır."
+ },
+ "cok-01": {
+  "ekran": "Ters V, ortası direğe asılı bir dipoldür. Uçları aşağı iner. Tek direk yeter, az yer kaplar.",
+  "okunan": "Ters V, ortası direğe asılı bir dipoldür. Uçları aşağı iner. Tek direk yeter, az yer kaplar."
+ },
+ "cok-02": {
+  "ekran": "Trap, telin üstündeki bobin ve kondansatördür. Yüksek bantta telin gerisini ayırır, düşük bantta telin tamamı çalışır.",
+  "okunan": "Trep, telin üstündeki bobin ve kondansatördür. Yüksek bantta telin gerisini ayırır, düşük bantta telin tamamı çalışır."
+ },
+ "cok-03": {
+  "ekran": "Fan dipolde aynı kabloya her bant için ayrı tel bağlanır. Sinyal, boyu uyan teli kendi bulur.",
+  "okunan": "Fan dipolde aynı kabloya her bant için ayrı tel bağlanır. Sinyal, boyu uyan teli kendi bulur."
+ },
+ "cok-04": {
+  "ekran": "G5RV, 31 metrelik teldir. Ortasından aralıklı bir hat iner. Çok bantta çalışır ama tuner ister.",
+  "okunan": "Ci beş ar vi, otuz bir metrelik teldir. Ortasından aralıklı bir hat iner. Çok bantta çalışır ama tünır ister."
+ },
+ "cok-05": {
+  "ekran": "J-pole, VHF için dik bir antendir. Alttan beslenir, radyal istemez. Bakır borudan evde yapılır.",
+  "okunan": "Cey pol, vehafe için dik bir antendir. Alttan beslenir, radyal istemez. Bakır borudan evde yapılır."
+ },
+ "arac-01": {
+  "ekran": "Anten için en iyi yer tavanın ortasıdır. Sac tavan antenin öteki yarısı olur, sinyal her yöne eşit gider.",
+  "okunan": "Anten için en iyi yer tavanın ortasıdır. Sac tavan antenin öteki yarısı olur, sinyal her yöne eşit gider."
+ },
+ "arac-02": {
+  "ekran": "Mıknatıslı anten delik istemez. Kablosunu kapı lastiğinin arasından geçirin, kapı kabloyu ezmesin.",
+  "okunan": "Mıknatıslı anten delik istemez. Kablosunu kapı lastiğinin arasından geçirin, kapı kabloyu ezmesin."
+ },
+ "arac-03": {
+  "ekran": "50 wattlık telsizin elektriğini doğrudan aküden alın. Sigortayı akünün hemen yanına takın.",
+  "okunan": "Elli vatlık cihazın elektriğini doğrudan aküden alın. Sigortayı akünün hemen yanına takın."
+ },
+ "arac-04": {
+  "ekran": "Motor çalışınca cızırtı başlıyorsa kablolara ferrit takın. Anteni ve kabloyu motordan uzak tutun.",
+  "okunan": "Motor çalışınca cızırtı başlıyorsa kablolara ferrit takın. Anteni ve kabloyu motordan uzak tutun."
+ },
+ "arac-05": {
+  "ekran": "Sürerken telsizi elinize almayın. Güvenli bir yere çekin, çağrı işaretinizin sonuna mobil ekleyip konuşun.",
+  "okunan": "Sürerken cihazı elinize almayın. Güvenli bir yere çekin, çağrı işaretinizin sonuna mobil ekleyip konuşun."
+ },
+ "dxcc-01": {
+  "ekran": "DXCC, dünyada kaç ayrı yerle görüştüğünüzü sayan bir ödüldür. Belgesini ARRL verir.",
+  "okunan": "Di eks si si, dünyada kaç ayrı yerle görüştüğünüzü sayan bir ödüldür. Belgesini ey ar ar el verir."
+ },
+ "dxcc-02": {
+  "ekran": "Listede 340 yer var. Hepsi ülke değildir. Uzaktaki bir ada da ayrı sayılır.",
+  "okunan": "Listede üç yüz kırk yer var. Hepsi ülke değildir. Uzaktaki bir ada da ayrı sayılır."
+ },
+ "dxcc-03": {
+  "ekran": "Görüşmek yetmez, onayı da gerekir. LoTW onayı ya da kâğıt QSL kartı geçerlidir.",
+  "okunan": "Görüşmek yetmez, onayı da gerekir. El o ti dabılyu onayı ya da kâğıt kyu es el kartı geçerlidir."
+ },
+ "dxcc-04": {
+  "ekran": "Onaylı 100 yere ulaşınca ilk belgenizi istersiniz. Sonra bant bant, mod mod devam eder.",
+  "okunan": "Onaylı yüz yere ulaşınca ilk belgenizi istersiniz. Sonra bant bant, mod mod devam eder."
+ },
+ "dxcc-05": {
+  "ekran": "Az bulunan bir yer yayına çıkınca herkes birden çağırır. Buna pileup denir. Önce dinleyin, sonra çağırın.",
+  "okunan": "Az bulunan bir yer yayına çıkınca herkes birden çağırır. Buna paylap denir. Önce dinleyin, sonra çağırın."
+ },
+ "qsb-01": {
+  "ekran": "Sinyal size iki ayrı yoldan gelebilir. İki dalga üst üste binince güçlenir, ters düşünce söner.",
+  "okunan": "Sinyal size iki ayrı yoldan gelebilir. İki dalga üst üste binince güçlenir, ters düşünce söner."
+ },
+ "qsb-02": {
+  "ekran": "Gökteki katman hep kıpırdar, yollar da değişir. Sinyal bu yüzden gelir gider. Kısaltması QSB’dir.",
+  "okunan": "Gökteki katman hep kıpırdar, yollar da değişir. Sinyal bu yüzden gelir gider. Kısaltması kyu es bidir."
+ },
+ "qsb-03": {
+  "ekran": "S metre, gelen sinyalin gücünü gösterir. S9 güçlü sinyaldir. İki basamak arası 6 desibeldir.",
+  "okunan": "Es metre, gelen sinyalin gücünü gösterir. Es dokuz güçlü sinyaldir. İki basamak arası altı desibeldir."
+ },
+ "qsb-04": {
+  "ekran": "VHF’te sinyal zayıfsa yarım metre yana kayın. Dalgalar orada üst üste binebilir.",
+  "okunan": "Vehafede sinyal zayıfsa yarım metre yana kayın. Dalgalar orada üst üste binebilir."
+ },
+ "qsb-05": {
+  "ekran": "Sinyal sönüyorsa görüşmeyi bırakmayın. Kısa konuşun, çağrı işaretini ve raporu iki kez söyleyin.",
+  "okunan": "Sinyal sönüyorsa görüşmeyi bırakmayın. Kısa konuşun, çağrı işaretini ve raporu iki kez söyleyin."
  }
 }
