@@ -7254,13 +7254,13 @@
   "deneme": 3
  },
  "tanitim-n139b": {
-  "iz": "b87a92be",
-  "puan": 0.844,
+  "iz": "43961fcf",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 21,
-  "sure": 1.9,
-  "duyulan": "Sizse böyle bir gördünüz mü?",
-  "deneme": 3
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin anteniniz de severe bir oldu mu?",
+  "deneme": 1
  },
  "tanitim-n140a": {
   "iz": "90639581",
@@ -8559,13 +8559,13 @@
   "deneme": 1
  },
  "tanitim-n211b": {
-  "iz": "91ee14a6",
-  "puan": 0.824,
+  "iz": "25238e85",
+  "puan": 1.0,
   "son": 1.0,
-  "tohum": 42,
-  "sure": 2.4,
-  "duyulan": "Sizin SW el belgeniz var mı?",
-  "deneme": 3
+  "tohum": 21,
+  "sure": 2.0,
+  "duyulan": "Siz de dinleyici belgesi var mı?",
+  "deneme": 2
  },
  "tanitim-n212a": {
   "iz": "bfadbb32",
@@ -8649,12 +8649,12 @@
   "deneme": 1
  },
  "tanitim-n216b": {
-  "iz": "80e1c028",
-  "puan": 0.862,
+  "iz": "9caaaeb6",
+  "puan": 0.871,
   "son": 1.0,
-  "tohum": 42,
+  "tohum": 7,
   "sure": 2.5,
-  "duyulan": "Siz x içiyonuzu ne zaman yaptınız?",
+  "duyulan": "X'lik tü çağrınızı ne zaman yaptınız?",
   "deneme": 3
  },
  "tanitim-n217a": {
