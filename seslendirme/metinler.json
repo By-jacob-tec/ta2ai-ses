@@ -3177,15 +3177,15 @@
  },
  "swr-o2": {
   "ekran": "NanoVNA, antenin SWR değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır.",
-  "okunan": "Nano ve en a, antenin severe değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır."
+  "okunan": "Nano vieney, antenin severe değerini frekans frekans çizer. Çukurun dibi, antenin en uygun olduğu frekanstır."
  },
  "swr-o3": {
   "ekran": "NanoVNA’yı yayın yapan cihaza bağlamayın, bozulur. Önce kalibrasyonunu yapın, sonra anteni takın.",
-  "okunan": "Nano ve en ayı yayın yapan cihaza bağlamayın, bozulur. Önce kalibrasyonunu yapın, sonra anteni takın."
+  "okunan": "Nano vieneyi yayın yapan cihaza bağlamayın, bozulur. Önce kalibrasyonunu yapın, sonra anteni takın."
  },
  "swr-o4": {
-  "ekran": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
-  "okunan": "Yapay yük, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz."
+  "ekran": "Dummy load, anten yerine takılır ve gücü ısıya çevirir. Böylece telsizi havaya yayın yapmadan denersiniz.",
+  "okunan": "Damıy load, anten yerine takılır ve gücü ısıya çevirir. Böylece cihazı havaya yayın yapmadan denersiniz."
  },
  "ici-a1": {
   "ekran": "Antene binlerce istasyon aynı anda gelir. Alıcının işi, içlerinden birini seçmektir.",
@@ -5225,7 +5225,7 @@
  },
  "nano-1": {
   "ekran": "NanoVNA, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken telsiz gerekmez.",
-  "okunan": "Nano ve en a, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez."
+  "okunan": "Nano vieney, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez."
  },
  "nano-2": {
   "ekran": "Önce ölçeceğiniz aralığı yazın. 40 metre bandı için 6,5 ile 7,5 megahertz arası yeter.",
