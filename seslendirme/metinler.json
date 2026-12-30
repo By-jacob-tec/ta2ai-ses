@@ -4236,8 +4236,8 @@
   "okunan": "Anten kusursuz uyunca severe kaç olur?"
  },
  "tanitim-n139b": {
-  "ekran": "Siz SWR 1 gördünüz mü?",
-  "okunan": "Siz severe bir gördünüz mü?"
+  "ekran": "Sizin anteninizde SWR 1 oldu mu?",
+  "okunan": "Sizin anteninizde severe bir oldu mu?"
  },
  "tanitim-n140a": {
   "ekran": "SWR 1,5 ise yayın yapılır mı?",
@@ -4816,8 +4816,8 @@
   "okunan": "Dinleyicinin de belgesi olur mu?"
  },
  "tanitim-n211b": {
-  "ekran": "Sizin SWL belgeniz var mı?",
-  "okunan": "Sizin es dabılyu el belgeniz var mı?"
+  "ekran": "Sizde dinleyici belgesi var mı?",
+  "okunan": "Sizde dinleyici belgesi var mı?"
  },
  "tanitim-n212a": {
   "ekran": "Belgeyi aldınız, ilk hafta ne yapılır?",
@@ -4856,8 +4856,8 @@
   "okunan": "İlk ayın sonunda ne yaparsınız?"
  },
  "tanitim-n216b": {
-  "ekran": "Siz ilk CQ’nuzu ne zaman yaptınız?",
-  "okunan": "Siz ilk si kyunuzu ne zaman yaptınız?"
+  "ekran": "İlk CQ çağrınızı ne zaman yaptınız?",
+  "okunan": "İlk si kyu çağrınızı ne zaman yaptınız?"
  },
  "tanitim-n217a": {
   "ekran": "İlk görüşmede ne diyeceğinizi nasıl hatırlarsınız?",
