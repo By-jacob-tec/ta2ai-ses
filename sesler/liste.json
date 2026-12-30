@@ -1,4 +1,76 @@
 {
+ "acil-1": {
+  "iz": "c641380a",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Depremde ya da selle telefonlar susabilir. Amatör telsiz bir akü ve bir antenle tek başına çalışır.",
+  "deneme": 1
+ },
+ "acil-2": {
+  "iz": "b436b1ba",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.2,
+  "duyulan": "Önce dinleyin, frekansta adil görüşme varsa susun, yalnızca sizden istenince konuşun.",
+  "deneme": 1
+ },
+ "acil-3": {
+  "iz": "bfb29a3b",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Yardım isteğini duyarsanız yazın yer, kişi sayısı, ne gerektiği ve saat. Sonra 112'ye ulaştırın.",
+  "deneme": 1
+ },
+ "acil-4": {
+  "iz": "6dd156e8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Mesajı yazıldığı gibi kısa okuyun. Karşı taraf tekrar etsin. Yanlış varsa düzeltin.",
+  "deneme": 1
+ },
+ "acil-5": {
+  "iz": "b0481db1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.6,
+  "duyulan": "Çantanız hazır dursun. Cihaz, dolu akü, yedek anten, kağıt, kalem ve çevrenizdeki rölelerin listesi.",
+  "deneme": 1
+ },
+ "acil-m1": {
+  "iz": "3d1c2f6b",
+  "puan": 0.959,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 7.3,
+  "duyulan": "Tatbikat. Burası Tango Alpha 2 Alpha India. Köy okulunun önünde iki yaralı var. Ambulans gerekiyor. Saat 14.20.",
+  "deneme": 3
+ },
+ "acil-m2": {
+  "iz": "44c2dcfd",
+  "puan": 0.961,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.2,
+  "duyulan": "Tatbikat. Burası Tango Alpha 2 Alpha India. Derenin yanındaki evde 5 kişi mahsur kaldı. Bot gerekiyor. Saat 9.45.",
+  "deneme": 1
+ },
+ "acil-m3": {
+  "iz": "8e9419cc",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "Tatbikat. Burası Tango Alfa 2 Alfa India. Spor salonunda 40 kişi var. Yaralı yok. Battaniye gerekiyor. Saat 21.10.",
+  "deneme": 1
+ },
  "alfabe-01": {
   "iz": "cd8ed582",
   "puan": 0.977,
@@ -594,12 +666,12 @@
   "deneme": 1
  },
  "bandplani-05": {
-  "iz": "2d167a42",
-  "puan": 1.0,
+  "iz": "84ab702f",
+  "puan": 0.989,
   "son": 1.0,
   "tohum": 7,
-  "sure": 5.8,
-  "duyulan": "İnce kırmızı çizgi işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir.",
+  "sure": 3.1,
+  "duyulan": "Kırmızı çizgi bir kın yeridir. Burada yalnızca dinlenir.",
   "deneme": 1
  },
  "bandplani-06": {
@@ -4832,6 +4904,60 @@
   "duyulan": "Adif dosyasını da alın. Görüşmeler asıl defterinize, oradan LOTW'ya gider.",
   "deneme": 3
  },
+ "nano-1": {
+  "iz": "c7a0b385",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Nano ve ENA, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez.",
+  "deneme": 1
+ },
+ "nano-2": {
+  "iz": "f060cd93",
+  "puan": 0.887,
+  "son": 0.786,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Önce ölçeceğiniz aralığı yazın. 40 metre bandı için 6.5 ile 7.5 MHz arası yeter.",
+  "deneme": 3
+ },
+ "nano-3": {
+  "iz": "555e5d85",
+  "puan": 0.966,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Sonra kalibrasyon yapın. Kutudaki 3 partayı sırayla takın açık, kısa devve ve 50 ohm yük.",
+  "deneme": 1
+ },
+ "nano-4": {
+  "iz": "2ab9c704",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Şimdi anteni takın. Çizginin çukuru antenin en iyi çalıştığı frekansı gösterir.",
+  "deneme": 1
+ },
+ "nano-5": {
+  "iz": "c88ccb46",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Çukur istediğiniz frekansın solundaysa tel uzundur, kısaltın. Sağındaysa tel kısadır, uzatın.",
+  "deneme": 1
+ },
+ "nano-6": {
+  "iz": "98505a6c",
+  "puan": 0.99,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "Yayın yapan, cihaza bağlamayın, bozuluş, anten kablosunun orta ucunu önce gövdesine değdirin, üstündeki elektrik boşalsın.",
+  "deneme": 1
+ },
  "onay-01": {
   "iz": "ca94abcf",
   "puan": 1.0,
@@ -4867,6 +4993,51 @@
   "sure": 6.8,
   "duyulan": "enrikyoarzek.com amatörlerin rehberidir. Çağrı işaretinizi yazan sizi bulur. Logonuzu da orada tutabilirsiniz.",
   "deneme": 3
+ },
+ "parazit-1": {
+  "iz": "e227f140",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Önce dinleyin, hafif fışırtı olandır. Vızıltı, tıkırtı ya da hiç kesilmeyen cızırtı ise parazittir.",
+  "deneme": 1
+ },
+ "parazit-2": {
+  "iz": "9af0eb68",
+  "puan": 0.994,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Cihazı aküle çalıştırın ve ana sigortayı kapatın. Parazit kesilirse kaynak evinizin içindedir.",
+  "deneme": 1
+ },
+ "parazit-3": {
+  "iz": "7cad60b6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "Sigortaları tek tek açın. Parazit geri gelince durun, kaynak o odadadır. Sonra cihazları tek tek prizden çekin.",
+  "deneme": 1
+ },
+ "parazit-4": {
+  "iz": "789f161d",
+  "puan": 0.994,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Pilli küçük bir radyoyu AM'e alın, cihazlara yaklaştırın. En çok cızırdadığı yer kaynağın yeridir.",
+  "deneme": 1
+ },
+ "parazit-5": {
+  "iz": "3fe9c627",
+  "puan": 0.989,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "Kaynağın kablosunu ferrit halkıya birkaç kez dolayın. Yetmezse cihazı değiştirin, anteni evden uzaklaştırın.",
+  "deneme": 1
  },
  "pc-0": {
   "iz": "90d1257e",
