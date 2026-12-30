@@ -5435,6 +5435,51 @@
   "duyulan": "Kartpostayla ya da derneklerin QSL bürosuyla gider. Bugün internetten onaylamak da yaygındır. El OTW ve İQSL gibi.",
   "deneme": 3
  },
+ "rf-1": {
+  "iz": "c6da5430",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Radyo dalgası röntgen gibi iyonlaştırıcı değildir ama güçlü olduğu yerde vücudu ısıtır, antene dokunan yanar.",
+  "deneme": 1
+ },
+ "rf-2": {
+  "iz": "a1bcbc8b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Antenden uzaklaştıkça etki hızla azalır. Uzaklık iki katına çıkınca dörtte bire iner.",
+  "deneme": 1
+ },
+ "rf-3": {
+  "iz": "c6bf9680",
+  "puan": 0.947,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.1,
+  "duyulan": "SS bir de güç konuştukça gelir, susunca gider. FM de hep tamdır. Aynı güç de FM için daha uzakta durulur.",
+  "deneme": 3
+ },
+ "rf-4": {
+  "iz": "c26575de",
+  "puan": 0.984,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Yagi gücü önünde toplaş, insanların durduğu yöne çevirip yayın yapmayın.",
+  "deneme": 1
+ },
+ "rf-5": {
+  "iz": "2b1bacb3",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 5.2,
+  "duyulan": "El tesisinin antenini başınızdan uzak tutun. Kısa konuşun, yetiyorsa düşük güç seçin.",
+  "deneme": 3
+ },
  "rgir-1": {
   "iz": "9cd1beab",
   "puan": 0.959,
