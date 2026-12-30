@@ -248,8 +248,8 @@
   "okunan": "Geri kalan geniş bölüm konuşmaya açıktır. Es es bi iki bin yedi yüz hertz yer kaplar, bu yüzden en çok yeri o ister."
  },
  "bandplani-05": {
-  "ekran": "İnce kırmızı çizgi, işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir.",
-  "okunan": "İnce kırmızı çizgi, işaret istasyonlarının yeridir. Burada yayın yapılmaz, yalnızca dinlenir."
+  "ekran": "Kırmızı çizgi beacon yeridir. Burada yalnızca dinlenir.",
+  "okunan": "Kırmızı çizgi bikın yeridir. Burada yalnızca dinlenir."
  },
  "bandplani-06": {
   "ekran": "1927, Washington. Ülkeler amatörlere 160, 80, 40, 20 ve 10 metreyi ayırdı. Her bant, öncekinin yarısı kadar dalga boyundadır.",
@@ -5222,5 +5222,81 @@
  "tanitim-n260b": {
   "ekran": "Sizin anteninizde balun var mı?",
   "okunan": "Sizin anteninizde balun var mı?"
+ },
+ "nano-1": {
+  "ekran": "NanoVNA, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken telsiz gerekmez.",
+  "okunan": "Nano ve en a, antenin hangi frekansta iyi çalıştığını gösteren küçük bir ölçü aletidir. Ölçerken başka cihaz gerekmez."
+ },
+ "nano-2": {
+  "ekran": "Önce ölçeceğiniz aralığı yazın. 40 metre bandı için 6,5 ile 7,5 megahertz arası yeter.",
+  "okunan": "Önce ölçeceğiniz aralığı yazın. Kırk metre bandı için altı buçuk ile yedi buçuk megahertz arası yeter."
+ },
+ "nano-3": {
+  "ekran": "Sonra kalibrasyon yapın. Kutudaki üç parçayı sırayla takın: açık, kısa devre ve 50 ohm yük.",
+  "okunan": "Sonra kalibrasyon yapın. Kutudaki üç parçayı sırayla takın: açık, kısa devre ve elli om yük."
+ },
+ "nano-4": {
+  "ekran": "Şimdi anteni takın. Çizginin çukuru, antenin en iyi çalıştığı frekansı gösterir.",
+  "okunan": "Şimdi anteni takın. Çizginin çukuru, antenin en iyi çalıştığı frekansı gösterir."
+ },
+ "nano-5": {
+  "ekran": "Çukur istediğiniz frekansın solundaysa tel uzundur, kısaltın. Sağındaysa tel kısadır, uzatın.",
+  "okunan": "Çukur istediğiniz frekansın solundaysa tel uzundur, kısaltın. Sağındaysa tel kısadır, uzatın."
+ },
+ "nano-6": {
+  "ekran": "Yayın yapan telsize bağlamayın, bozulur. Anten kablosunun orta ucunu önce gövdesine değdirin, üstündeki elektrik boşalsın.",
+  "okunan": "Yayın yapan cihaza bağlamayın, bozulur. Anten kablosunun orta ucunu önce gövdesine değdirin, üstündeki elektrik boşalsın."
+ },
+ "parazit-1": {
+  "ekran": "Önce dinleyin. Hafif hışırtı olağandır. Vızıltı, tıkırtı ya da hiç kesilmeyen cızırtı ise parazittir.",
+  "okunan": "Önce dinleyin. Hafif hışırtı olağandır. Vızıltı, tıkırtı ya da hiç kesilmeyen cızırtı ise parazittir."
+ },
+ "parazit-2": {
+  "ekran": "Telsizi aküyle çalıştırın ve ana sigortayı kapatın. Parazit kesilirse kaynak evinizin içindedir.",
+  "okunan": "Cihazı aküyle çalıştırın ve ana sigortayı kapatın. Parazit kesilirse kaynak evinizin içindedir."
+ },
+ "parazit-3": {
+  "ekran": "Sigortaları tek tek açın. Parazit geri gelince durun, kaynak o odadadır. Sonra cihazları tek tek prizden çekin.",
+  "okunan": "Sigortaları tek tek açın. Parazit geri gelince durun, kaynak o odadadır. Sonra cihazları tek tek prizden çekin."
+ },
+ "parazit-4": {
+  "ekran": "Pilli küçük bir radyoyu AM’e alın, cihazlara yaklaştırın. En çok cızırdadığı yer, kaynağın yeridir.",
+  "okunan": "Pilli küçük bir radyoyu a eme alın, cihazlara yaklaştırın. En çok cızırdadığı yer, kaynağın yeridir."
+ },
+ "parazit-5": {
+  "ekran": "Kaynağın kablosunu ferrit halkaya birkaç kez dolayın. Yetmezse cihazı değiştirin, anteni evden uzaklaştırın.",
+  "okunan": "Kaynağın kablosunu ferrit halkaya birkaç kez dolayın. Yetmezse cihazı değiştirin, anteni evden uzaklaştırın."
+ },
+ "acil-1": {
+  "ekran": "Depremde ya da selde telefonlar susabilir. Telsiz, bir akü ve bir antenle tek başına çalışır.",
+  "okunan": "Depremde ya da selde telefonlar susabilir. Amatör telsiz, bir akü ve bir antenle tek başına çalışır."
+ },
+ "acil-2": {
+  "ekran": "Önce dinleyin. Frekansta acil görüşme varsa susun. Yalnızca sizden istenince konuşun.",
+  "okunan": "Önce dinleyin. Frekansta acil görüşme varsa susun. Yalnızca sizden istenince konuşun."
+ },
+ "acil-3": {
+  "ekran": "Yardım isteyeni duyarsanız yazın: yer, kişi sayısı, ne gerektiği ve saat. Sonra 112’ye ulaştırın.",
+  "okunan": "Yardım isteyeni duyarsanız yazın: yer, kişi sayısı, ne gerektiği ve saat. Sonra yüz on ikiye ulaştırın."
+ },
+ "acil-4": {
+  "ekran": "Mesajı yazıldığı gibi, kısa okuyun. Karşı taraf tekrar etsin. Yanlış varsa düzeltin.",
+  "okunan": "Mesajı yazıldığı gibi, kısa okuyun. Karşı taraf tekrar etsin. Yanlış varsa düzeltin."
+ },
+ "acil-5": {
+  "ekran": "Çantanız hazır dursun: telsiz, dolu akü, yedek anten, kâğıt, kalem ve çevrenizdeki rölelerin listesi.",
+  "okunan": "Çantanız hazır dursun: cihaz, dolu akü, yedek anten, kâğıt, kalem ve çevrenizdeki rölelerin listesi."
+ },
+ "acil-m1": {
+  "ekran": "Tatbikat. Burası TA2AI. Köy okulunun önünde iki yaralı var. Ambulans gerekiyor. Saat 14.20.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa İndia. Köy okulunun önünde iki yaralı var. Ambulans gerekiyor. Saat on dört yirmi."
+ },
+ "acil-m2": {
+  "ekran": "Tatbikat. Burası TA2AI. Derenin yanındaki evde beş kişi mahsur kaldı. Bot gerekiyor. Saat 09.45.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa İndia. Derenin yanındaki evde beş kişi mahsur kaldı. Bot gerekiyor. Saat dokuz kırk beş."
+ },
+ "acil-m3": {
+  "ekran": "Tatbikat. Burası TA2AI. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat 21.10.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa İndia. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat yirmi bir on."
  }
 }
