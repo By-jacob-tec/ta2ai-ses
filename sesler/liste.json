@@ -7028,6 +7028,339 @@
   "duyulan": "Örnek 7,1 MHz, 143 bölü 7,1, yaklaşık 20 metre.",
   "deneme": 3
  },
+ "tanitim-n127a": {
+  "iz": "00e24145",
+  "puan": 0.936,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "En basit HF anteni hangisi?",
+  "deneme": 3
+ },
+ "tanitim-n127b": {
+  "iz": "eca5644d",
+  "puan": 0.926,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Sizin dipolunuz hangi bant için?",
+  "deneme": 3
+ },
+ "tanitim-n128a": {
+  "iz": "c911a58e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Her yöne eşit yayın yapan anten hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n128b": {
+  "iz": "eaff3255",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz dik anten mi, yatay anten mi kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n129a": {
+  "iz": "2a744920",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Tek ucundan beslenen anten nasıl çalışır?",
+  "deneme": 1
+ },
+ "tanitim-n129b": {
+  "iz": "13c8e46d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin telinizin öbür ucu nereye bağlı?",
+  "deneme": 1
+ },
+ "tanitim-n130a": {
+  "iz": "73b8034e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Gücü tek yöne toplayan anten hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n130b": {
+  "iz": "8c0feebd",
+  "puan": 0.957,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Sizin yâginiz kaç elemanla?",
+  "deneme": 3
+ },
+ "tanitim-n131a": {
+  "iz": "b569c2f7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Telden kare anten olur mu?",
+  "deneme": 1
+ },
+ "tanitim-n131b": {
+  "iz": "6769fbc5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz hiç halka anten yaptınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n132a": {
+  "iz": "8016ddb5",
+  "puan": 0.967,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 2.5,
+  "duyulan": "Tek direğe hangi halka antena sılış?",
+  "deneme": 2
+ },
+ "tanitim-n132b": {
+  "iz": "e17b8936",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin bahçenizde yüksek bir ağaç var mı?",
+  "deneme": 1
+ },
+ "tanitim-n133a": {
+  "iz": "82dfd49a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Yeri dar olan hangi yön antenini kurar?",
+  "deneme": 1
+ },
+ "tanitim-n133b": {
+  "iz": "470d921e",
+  "puan": 0.923,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Siz Moxon denediniz mi?",
+  "deneme": 3
+ },
+ "tanitim-n134a": {
+  "iz": "4613a20d",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "İki bandı tek antenle nasıl toplarsınız?",
+  "deneme": 1
+ },
+ "tanitim-n134b": {
+  "iz": "445f397f",
+  "puan": 0.969,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz uyduyu elde antenne dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n135a": {
+  "iz": "ac6d78a3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Daha az gürültü duyan Yagi hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n135b": {
+  "iz": "4df383f5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin bulunduğunuz yerde gürültü çok mu?",
+  "deneme": 1
+ },
+ "tanitim-n136a": {
+  "iz": "ea56ec10",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Anten telini hesaptan neden uzun keseriz?",
+  "deneme": 1
+ },
+ "tanitim-n136b": {
+  "iz": "a591bce0",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.4,
+  "duyulan": "Siz ilk elinizi kısa mı kestiniz?",
+  "deneme": 2
+ },
+ "tanitim-n137a": {
+  "iz": "56c39175",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Antenin uzun olduğunu nereden anlarsınız?",
+  "deneme": 1
+ },
+ "tanitim-n137b": {
+  "iz": "1cccb0d0",
+  "puan": 0.963,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz antenimizi kaç kez kestiniz?",
+  "deneme": 1
+ },
+ "tanitim-n138a": {
+  "iz": "aeab015d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Gönderdiğiniz gücün ne kadarı geri döner?",
+  "deneme": 1
+ },
+ "tanitim-n138b": {
+  "iz": "affbf05b",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sizin severe değeriniz kaç?",
+  "deneme": 1
+ },
+ "tanitim-n139a": {
+  "iz": "5fb28256",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.6,
+  "duyulan": "Anten kusursuz uyunca severek aç olur.",
+  "deneme": 3
+ },
+ "tanitim-n139b": {
+  "iz": "b87a92be",
+  "puan": 0.844,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.9,
+  "duyulan": "Sizse böyle bir gördünüz mü?",
+  "deneme": 3
+ },
+ "tanitim-n140a": {
+  "iz": "90639581",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Severe bir buçuk ise yayın yapılır mı?",
+  "deneme": 1
+ },
+ "tanitim-n140b": {
+  "iz": "7ce9a556",
+  "puan": 0.983,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Sizin en iyi bandınızı da severek aç.",
+  "deneme": 1
+ },
+ "tanitim-n141b": {
+  "iz": "5b52fb3d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Sizin cihazınız severe 2 de gücünü kısıyor mu?",
+  "deneme": 1
+ },
+ "tanitim-n142a": {
+  "iz": "cf73cfe6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Severe 3 ise yayına devam edilir mi?",
+  "deneme": 1
+ },
+ "tanitim-n143a": {
+  "iz": "2d0b98ff",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Sever'e 10 çıkarsa sorun nerede olabilir?",
+  "deneme": 1
+ },
+ "tanitim-n143b": {
+  "iz": "78b82376",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.0,
+  "duyulan": "Sizin kablonuz hiç koptu mu?",
+  "deneme": 1
+ },
+ "tanitim-n144b": {
+  "iz": "5e2b5eb5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.1,
+  "duyulan": "Siz severe metreyi sürekli takılı mı tutuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n146a": {
+  "iz": "d19b6832",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Severe metrede neden iki ibre var?",
+  "deneme": 1
+ },
+ "tanitim-n147b": {
+  "iz": "4188d022",
+  "puan": 0.975,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz ebrelerin kesiştiği yere bakıyor muydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n149a": {
+  "iz": "ee6c18dc",
+  "puan": 0.889,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "HF'te neden SSB ile konuşulur?",
+  "deneme": 3
+ },
+ "tanitim-n150b": {
+  "iz": "735fe4f5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin 40 metrede sevdiğiniz frekans hangisi?",
+  "deneme": 1
+ },
  "tanitim-n37a": {
   "iz": "3084dab8",
   "puan": 1.0,
