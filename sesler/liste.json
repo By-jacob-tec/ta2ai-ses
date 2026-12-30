@@ -422,6 +422,51 @@
   "duyulan": "Sonunda 13 varsa hava istasyonudur.",
   "deneme": 2
  },
+ "arac-01": {
+  "iz": "e079b4ae",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Anten için en iyi yer tavanın ortasıdır. Sak tavan antenin öteki yarısı olur, sinyal her yöne eşit gider.",
+  "deneme": 1
+ },
+ "arac-02": {
+  "iz": "c269102d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Mıknatıslı anten delik istemez, kablosunu kapı lastiğinin arasından geçirin, kapı kabloyu ezmesin.",
+  "deneme": 1
+ },
+ "arac-03": {
+  "iz": "84804e78",
+  "puan": 0.981,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "50 Watt'lık cihazın elektriğini doğrudan aküden alın. Sigortayı akünün hemen yanına takın.",
+  "deneme": 1
+ },
+ "arac-04": {
+  "iz": "229ceb13",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Motor çalışınca cızırtı başlıyorsa kablolara ferrit takın. Anteni ve kabloyu motordan uzak tutun.",
+  "deneme": 1
+ },
+ "arac-05": {
+  "iz": "06a7abe7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Sürerken cihazı elinize almayın. Güvenli bir yere çekin, çağrı işaretinizin sonuna mobil ekleyip konuşun.",
+  "deneme": 1
+ },
  "balun-01": {
   "iz": "904ae41f",
   "puan": 0.99,
@@ -1095,6 +1140,51 @@
   "tohum": 7,
   "sure": 6.2,
   "duyulan": "Amatör telsizcilikte çok sayıda bant, daha fazla güç ve kendi çağrı işaretiniz olur. Bunun için sınav kazanılır.",
+  "deneme": 1
+ },
+ "cok-01": {
+  "iz": "c1229981",
+  "puan": 0.972,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.3,
+  "duyulan": "Ters B, ortası direğe asılı bir dip oldur. Uçları aşağı iner. Tek direk yeter, az yer kaplar.",
+  "deneme": 1
+ },
+ "cok-02": {
+  "iz": "8d67c60a",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.4,
+  "duyulan": "Trap, telin üstündeki bobin ve kondansatördür. Yüksek banta telin gerisini ayırır, düşük banta telin tamamı çalışır.",
+  "deneme": 2
+ },
+ "cok-03": {
+  "iz": "ba109bd3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.8,
+  "duyulan": "Fan dipolde aynı kabloya her bant için ayrı tel bağlanır. Sinyal, boyu uyan teli kendi bulur.",
+  "deneme": 2
+ },
+ "cok-04": {
+  "iz": "abcc0b8e",
+  "puan": 0.96,
+  "son": 0.929,
+  "tohum": 42,
+  "sure": 5.8,
+  "duyulan": "Dibeş harbi 31 metrelik teldir. Ortasından aralıklı bir hat iner. Çok bantta çalışır ama tünör ister.",
+  "deneme": 3
+ },
+ "cok-05": {
+  "iz": "3c4800a3",
+  "puan": 0.962,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "J-Pol ve Hafe için dik bir antendir. Alttan beslenir, radyal istemez. Bakış borudan evde yapılır.",
   "deneme": 1
  },
  "contest-01": {
@@ -1806,6 +1896,51 @@
   "tohum": 7,
   "sure": 4.7,
   "duyulan": "Dört sistem birbirini anlamaz. İki telsizde de aynı sistem olmalı.",
+  "deneme": 1
+ },
+ "dxcc-01": {
+  "iz": "8263905b",
+  "puan": 0.898,
+  "son": 0.714,
+  "tohum": 42,
+  "sure": 6.4,
+  "duyulan": "D-XTC, dünyada kaç ayrı yerle görüştüğünüzü sayan bir ödüldür. Belgesini ARRL verir.",
+  "deneme": 3
+ },
+ "dxcc-02": {
+  "iz": "ad08207d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Listede 340 yer var. Hepsi ülke değildir. Uzaktaki bir ada da ayrı sayılır.",
+  "deneme": 1
+ },
+ "dxcc-03": {
+  "iz": "55a36439",
+  "puan": 0.886,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.9,
+  "duyulan": "Görüşmek yetmez, onayı da gerekir. LOT, W onayı ya da Kağıt QSL kartı geçerlidir.",
+  "deneme": 3
+ },
+ "dxcc-04": {
+  "iz": "1a0bb6a1",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Onaylı yüz yere ulaşınca ip belgenizi istersiniz. Sonra bant bant mod mod devam eder.",
+  "deneme": 1
+ },
+ "dxcc-05": {
+  "iz": "5d9f52f3",
+  "puan": 0.988,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.8,
+  "duyulan": "Az bulunan bir yer yayına çıkınca herkes birden çağırır. Buna paylat denir. Önce dinleyin sonra çağırın.",
   "deneme": 1
  },
  "echolink-1": {
@@ -5550,6 +5685,51 @@
   "tohum": 7,
   "sure": 5.7,
   "duyulan": "Amerika Birleşik Devletleri ve Japonya uyduyu görmez. Onlarla bu uydudan konuşulmaz.",
+  "deneme": 1
+ },
+ "qsb-01": {
+  "iz": "babe574e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Sinyal size iki ayrı yoldan gelebilir. İki dalga üst üste binince güçlenir, ters düşünce söner.",
+  "deneme": 1
+ },
+ "qsb-02": {
+  "iz": "9bc73946",
+  "puan": 0.963,
+  "son": 0.643,
+  "tohum": 7,
+  "sure": 5.9,
+  "duyulan": "Gökteki katman hep kıpırdar, yollar da değişir. Sinyal bu yüzden gelir gider, kısaltması QSB'dir.",
+  "deneme": 3
+ },
+ "qsb-03": {
+  "iz": "997516ee",
+  "puan": 0.976,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "S metre, gelen sinyalin gücünü gösterir. S9 güçlü sinyaldir. İki basamak arası 6 decibeldir.",
+  "deneme": 1
+ },
+ "qsb-04": {
+  "iz": "bb001ba4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.9,
+  "duyulan": "Ve hafede sinyal zayıfsa yarım metre yana kayın. Dalgalar orada üst üste binebilir.",
+  "deneme": 1
+ },
+ "qsb-05": {
+  "iz": "cd83f13f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Sinyal sönüyorsa görüşmeyi bırakmayın. Kısa konuşun, çağrı işaretini ve raporu iki kez söyleyin.",
   "deneme": 1
  },
  "qsl-01": {
