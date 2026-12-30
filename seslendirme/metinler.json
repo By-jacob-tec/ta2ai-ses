@@ -4134,5 +4134,1093 @@
  "qsb-05": {
   "ekran": "Sinyal sönüyorsa görüşmeyi bırakmayın. Kısa konuşun, çağrı işaretini ve raporu iki kez söyleyin.",
   "okunan": "Sinyal sönüyorsa görüşmeyi bırakmayın. Kısa konuşun, çağrı işaretini ve raporu iki kez söyleyin."
+ },
+ "tanitim-n127a": {
+  "ekran": "En basit HF anteni hangisi?",
+  "okunan": "En basit heçef anteni hangisi?"
+ },
+ "tanitim-n127b": {
+  "ekran": "Sizin dipolünüz hangi bant için?",
+  "okunan": "Sizin dipolünüz hangi bant için?"
+ },
+ "tanitim-n128a": {
+  "ekran": "Her yöne eşit yayın yapan anten hangisi?",
+  "okunan": "Her yöne eşit yayın yapan anten hangisi?"
+ },
+ "tanitim-n128b": {
+  "ekran": "Siz dik anten mi, yatay anten mi kullanıyorsunuz?",
+  "okunan": "Siz dik anten mi, yatay anten mi kullanıyorsunuz?"
+ },
+ "tanitim-n129a": {
+  "ekran": "Tek ucundan beslenen anten nasıl çalışır?",
+  "okunan": "Tek ucundan beslenen anten nasıl çalışır?"
+ },
+ "tanitim-n129b": {
+  "ekran": "Sizin telinizin öbür ucu nereye bağlı?",
+  "okunan": "Sizin telinizin öbür ucu nereye bağlı?"
+ },
+ "tanitim-n130a": {
+  "ekran": "Gücü tek yöne toplayan anten hangisi?",
+  "okunan": "Gücü tek yöne toplayan anten hangisi?"
+ },
+ "tanitim-n130b": {
+  "ekran": "Sizin yaginiz kaç elemanlı?",
+  "okunan": "Sizin yaginiz kaç elemanlı?"
+ },
+ "tanitim-n131a": {
+  "ekran": "Telden kare anten olur mu?",
+  "okunan": "Telden kare anten olur mu?"
+ },
+ "tanitim-n131b": {
+  "ekran": "Siz hiç halka anten yaptınız mı?",
+  "okunan": "Siz hiç halka anten yaptınız mı?"
+ },
+ "tanitim-n132a": {
+  "ekran": "Tek direğe hangi halka anten asılır?",
+  "okunan": "Tek direğe hangi halka anten asılır?"
+ },
+ "tanitim-n132b": {
+  "ekran": "Sizin bahçenizde yüksek bir ağaç var mı?",
+  "okunan": "Sizin bahçenizde yüksek bir ağaç var mı?"
+ },
+ "tanitim-n133a": {
+  "ekran": "Yeri dar olan hangi yön antenini kurar?",
+  "okunan": "Yeri dar olan hangi yön antenini kurar?"
+ },
+ "tanitim-n133b": {
+  "ekran": "Siz Moxon denediniz mi?",
+  "okunan": "Siz Mokson denediniz mi?"
+ },
+ "tanitim-n134a": {
+  "ekran": "İki bandı tek antende nasıl toplarsınız?",
+  "okunan": "İki bandı tek antende nasıl toplarsınız?"
+ },
+ "tanitim-n134b": {
+  "ekran": "Siz uyduyu elde antenle dinlediniz mi?",
+  "okunan": "Siz uyduyu elde antenle dinlediniz mi?"
+ },
+ "tanitim-n135a": {
+  "ekran": "Daha az gürültü duyan yagi hangisi?",
+  "okunan": "Daha az gürültü duyan yagi hangisi?"
+ },
+ "tanitim-n135b": {
+  "ekran": "Sizin bulunduğunuz yerde gürültü çok mu?",
+  "okunan": "Sizin bulunduğunuz yerde gürültü çok mu?"
+ },
+ "tanitim-n136a": {
+  "ekran": "Anten telini hesaptan neden uzun keseriz?",
+  "okunan": "Anten telini hesaptan neden uzun keseriz?"
+ },
+ "tanitim-n136b": {
+  "ekran": "Siz ilk telinizi kısa mı kestiniz?",
+  "okunan": "Siz ilk telinizi kısa mı kestiniz?"
+ },
+ "tanitim-n137a": {
+  "ekran": "Antenin uzun olduğunu nereden anlarsınız?",
+  "okunan": "Antenin uzun olduğunu nereden anlarsınız?"
+ },
+ "tanitim-n137b": {
+  "ekran": "Siz anteninizi kaç kez kestiniz?",
+  "okunan": "Siz anteninizi kaç kez kestiniz?"
+ },
+ "tanitim-n138a": {
+  "ekran": "Gönderdiğiniz gücün ne kadarı geri döner?",
+  "okunan": "Gönderdiğiniz gücün ne kadarı geri döner?"
+ },
+ "tanitim-n138b": {
+  "ekran": "Sizin SWR değeriniz kaç?",
+  "okunan": "Sizin severe değeriniz kaç?"
+ },
+ "tanitim-n139a": {
+  "ekran": "Anten kusursuz uyunca SWR kaç olur?",
+  "okunan": "Anten kusursuz uyunca severe kaç olur?"
+ },
+ "tanitim-n139b": {
+  "ekran": "Siz SWR 1 gördünüz mü?",
+  "okunan": "Siz severe bir gördünüz mü?"
+ },
+ "tanitim-n140a": {
+  "ekran": "SWR 1,5 ise yayın yapılır mı?",
+  "okunan": "Severe bir buçuk ise yayın yapılır mı?"
+ },
+ "tanitim-n140b": {
+  "ekran": "Sizin en iyi bandınızda SWR kaç?",
+  "okunan": "Sizin en iyi bandınızda severe kaç?"
+ },
+ "tanitim-n141a": {
+  "ekran": "SWR 2 olunca cihaz ne yapar?",
+  "okunan": "Severe iki olunca cihaz ne yapar?"
+ },
+ "tanitim-n141b": {
+  "ekran": "Sizin cihazınız SWR 2’de gücünü kısıyor mu?",
+  "okunan": "Sizin cihazınız severe ikide gücünü kısıyor mu?"
+ },
+ "tanitim-n142a": {
+  "ekran": "SWR 3 ise yayına devam edilir mi?",
+  "okunan": "Severe üç ise yayına devam edilir mi?"
+ },
+ "tanitim-n142b": {
+  "ekran": "Siz SWR yüksek çıkınca ilk neye bakıyorsunuz?",
+  "okunan": "Siz severe yüksek çıkınca ilk neye bakıyorsunuz?"
+ },
+ "tanitim-n143a": {
+  "ekran": "SWR 10 çıkarsa sorun nerede olabilir?",
+  "okunan": "Severe on çıkarsa sorun nerede olabilir?"
+ },
+ "tanitim-n143b": {
+  "ekran": "Sizin kablonuz hiç koptu mu?",
+  "okunan": "Sizin kablonuz hiç koptu mu?"
+ },
+ "tanitim-n144a": {
+  "ekran": "SWR metrenin hangi ucu antene gider?",
+  "okunan": "Severe metrenin hangi ucu antene gider?"
+ },
+ "tanitim-n144b": {
+  "ekran": "Siz SWR metreyi sürekli takılı mı tutuyorsunuz?",
+  "okunan": "Siz severe metreyi sürekli takılı mı tutuyorsunuz?"
+ },
+ "tanitim-n145a": {
+  "ekran": "SWR metredeki X10 ve X100 ne demek?",
+  "okunan": "Severe metredeki iks on ve iks yüz ne demek?"
+ },
+ "tanitim-n145b": {
+  "ekran": "Siz kaç wattla ölçüm yapıyorsunuz?",
+  "okunan": "Siz kaç vatla ölçüm yapıyorsunuz?"
+ },
+ "tanitim-n146a": {
+  "ekran": "SWR metrede neden iki ibre var?",
+  "okunan": "Severe metrede neden iki ibre var?"
+ },
+ "tanitim-n146b": {
+  "ekran": "Sizin ölçü aletiniz tek ibreli mi, çift ibreli mi?",
+  "okunan": "Sizin ölçü aletiniz tek ibreli mi, çift ibreli mi?"
+ },
+ "tanitim-n147a": {
+  "ekran": "İki ibreden SWR nasıl okunur?",
+  "okunan": "İki ibreden severe nasıl okunur?"
+ },
+ "tanitim-n147b": {
+  "ekran": "Siz ibrelerin kesiştiği yere bakıyor muydunuz?",
+  "okunan": "Siz ibrelerin kesiştiği yere bakıyor muydunuz?"
+ },
+ "tanitim-n148a": {
+  "ekran": "SWR metre saçma değer gösterirse neye bakılır?",
+  "okunan": "Severe metre saçma değer gösterirse neye bakılır?"
+ },
+ "tanitim-n148b": {
+  "ekran": "Siz hiç ters taktınız mı?",
+  "okunan": "Siz hiç ters taktınız mı?"
+ },
+ "tanitim-n149a": {
+  "ekran": "HF’te neden SSB ile konuşulur?",
+  "okunan": "Heçefte neden es es bi ile konuşulur?"
+ },
+ "tanitim-n149b": {
+  "ekran": "Siz SSB ile en uzak nereyle konuştunuz?",
+  "okunan": "Siz es es bi ile en uzak nereyle konuştunuz?"
+ },
+ "tanitim-n150a": {
+  "ekran": "40 metrede hangi yan bant kullanılır?",
+  "okunan": "Kırk metrede hangi yan bant kullanılır?"
+ },
+ "tanitim-n150b": {
+  "ekran": "Sizin 40 metrede sevdiğiniz frekans hangisi?",
+  "okunan": "Sizin kırk metrede sevdiğiniz frekans hangisi?"
+ },
+ "tanitim-n151a": {
+  "ekran": "20 metrede hangi yan bant kullanılır?",
+  "okunan": "Yirmi metrede hangi yan bant kullanılır?"
+ },
+ "tanitim-n151b": {
+  "ekran": "Siz 20 metrede en çok nereyle konuşuyorsunuz?",
+  "okunan": "Siz yirmi metrede en çok nereyle konuşuyorsunuz?"
+ },
+ "tanitim-n152a": {
+  "ekran": "El telsizinin sesi neden temizdir?",
+  "okunan": "El telsizinin sesi neden temizdir?"
+ },
+ "tanitim-n152b": {
+  "ekran": "Siz en çok hangi röleyi dinliyorsunuz?",
+  "okunan": "Siz en çok hangi röleyi dinliyorsunuz?"
+ },
+ "tanitim-n153a": {
+  "ekran": "En eski konuşma modu hangisi?",
+  "okunan": "En eski konuşma modu hangisi?"
+ },
+ "tanitim-n153b": {
+  "ekran": "Siz AM yayın dinliyor musunuz?",
+  "okunan": "Siz a em yayın dinliyor musunuz?"
+ },
+ "tanitim-n154a": {
+  "ekran": "Zayıf sinyalde kulak hangi modu ayırır?",
+  "okunan": "Zayıf sinyalde kulak hangi modu ayırır?"
+ },
+ "tanitim-n154b": {
+  "ekran": "Siz mors biliyor musunuz?",
+  "okunan": "Siz mors biliyor musunuz?"
+ },
+ "tanitim-n155a": {
+  "ekran": "İki notayla yazı yollanır mı?",
+  "okunan": "İki notayla yazı yollanır mı?"
+ },
+ "tanitim-n155b": {
+  "ekran": "Siz RTTY contestine katıldınız mı?",
+  "okunan": "Siz er ti ti vay kontestine katıldınız mı?"
+ },
+ "tanitim-n156a": {
+  "ekran": "Kulağın duymadığı sinyal nasıl çözülür?",
+  "okunan": "Kulağın duymadığı sinyal nasıl çözülür?"
+ },
+ "tanitim-n156b": {
+  "ekran": "Siz FT8 ile en uzak nereye ulaştınız?",
+  "okunan": "Siz ef ti sekiz ile en uzak nereye ulaştınız?"
+ },
+ "tanitim-n157a": {
+  "ekran": "FT8’in hızlı kardeşi hangisi?",
+  "okunan": "Ef ti sekizin hızlı kardeşi hangisi?"
+ },
+ "tanitim-n157b": {
+  "ekran": "Siz FT4 mü, FT8 mi kullanıyorsunuz?",
+  "okunan": "Siz ef ti dört mü, ef ti sekiz mi kullanıyorsunuz?"
+ },
+ "tanitim-n158a": {
+  "ekran": "Fotoğraf radyo dalgasıyla gider mi?",
+  "okunan": "Fotoğraf radyo dalgasıyla gider mi?"
+ },
+ "tanitim-n158b": {
+  "ekran": "Siz hiç resim aldınız mı?",
+  "okunan": "Siz hiç resim aldınız mı?"
+ },
+ "tanitim-n159a": {
+  "ekran": "Eksik kalan resim nasıl tamamlanır?",
+  "okunan": "Eksik kalan resim nasıl tamamlanır?"
+ },
+ "tanitim-n159b": {
+  "ekran": "Siz dijital resim denediniz mi?",
+  "okunan": "Siz dijital resim denediniz mi?"
+ },
+ "tanitim-n160a": {
+  "ekran": "Bütün mors kaç sesten oluşur?",
+  "okunan": "Bütün mors kaç sesten oluşur?"
+ },
+ "tanitim-n160b": {
+  "ekran": "Sizin çağrı işaretiniz morsta nasıl duyuluyor?",
+  "okunan": "Sizin çağrı işaretiniz morsta nasıl duyuluyor?"
+ },
+ "tanitim-n161a": {
+  "ekran": "Mors noktalarını saymalı mı, dinlemeli mi?",
+  "okunan": "Mors noktalarını saymalı mı, dinlemeli mi?"
+ },
+ "tanitim-n161b": {
+  "ekran": "Sizin en sevdiğiniz harf hangisi?",
+  "okunan": "Sizin en sevdiğiniz harf hangisi?"
+ },
+ "tanitim-n162a": {
+  "ekran": "Morsta susmak neden önemli?",
+  "okunan": "Morsta susmak neden önemli?"
+ },
+ "tanitim-n162b": {
+  "ekran": "Siz harfleri birbirine karıştırıyor musunuz?",
+  "okunan": "Siz harfleri birbirine karıştırıyor musunuz?"
+ },
+ "tanitim-n163a": {
+  "ekran": "Morsa kaç harfle başlanır?",
+  "okunan": "Morsa kaç harfle başlanır?"
+ },
+ "tanitim-n163b": {
+  "ekran": "Siz ilk hangi harfleri öğrendiniz?",
+  "okunan": "Siz ilk hangi harfleri öğrendiniz?"
+ },
+ "tanitim-n164a": {
+  "ekran": "En kısa sürede en çok kim görüşür?",
+  "okunan": "En kısa sürede en çok kim görüşür?"
+ },
+ "tanitim-n164b": {
+  "ekran": "Siz CQ WW’ye katıldınız mı?",
+  "okunan": "Siz si kyu vörldvayta katıldınız mı?"
+ },
+ "tanitim-n165a": {
+  "ekran": "İlk contestinizi nasıl seçersiniz?",
+  "okunan": "İlk kontestinizi nasıl seçersiniz?"
+ },
+ "tanitim-n165b": {
+  "ekran": "Sizin ilk contestiniz hangisiydi?",
+  "okunan": "Sizin ilk kontestiniz hangisiydi?"
+ },
+ "tanitim-n166a": {
+  "ekran": "Contest kuralında hangi dört şeye bakılır?",
+  "okunan": "Kontest kuralında hangi dört şeye bakılır?"
+ },
+ "tanitim-n166b": {
+  "ekran": "Siz kuralı önceden okuyor musunuz?",
+  "okunan": "Siz kuralı önceden okuyor musunuz?"
+ },
+ "tanitim-n167a": {
+  "ekran": "Contestten bir gün önce ne yapılır?",
+  "okunan": "Kontestten bir gün önce ne yapılır?"
+ },
+ "tanitim-n167b": {
+  "ekran": "Siz hangi log programını kullanıyorsunuz?",
+  "okunan": "Siz hangi log programını kullanıyorsunuz?"
+ },
+ "tanitim-n168a": {
+  "ekran": "Contest başlayınca hemen çağrı yapılır mı?",
+  "okunan": "Kontest başlayınca hemen çağrı yapılır mı?"
+ },
+ "tanitim-n168b": {
+  "ekran": "Siz önce dinliyor musunuz, hemen çağırıyor musunuz?",
+  "okunan": "Siz önce dinliyor musunuz, hemen çağırıyor musunuz?"
+ },
+ "tanitim-n169a": {
+  "ekran": "Contestte çağrı işareti kaç kez söylenir?",
+  "okunan": "Kontestte çağrı işareti kaç kez söylenir?"
+ },
+ "tanitim-n169b": {
+  "ekran": "Siz kaçıncı çağrıda duyuluyorsunuz?",
+  "okunan": "Siz kaçıncı çağrıda duyuluyorsunuz?"
+ },
+ "tanitim-n170a": {
+  "ekran": "Morsta 599 yerine neden 5NN gönderilir?",
+  "okunan": "Morsta beş dokuz dokuz yerine neden beş en en gönderilir?"
+ },
+ "tanitim-n170b": {
+  "ekran": "Siz 5NN’i ilk duyunca ne sandınız?",
+  "okunan": "Siz beş en eni ilk duyunca ne sandınız?"
+ },
+ "tanitim-n171a": {
+  "ekran": "Beş görüşme yaptınız, log gönderilir mi?",
+  "okunan": "Beş görüşme yaptınız, log gönderilir mi?"
+ },
+ "tanitim-n171b": {
+  "ekran": "Siz son contestte kaç görüşme yaptınız?",
+  "okunan": "Siz son kontestte kaç görüşme yaptınız?"
+ },
+ "tanitim-n172a": {
+  "ekran": "CQ WW’de çarpan neden bu kadar önemli?",
+  "okunan": "Si kyu vörldvaytta çarpan neden bu kadar önemli?"
+ },
+ "tanitim-n172b": {
+  "ekran": "Sizin en yüksek CQ WW puanınız kaç?",
+  "okunan": "Sizin en yüksek si kyu vörldvayt puanınız kaç?"
+ },
+ "tanitim-n173a": {
+  "ekran": "Çağrı işaretinizin ön eki hangisi?",
+  "okunan": "Çağrı işaretinizin ön eki hangisi?"
+ },
+ "tanitim-n173b": {
+  "ekran": "Sizin ön ekiniz ne?",
+  "okunan": "Sizin ön ekiniz ne?"
+ },
+ "tanitim-n174a": {
+  "ekran": "Aynı ülke iki kez çarpan getirir mi?",
+  "okunan": "Aynı ülke iki kez çarpan getirir mi?"
+ },
+ "tanitim-n174b": {
+  "ekran": "Sizin en iyi WPX sonucunuz kaç?",
+  "okunan": "Sizin en iyi dabılyu pi eks sonucunuz kaç?"
+ },
+ "tanitim-n175a": {
+  "ekran": "Contestte tek başınıza hangi kategoriye girersiniz?",
+  "okunan": "Kontestte tek başınıza hangi kategoriye girersiniz?"
+ },
+ "tanitim-n175b": {
+  "ekran": "Siz tek bantta mı, bütün bantlarda mı yarışıyorsunuz?",
+  "okunan": "Siz tek bantta mı, bütün bantlarda mı yarışıyorsunuz?"
+ },
+ "tanitim-n176a": {
+  "ekran": "Bir ekip tek sinyalle nasıl yarışır?",
+  "okunan": "Bir ekip tek sinyalle nasıl yarışır?"
+ },
+ "tanitim-n176b": {
+  "ekran": "Siz hiç ekiple yarıştınız mı?",
+  "okunan": "Siz hiç ekiple yarıştınız mı?"
+ },
+ "tanitim-n177a": {
+  "ekran": "Aynı anda iki sinyal hangi kategoride verilir?",
+  "okunan": "Aynı anda iki sinyal hangi kategoride verilir?"
+ },
+ "tanitim-n177b": {
+  "ekran": "Sizin ekibiniz kaç kişi olurdu?",
+  "okunan": "Sizin ekibiniz kaç kişi olurdu?"
+ },
+ "tanitim-n178a": {
+  "ekran": "Altı bantta aynı anda kim çalışır?",
+  "okunan": "Altı bantta aynı anda kim çalışır?"
+ },
+ "tanitim-n178b": {
+  "ekran": "Siz böyle bir istasyonu gezdiniz mi?",
+  "okunan": "Siz böyle bir istasyonu gezdiniz mi?"
+ },
+ "tanitim-n179a": {
+  "ekran": "Ayrı evlerden tek ekip olunur mu?",
+  "okunan": "Ayrı evlerden tek ekip olunur mu?"
+ },
+ "tanitim-n179b": {
+  "ekran": "Siz kimlerle ekip kurardınız?",
+  "okunan": "Siz kimlerle ekip kurardınız?"
+ },
+ "tanitim-n180a": {
+  "ekran": "Telsizle tilki nasıl avlanır?",
+  "okunan": "Telsizle tilki nasıl avlanır?"
+ },
+ "tanitim-n180b": {
+  "ekran": "Siz foxhunt yaptınız mı?",
+  "okunan": "Siz foks hant yaptınız mı?"
+ },
+ "tanitim-n181a": {
+  "ekran": "Saklı vericinin yönü nasıl bulunur?",
+  "okunan": "Saklı vericinin yönü nasıl bulunur?"
+ },
+ "tanitim-n181b": {
+  "ekran": "Sizin yön anteniniz var mı?",
+  "okunan": "Sizin yön anteniniz var mı?"
+ },
+ "tanitim-n182a": {
+  "ekran": "Tilkinin yeri haritada nasıl çıkar?",
+  "okunan": "Tilkinin yeri haritada nasıl çıkar?"
+ },
+ "tanitim-n182b": {
+  "ekran": "Siz haritayla mı, telefonla mı arıyorsunuz?",
+  "okunan": "Siz haritayla mı, telefonla mı arıyorsunuz?"
+ },
+ "tanitim-n183a": {
+  "ekran": "Sinyal her yönden güçlü gelirse ne yapılır?",
+  "okunan": "Sinyal her yönden güçlü gelirse ne yapılır?"
+ },
+ "tanitim-n183b": {
+  "ekran": "Siz zayıflatıcı yerine ne kullanıyorsunuz?",
+  "okunan": "Siz zayıflatıcı yerine ne kullanıyorsunuz?"
+ },
+ "tanitim-n184a": {
+  "ekran": "Foxhunt yarışında kaç tilki saklanır?",
+  "okunan": "Foks hant yarışında kaç tilki saklanır?"
+ },
+ "tanitim-n184b": {
+  "ekran": "Sizin şehrinizde foxhunt yapılıyor mu?",
+  "okunan": "Sizin şehrinizde foks hant yapılıyor mu?"
+ },
+ "tanitim-n185a": {
+  "ekran": "Göktaşının iziyle görüşme yapılır mı?",
+  "okunan": "Göktaşının iziyle görüşme yapılır mı?"
+ },
+ "tanitim-n185b": {
+  "ekran": "Siz meteor yansıması denediniz mi?",
+  "okunan": "Siz meteor yansıması denediniz mi?"
+ },
+ "tanitim-n186a": {
+  "ekran": "Sinyal uçaktan yansır mı?",
+  "okunan": "Sinyal uçaktan yansır mı?"
+ },
+ "tanitim-n186b": {
+  "ekran": "Sizin üstünüzden çok uçak geçiyor mu?",
+  "okunan": "Sizin üstünüzden çok uçak geçiyor mu?"
+ },
+ "tanitim-n187a": {
+  "ekran": "Fırtına bulutu işe yarar mı?",
+  "okunan": "Fırtına bulutu işe yarar mı?"
+ },
+ "tanitim-n187b": {
+  "ekran": "Siz yağmurlu havada uzağı duydunuz mu?",
+  "okunan": "Siz yağmurlu havada uzağı duydunuz mu?"
+ },
+ "tanitim-n188a": {
+  "ekran": "Ay’a sinyal gönderip geri almak kaç saniye sürer?",
+  "okunan": "Ay’a sinyal gönderip geri almak kaç saniye sürer?"
+ },
+ "tanitim-n188b": {
+  "ekran": "Siz Ay’dan dönen sinyali duydunuz mu?",
+  "okunan": "Siz Ay’dan dönen sinyali duydunuz mu?"
+ },
+ "tanitim-n189a": {
+  "ekran": "Amatörlerin gökte hiç kıpırdamayan uydusu nerede?",
+  "okunan": "Amatörlerin gökte hiç kıpırdamayan uydusu nerede?"
+ },
+ "tanitim-n189b": {
+  "ekran": "Siz QO-100’ü dinlediniz mi?",
+  "okunan": "Siz kyu o yüzü dinlediniz mi?"
+ },
+ "tanitim-n190a": {
+  "ekran": "Uyduya hangi frekanstan seslenilir?",
+  "okunan": "Uyduya hangi frekanstan seslenilir?"
+ },
+ "tanitim-n190b": {
+  "ekran": "Sizin çanağınız kaç santim?",
+  "okunan": "Sizin çanağınız kaç santim?"
+ },
+ "tanitim-n191a": {
+  "ekran": "Sesiniz uydudan ne kadar sonra döner?",
+  "okunan": "Sesiniz uydudan ne kadar sonra döner?"
+ },
+ "tanitim-n191b": {
+  "ekran": "Siz kendi sesinizi uydudan duydunuz mu?",
+  "okunan": "Siz kendi sesinizi uydudan duydunuz mu?"
+ },
+ "tanitim-n192a": {
+  "ekran": "Tek sıçramada nereden nereye gidilir?",
+  "okunan": "Tek sıçramada nereden nereye gidilir?"
+ },
+ "tanitim-n192b": {
+  "ekran": "Siz bu uydudan kimle konuşmak isterdiniz?",
+  "okunan": "Siz bu uydudan kimle konuşmak isterdiniz?"
+ },
+ "tanitim-n193a": {
+  "ekran": "Televizyon çanağıyla uydu dinlenir mi?",
+  "okunan": "Televizyon çanağıyla uydu dinlenir mi?"
+ },
+ "tanitim-n193b": {
+  "ekran": "Sizin evde boşta çanak var mı?",
+  "okunan": "Sizin evde boşta çanak var mı?"
+ },
+ "tanitim-n194a": {
+  "ekran": "On gigahertz ince kablodan nasıl geçer?",
+  "okunan": "On gigahertz ince kablodan nasıl geçer?"
+ },
+ "tanitim-n194b": {
+  "ekran": "Siz hangi LNB’yi kullanıyorsunuz?",
+  "okunan": "Siz hangi el en biyi kullanıyorsunuz?"
+ },
+ "tanitim-n195a": {
+  "ekran": "LNB elektriğini nereden alır?",
+  "okunan": "El en bi elektriğini nereden alır?"
+ },
+ "tanitim-n195b": {
+  "ekran": "Siz Bias-T’yi hazır mı aldınız, yaptınız mı?",
+  "okunan": "Siz bayas tiyi hazır mı aldınız, yaptınız mı?"
+ },
+ "tanitim-n196a": {
+  "ekran": "Ucuz bir alıcıyla uydu dinlenir mi?",
+  "okunan": "Ucuz bir alıcıyla uydu dinlenir mi?"
+ },
+ "tanitim-n196b": {
+  "ekran": "Sizin SDR alıcınız hangisi?",
+  "okunan": "Sizin es di ar alıcınız hangisi?"
+ },
+ "tanitim-n197a": {
+  "ekran": "Uydu sinyali bilgisayarda nasıl ses olur?",
+  "okunan": "Uydu sinyali bilgisayarda nasıl ses olur?"
+ },
+ "tanitim-n197b": {
+  "ekran": "Siz hangi SDR programını kullanıyorsunuz?",
+  "okunan": "Siz hangi es di ar programını kullanıyorsunuz?"
+ },
+ "tanitim-n198a": {
+  "ekran": "Uydudan konuşmak için ne gerekir?",
+  "okunan": "Uydudan konuşmak için ne gerekir?"
+ },
+ "tanitim-n198b": {
+  "ekran": "Siz uydudan konuştunuz mu?",
+  "okunan": "Siz uydudan konuştunuz mu?"
+ },
+ "tanitim-n199a": {
+  "ekran": "SDR’nin çıkışı neden tek başına yetmez?",
+  "okunan": "Es di arın çıkışı neden tek başına yetmez?"
+ },
+ "tanitim-n199b": {
+  "ekran": "Siz ön yükselteç kullanıyor musunuz?",
+  "okunan": "Siz ön yükselteç kullanıyor musunuz?"
+ },
+ "tanitim-n200a": {
+  "ekran": "Anten takılı değilken yükselteç çalışır mı?",
+  "okunan": "Anten takılı değilken yükselteç çalışır mı?"
+ },
+ "tanitim-n200b": {
+  "ekran": "Siz kaç wattla çıkıyorsunuz?",
+  "okunan": "Siz kaç vatla çıkıyorsunuz?"
+ },
+ "tanitim-n201a": {
+  "ekran": "Çanağın önüne hangi verici anten takılır?",
+  "okunan": "Çanağın önüne hangi verici anten takılır?"
+ },
+ "tanitim-n201b": {
+  "ekran": "Siz Poty mi, helis mi seçerdiniz?",
+  "okunan": "Siz poti mi, helis mi seçerdiniz?"
+ },
+ "tanitim-n202a": {
+  "ekran": "Uydudan konuşurken neden kulaklık takılır?",
+  "okunan": "Uydudan konuşurken neden kulaklık takılır?"
+ },
+ "tanitim-n202b": {
+  "ekran": "Siz kendi sesinizi duyunca şaşırdınız mı?",
+  "okunan": "Siz kendi sesinizi duyunca şaşırdınız mı?"
+ },
+ "tanitim-n203a": {
+  "ekran": "Televizyon çanağına hangi uydu anteni uyar?",
+  "okunan": "Televizyon çanağına hangi uydu anteni uyar?"
+ },
+ "tanitim-n203b": {
+  "ekran": "Sizin çanağınız ofset mi?",
+  "okunan": "Sizin çanağınız ofset mi?"
+ },
+ "tanitim-n204a": {
+  "ekran": "Parabol çanakta anten nereye bakar?",
+  "okunan": "Parabol çanakta anten nereye bakar?"
+ },
+ "tanitim-n204b": {
+  "ekran": "Siz parabol çanak buldunuz mu?",
+  "okunan": "Siz parabol çanak buldunuz mu?"
+ },
+ "tanitim-n205a": {
+  "ekran": "Uyduda frekansınız kayıyorsa neye bakılır?",
+  "okunan": "Uyduda frekansınız kayıyorsa neye bakılır?"
+ },
+ "tanitim-n205b": {
+  "ekran": "Siz frekansı elle mi düzeltiyorsunuz?",
+  "okunan": "Siz frekansı elle mi düzeltiyorsunuz?"
+ },
+ "tanitim-n206a": {
+  "ekran": "TA2AI istasyonunda hangi cihazlar var?",
+  "okunan": "Tango Alfa İki Alfa İndia istasyonunda hangi cihazlar var?"
+ },
+ "tanitim-n206b": {
+  "ekran": "Sizin istasyonunuzda hangi cihaz var?",
+  "okunan": "Sizin istasyonunuzda hangi cihaz var?"
+ },
+ "tanitim-n206c": {
+  "ekran": "Üç telsiz var: Icom 7300, Icom 705 ve Kenwood TS-2000. Kulede iki yagi, HF için tek tel anten çalışır. Bir de QO-100 çanağı var.",
+  "okunan": "Üç cihaz var: Aykom yetmiş üç sıfır sıfır, Aykom yedi yüz beş ve Kenvud te es iki bin. Kulede iki yagi, heçef için tek tel anten çalışır. Bir de kyu o yüz çanağı var."
+ },
+ "tanitim-n207a": {
+  "ekran": "Belgesiz dinlemek için ne gerekir?",
+  "okunan": "Belgesiz dinlemek için ne gerekir?"
+ },
+ "tanitim-n207b": {
+  "ekran": "Siz ilk hangi radyoyla dinlediniz?",
+  "okunan": "Siz ilk hangi radyoyla dinlediniz?"
+ },
+ "tanitim-n208a": {
+  "ekran": "Radyosu olmayan amatörleri nereden dinler?",
+  "okunan": "Radyosu olmayan amatörleri nereden dinler?"
+ },
+ "tanitim-n208b": {
+  "ekran": "Siz internetten hangi ülkeyi dinlediniz?",
+  "okunan": "Siz internetten hangi ülkeyi dinlediniz?"
+ },
+ "tanitim-n209a": {
+  "ekran": "Duyduğunuz istasyon için ne not alırsınız?",
+  "okunan": "Duyduğunuz istasyon için ne not alırsınız?"
+ },
+ "tanitim-n209b": {
+  "ekran": "Sizin defterinizde kaç ülke var?",
+  "okunan": "Sizin defterinizde kaç ülke var?"
+ },
+ "tanitim-n210a": {
+  "ekran": "Yalnız dinleyene QSL kartı gelir mi?",
+  "okunan": "Yalnız dinleyene kyu es el kartı gelir mi?"
+ },
+ "tanitim-n210b": {
+  "ekran": "Size ilk kart nereden geldi?",
+  "okunan": "Size ilk kart nereden geldi?"
+ },
+ "tanitim-n211a": {
+  "ekran": "Dinleyicinin de belgesi olur mu?",
+  "okunan": "Dinleyicinin de belgesi olur mu?"
+ },
+ "tanitim-n211b": {
+  "ekran": "Sizin SWL belgeniz var mı?",
+  "okunan": "Sizin es dabılyu el belgeniz var mı?"
+ },
+ "tanitim-n212a": {
+  "ekran": "Belgeyi aldınız, ilk hafta ne yapılır?",
+  "okunan": "Belgeyi aldınız, ilk hafta ne yapılır?"
+ },
+ "tanitim-n212b": {
+  "ekran": "Siz ilk hafta ne yaptınız?",
+  "okunan": "Siz ilk hafta ne yaptınız?"
+ },
+ "tanitim-n213a": {
+  "ekran": "Mikrofonu alınca dili tutulan ne yapar?",
+  "okunan": "Mikrofonu alınca dili tutulan ne yapar?"
+ },
+ "tanitim-n213b": {
+  "ekran": "Siz ilk görüşmede heyecanlandınız mı?",
+  "okunan": "Siz ilk görüşmede heyecanlandınız mı?"
+ },
+ "tanitim-n214a": {
+  "ekran": "Belge aldıktan sonra üçüncü hafta ne yapılır?",
+  "okunan": "Belge aldıktan sonra üçüncü hafta ne yapılır?"
+ },
+ "tanitim-n214b": {
+  "ekran": "Sizin QRZ sayfanız var mı?",
+  "okunan": "Sizin kyu ar zet sayfanız var mı?"
+ },
+ "tanitim-n215a": {
+  "ekran": "Amatör telsizci neden derneğe uğrar?",
+  "okunan": "Amatör telsizci neden derneğe uğrar?"
+ },
+ "tanitim-n215b": {
+  "ekran": "Siz bir derneğe üye misiniz?",
+  "okunan": "Siz bir derneğe üye misiniz?"
+ },
+ "tanitim-n216a": {
+  "ekran": "İlk ayın sonunda ne yaparsınız?",
+  "okunan": "İlk ayın sonunda ne yaparsınız?"
+ },
+ "tanitim-n216b": {
+  "ekran": "Siz ilk CQ’nuzu ne zaman yaptınız?",
+  "okunan": "Siz ilk si kyunuzu ne zaman yaptınız?"
+ },
+ "tanitim-n217a": {
+  "ekran": "İlk görüşmede ne diyeceğinizi nasıl hatırlarsınız?",
+  "okunan": "İlk görüşmede ne diyeceğinizi nasıl hatırlarsınız?"
+ },
+ "tanitim-n217b": {
+  "ekran": "Siz kartınıza ne yazardınız?",
+  "okunan": "Siz kartınıza ne yazardınız?"
+ },
+ "tanitim-n217c": {
+  "ekran": "Adınızı, yerinizi ve raporu bir kâğıda yazın. Kartı sitemizde doldurup yazdırabilirsiniz.",
+  "okunan": "Adınızı, yerinizi ve raporu bir kâğıda yazın. Kartı sitemizde doldurup yazdırabilirsiniz."
+ },
+ "tanitim-n218a": {
+  "ekran": "Mandala basar basmaz konuşulur mu?",
+  "okunan": "Mandala basar basmaz konuşulur mu?"
+ },
+ "tanitim-n218b": {
+  "ekran": "Siz bastıktan sonra bekliyor musunuz?",
+  "okunan": "Siz bastıktan sonra bekliyor musunuz?"
+ },
+ "tanitim-n219a": {
+  "ekran": "Ses düğmesini açınca karşı taraf da yüksek duyar mı?",
+  "okunan": "Ses düğmesini açınca karşı taraf da yüksek duyar mı?"
+ },
+ "tanitim-n219b": {
+  "ekran": "Siz kulaklık kullanıyor musunuz?",
+  "okunan": "Siz kulaklık kullanıyor musunuz?"
+ },
+ "tanitim-n220a": {
+  "ekran": "Boştaki hışırtı nasıl kesilir?",
+  "okunan": "Boştaki hışırtı nasıl kesilir?"
+ },
+ "tanitim-n220b": {
+  "ekran": "Siz squelch’i kaçta tutuyorsunuz?",
+  "okunan": "Siz skuelç’i kaçta tutuyorsunuz?"
+ },
+ "tanitim-n221a": {
+  "ekran": "VFO ile hafıza arasında ne fark var?",
+  "okunan": "Vi ef o ile hafıza arasında ne fark var?"
+ },
+ "tanitim-n221b": {
+  "ekran": "Sizin hafızanızda kaç frekans var?",
+  "okunan": "Sizin hafızanızda kaç frekans var?"
+ },
+ "tanitim-n222a": {
+  "ekran": "Yakın röleye hangi güç yeter?",
+  "okunan": "Yakın röleye hangi güç yeter?"
+ },
+ "tanitim-n222b": {
+  "ekran": "Siz hangi gücü kullanıyorsunuz?",
+  "okunan": "Siz hangi gücü kullanıyorsunuz?"
+ },
+ "tanitim-n223a": {
+  "ekran": "Squelch hangi noktaya ayarlanır?",
+  "okunan": "Skuelç hangi noktaya ayarlanır?"
+ },
+ "tanitim-n223b": {
+  "ekran": "Siz squelch’i ne sıklıkla değiştiriyorsunuz?",
+  "okunan": "Siz skuelç’i ne sıklıkla değiştiriyorsunuz?"
+ },
+ "tanitim-n223c": {
+  "ekran": "Hışırtı kesilene kadar yavaşça açın, tam orada bırakın. Fazlası zayıf istasyonu da susturur.",
+  "okunan": "Hışırtı kesilene kadar yavaşça açın, tam orada bırakın. Fazlası zayıf istasyonu da susturur."
+ },
+ "tanitim-n224a": {
+  "ekran": "Ses bozuk duyuluyorsa hangi düğme çevrilir?",
+  "okunan": "Ses bozuk duyuluyorsa hangi düğme çevrilir?"
+ },
+ "tanitim-n224b": {
+  "ekran": "Siz frekansı hızlı mı, yavaş mı çeviriyorsunuz?",
+  "okunan": "Siz frekansı hızlı mı, yavaş mı çeviriyorsunuz?"
+ },
+ "tanitim-n225a": {
+  "ekran": "Bandı değiştirince anten de değişir mi?",
+  "okunan": "Bandı değiştirince anten de değişir mi?"
+ },
+ "tanitim-n225b": {
+  "ekran": "Sizin anteniniz kaç bantta çalışıyor?",
+  "okunan": "Sizin anteniniz kaç bantta çalışıyor?"
+ },
+ "tanitim-n226a": {
+  "ekran": "Hangi bantta LSB, hangisinde USB seçilir?",
+  "okunan": "Hangi bantta el es bi, hangisinde yu es bi seçilir?"
+ },
+ "tanitim-n226b": {
+  "ekran": "Siz yanlış yan bantta kaldınız mı?",
+  "okunan": "Siz yanlış yan bantta kaldınız mı?"
+ },
+ "tanitim-n227a": {
+  "ekran": "Bant çok gürültülüyse hangi düğme kısılır?",
+  "okunan": "Bant çok gürültülüyse hangi düğme kısılır?"
+ },
+ "tanitim-n227b": {
+  "ekran": "Siz RF kazancını kısıyor musunuz?",
+  "okunan": "Siz aref kazancını kısıyor musunuz?"
+ },
+ "tanitim-n228a": {
+  "ekran": "Tık tık eden parazit hangi düğmeyle silinir?",
+  "okunan": "Tık tık eden parazit hangi düğmeyle silinir?"
+ },
+ "tanitim-n228b": {
+  "ekran": "Sizde hangi parazit var?",
+  "okunan": "Sizde hangi parazit var?"
+ },
+ "tanitim-n229a": {
+  "ekran": "Bir frekansta dinleyip başkasında nasıl çağrılır?",
+  "okunan": "Bir frekansta dinleyip başkasında nasıl çağrılır?"
+ },
+ "tanitim-n229b": {
+  "ekran": "Siz split kullandınız mı?",
+  "okunan": "Siz sıplit kullandınız mı?"
+ },
+ "tanitim-n230a": {
+  "ekran": "Anteni cihaza ne uydurur?",
+  "okunan": "Anteni cihaza ne uydurur?"
+ },
+ "tanitim-n230b": {
+  "ekran": "Sizin tuneriniz içeride mi, dışarıda mı?",
+  "okunan": "Sizin tünırınız içeride mi, dışarıda mı?"
+ },
+ "tanitim-n231a": {
+  "ekran": "Sesiniz neden bozuk çıkar?",
+  "okunan": "Sesiniz neden bozuk çıkar?"
+ },
+ "tanitim-n231b": {
+  "ekran": "Size hiç sesiniz bozuk dediler mi?",
+  "okunan": "Size hiç sesiniz bozuk dediler mi?"
+ },
+ "tanitim-n232a": {
+  "ekran": "Evin neresinde telsiz daha iyi çeker?",
+  "okunan": "Evin neresinde telsiz daha iyi çeker?"
+ },
+ "tanitim-n232b": {
+  "ekran": "Sizin evde en iyi yer neresi?",
+  "okunan": "Sizin evde en iyi yer neresi?"
+ },
+ "tanitim-n233a": {
+  "ekran": "Balkona hangi küçük anten konur?",
+  "okunan": "Balkona hangi küçük anten konur?"
+ },
+ "tanitim-n233b": {
+  "ekran": "Sizin balkonunuz hangi yöne bakıyor?",
+  "okunan": "Sizin balkonunuz hangi yöne bakıyor?"
+ },
+ "tanitim-n234a": {
+  "ekran": "Balkondan dünyaya ulaşılır mı?",
+  "okunan": "Balkondan dünyaya ulaşılır mı?"
+ },
+ "tanitim-n234b": {
+  "ekran": "Siz balkondan en uzak nereye ulaştınız?",
+  "okunan": "Siz balkondan en uzak nereye ulaştınız?"
+ },
+ "tanitim-n235a": {
+  "ekran": "Halka antene neden dokunulmaz?",
+  "okunan": "Halka antene neden dokunulmaz?"
+ },
+ "tanitim-n235b": {
+  "ekran": "Siz halka anten denediniz mi?",
+  "okunan": "Siz halka anten denediniz mi?"
+ },
+ "tanitim-n236a": {
+  "ekran": "Apartman çatısına anten koymak için izin gerekir mi?",
+  "okunan": "Apartman çatısına anten koymak için izin gerekir mi?"
+ },
+ "tanitim-n236b": {
+  "ekran": "Sizin komşularınız izin verdi mi?",
+  "okunan": "Sizin komşularınız izin verdi mi?"
+ },
+ "tanitim-n237a": {
+  "ekran": "Evde sinyal yoksa ne yapılır?",
+  "okunan": "Evde sinyal yoksa ne yapılır?"
+ },
+ "tanitim-n237b": {
+  "ekran": "Siz açık havada nerede kuruyorsunuz?",
+  "okunan": "Siz açık havada nerede kuruyorsunuz?"
+ },
+ "tanitim-n238a": {
+  "ekran": "Bandın açık olduğu nasıl anlaşılır?",
+  "okunan": "Bandın açık olduğu nasıl anlaşılır?"
+ },
+ "tanitim-n238b": {
+  "ekran": "Siz önce hangi bandı dinliyorsunuz?",
+  "okunan": "Siz önce hangi bandı dinliyorsunuz?"
+ },
+ "tanitim-n239a": {
+  "ekran": "Güneş, HF bantlarını nasıl açar?",
+  "okunan": "Güneş, heçef bantlarını nasıl açar?"
+ },
+ "tanitim-n239b": {
+  "ekran": "Siz güneş akısına bakıyor musunuz?",
+  "okunan": "Siz güneş akısına bakıyor musunuz?"
+ },
+ "tanitim-n240a": {
+  "ekran": "Güneşteki leke telsizi etkiler mi?",
+  "okunan": "Güneşteki leke telsizi etkiler mi?"
+ },
+ "tanitim-n240b": {
+  "ekran": "Siz 10 metrenin canlandığını fark ettiniz mi?",
+  "okunan": "Siz on metrenin canlandığını fark ettiniz mi?"
+ },
+ "tanitim-n241a": {
+  "ekran": "Manyetik fırtına bandı nasıl etkiler?",
+  "okunan": "Manyetik fırtına bandı nasıl etkiler?"
+ },
+ "tanitim-n241b": {
+  "ekran": "Bugün sizde K kaç?",
+  "okunan": "Bugün sizde ka sayısı kaç?"
+ },
+ "tanitim-n242a": {
+  "ekran": "Uydu ufka inince ne olur?",
+  "okunan": "Uydu ufka inince ne olur?"
+ },
+ "tanitim-n242b": {
+  "ekran": "Sizin güney ufkunuz açık mı?",
+  "okunan": "Sizin güney ufkunuz açık mı?"
+ },
+ "tanitim-n243a": {
+  "ekran": "QO-100 ile Amerika’ya ulaşılır mı?",
+  "okunan": "Kyu o yüz ile Amerika’ya ulaşılır mı?"
+ },
+ "tanitim-n243b": {
+  "ekran": "Siz bu uydudan en çok hangi ülkeyi duyuyorsunuz?",
+  "okunan": "Siz bu uydudan en çok hangi ülkeyi duyuyorsunuz?"
+ },
+ "tanitim-n244a": {
+  "ekran": "Ankara’dan QO-100 için çanak nereye çevrilir?",
+  "okunan": "Ankara’dan kyu o yüz için çanak nereye çevrilir?"
+ },
+ "tanitim-n244b": {
+  "ekran": "Sizin iliniz neresi?",
+  "okunan": "Sizin iliniz neresi?"
+ },
+ "tanitim-n244c": {
+  "ekran": "Ankara’dan pusulada 191 derece, yani güneye yakın. Çanak 43 derece yukarı bakar. İlinizi sitemize yazın, açısı çıksın.",
+  "okunan": "Ankara’dan pusulada yüz doksan bir derece, yani güneye yakın. Çanak kırk üç derece yukarı bakar. İlinizi sitemize yazın, açısı çıksın."
+ },
+ "tanitim-n245a": {
+  "ekran": "QO-100’de nerelerde yayın yapılmaz?",
+  "okunan": "Kyu o yüzde nerelerde yayın yapılmaz?"
+ },
+ "tanitim-n245b": {
+  "ekran": "Siz beacon’ı duydunuz mu?",
+  "okunan": "Siz bikın’ı duydunuz mu?"
+ },
+ "tanitim-n246a": {
+  "ekran": "QO-100’de mors nerede gönderilir?",
+  "okunan": "Kyu o yüzde mors nerede gönderilir?"
+ },
+ "tanitim-n246b": {
+  "ekran": "Siz uydudan mors duydunuz mu?",
+  "okunan": "Siz uydudan mors duydunuz mu?"
+ },
+ "tanitim-n247a": {
+  "ekran": "QO-100’de dijital modlar nerede?",
+  "okunan": "Kyu o yüzde dijital modlar nerede?"
+ },
+ "tanitim-n247b": {
+  "ekran": "Siz uydudan FT8 denediniz mi?",
+  "okunan": "Siz uydudan ef ti sekiz denediniz mi?"
+ },
+ "tanitim-n248a": {
+  "ekran": "QO-100’de en geniş yer kimin?",
+  "okunan": "Kyu o yüzde en geniş yer kimin?"
+ },
+ "tanitim-n248b": {
+  "ekran": "Siz uydudan en çok hangi dilde konuşuyorsunuz?",
+  "okunan": "Siz uydudan en çok hangi dilde konuşuyorsunuz?"
+ },
+ "tanitim-n249a": {
+  "ekran": "QO-100’de contest nerede yapılır?",
+  "okunan": "Kyu o yüzde kontest nerede yapılır?"
+ },
+ "tanitim-n249b": {
+  "ekran": "Siz uydu contestine katıldınız mı?",
+  "okunan": "Siz uydu kontestine katıldınız mı?"
+ },
+ "tanitim-n250a": {
+  "ekran": "HF hangi frekansların adı?",
+  "okunan": "Heçef hangi frekansların adı?"
+ },
+ "tanitim-n250b": {
+  "ekran": "Siz en çok hangi HF bandını seviyorsunuz?",
+  "okunan": "Siz en çok hangi heçef bandını seviyorsunuz?"
+ },
+ "tanitim-n251a": {
+  "ekran": "Megahertz saniyede kaç titreşim demek?",
+  "okunan": "Megahertz saniyede kaç titreşim demek?"
+ },
+ "tanitim-n251b": {
+  "ekran": "Sizin röleniz kaç megahertz?",
+  "okunan": "Sizin röleniz kaç megahertz?"
+ },
+ "tanitim-n252a": {
+  "ekran": "Bütün dünya hangi saati kullanır?",
+  "okunan": "Bütün dünya hangi saati kullanır?"
+ },
+ "tanitim-n252b": {
+  "ekran": "Siz logu hangi saatle yazıyorsunuz?",
+  "okunan": "Siz logu hangi saatle yazıyorsunuz?"
+ },
+ "tanitim-n253a": {
+  "ekran": "Kısa dalgayı gökten geri çeviren ne?",
+  "okunan": "Kısa dalgayı gökten geri çeviren ne?"
+ },
+ "tanitim-n253b": {
+  "ekran": "Siz en uzak sekmeyi nerede duydunuz?",
+  "okunan": "Siz en uzak sekmeyi nerede duydunuz?"
+ },
+ "tanitim-n254a": {
+  "ekran": "Uzak istasyona ne denir?",
+  "okunan": "Uzak istasyona ne denir?"
+ },
+ "tanitim-n254b": {
+  "ekran": "Sizin en uzak DX’iniz neresi?",
+  "okunan": "Sizin en uzak di eksiniz neresi?"
+ },
+ "tanitim-n255a": {
+  "ekran": "Herkes aynı anda çağırırsa ne yapılır?",
+  "okunan": "Herkes aynı anda çağırırsa ne yapılır?"
+ },
+ "tanitim-n255b": {
+  "ekran": "Siz pileup’ta kaçıncı çağrıda duyuldunuz?",
+  "okunan": "Siz paylap’ta kaçıncı çağrıda duyuldunuz?"
+ },
+ "tanitim-n256a": {
+  "ekran": "Yüz ülkeyle görüşene hangi ödül verilir?",
+  "okunan": "Yüz ülkeyle görüşene hangi ödül verilir?"
+ },
+ "tanitim-n256b": {
+  "ekran": "Siz kaç ülkeyle görüştünüz?",
+  "okunan": "Siz kaç ülkeyle görüştünüz?"
+ },
+ "tanitim-n257a": {
+  "ekran": "Konuşurken en yüksek güce ne denir?",
+  "okunan": "Konuşurken en yüksek güce ne denir?"
+ },
+ "tanitim-n257b": {
+  "ekran": "Sizin cihazınız kaç watt?",
+  "okunan": "Sizin cihazınız kaç vat?"
+ },
+ "tanitim-n258a": {
+  "ekran": "Telsiz neden 50 ohm ister?",
+  "okunan": "Telsiz neden elli om ister?"
+ },
+ "tanitim-n258b": {
+  "ekran": "Siz anteninizin ohmunu ölçtünüz mü?",
+  "okunan": "Siz anteninizin omunu ölçtünüz mü?"
+ },
+ "tanitim-n259a": {
+  "ekran": "Anten gücü çoğaltır mı?",
+  "okunan": "Anten gücü çoğaltır mı?"
+ },
+ "tanitim-n259b": {
+  "ekran": "Sizin anteninizin kazancı kaç?",
+  "okunan": "Sizin anteninizin kazancı kaç?"
+ },
+ "tanitim-n260a": {
+  "ekran": "Antenin dibindeki kutu ne işe yarar?",
+  "okunan": "Antenin dibindeki kutu ne işe yarar?"
+ },
+ "tanitim-n260b": {
+  "ekran": "Sizin anteninizde balun var mı?",
+  "okunan": "Sizin anteninizde balun var mı?"
  }
 }
