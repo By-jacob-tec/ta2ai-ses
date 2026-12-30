@@ -6047,6 +6047,519 @@
   "duyulan": "Ben Tango Alfa 2 Alfa India, frekansta görüşmek üzere 73.",
   "deneme": 1
  },
+ "tanitim-n100a": {
+  "iz": "33ff5bae",
+  "puan": 0.962,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Hangi banda sihirli band denir?",
+  "deneme": 1
+ },
+ "tanitim-n100b": {
+  "iz": "abb6272d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz 6 metrede nereyi duydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n101a": {
+  "iz": "873dca77",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "20 metre gündür neden uzağa gider?",
+  "deneme": 1
+ },
+ "tanitim-n101b": {
+  "iz": "198803d5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz gündüz hangi bandı dinliyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n102a": {
+  "iz": "c5ad9127",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "20 metre gece neden susar?",
+  "deneme": 1
+ },
+ "tanitim-n102b": {
+  "iz": "ce14aa93",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizde 20 metre saat kaçta kapanıyor?",
+  "deneme": 1
+ },
+ "tanitim-n103a": {
+  "iz": "f8fa340f",
+  "puan": 0.971,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "80 metre gündüz neden yakında kalış?",
+  "deneme": 1
+ },
+ "tanitim-n103b": {
+  "iz": "bc982a36",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.6,
+  "duyulan": "Siz 80 metreyi gündüz dinlediniz mi?",
+  "deneme": 2
+ },
+ "tanitim-n104a": {
+  "iz": "99070dd7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "80 metre gece neden uzağa gider?",
+  "deneme": 1
+ },
+ "tanitim-n104b": {
+  "iz": "83ffd724",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz gece 80 metrede nereyi duydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n105a": {
+  "iz": "23abd7c2",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "6 metre yazın neden birden açılır?",
+  "deneme": 1
+ },
+ "tanitim-n105b": {
+  "iz": "2562ffe3",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.9,
+  "duyulan": "Siz o açılışı yakaladınız mı?",
+  "deneme": 1
+ },
+ "tanitim-n106a": {
+  "iz": "a838ec68",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "6 metre bir anda neden susar?",
+  "deneme": 1
+ },
+ "tanitim-n106b": {
+  "iz": "c4055beb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Sizin yakaladığınız açılış kaç dakika sürdü?",
+  "deneme": 1
+ },
+ "tanitim-n107a": {
+  "iz": "36759e2e",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.5,
+  "duyulan": "Bir bandın içinde kim nerede konuşur?",
+  "deneme": 1
+ },
+ "tanitim-n107b": {
+  "iz": "e2d978d5",
+  "puan": 0.945,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz ben planına bakıyor musunuz?",
+  "deneme": 3
+ },
+ "tanitim-n108a": {
+  "iz": "954716de",
+  "puan": 0.984,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.8,
+  "duyulan": "Bandın başı neden Morse için ayrılır?",
+  "deneme": 1
+ },
+ "tanitim-n108b": {
+  "iz": "67873ed6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Siz bandın başını hiç dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n109a": {
+  "iz": "fcaf216f",
+  "puan": 0.949,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "FT8 bandı neresinde duyulur?",
+  "deneme": 3
+ },
+ "tanitim-n109b": {
+  "iz": "0b1d81f0",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz hangi dijital modu kullanıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n110a": {
+  "iz": "83e6730c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Bandın en geniş yeri kime ayrılır?",
+  "deneme": 1
+ },
+ "tanitim-n110b": {
+  "iz": "92bf71a6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz en çok hangi frekansta konuşuyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n111a": {
+  "iz": "a068f673",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Bandın hangi yerinde yayın yapılmaz?",
+  "deneme": 1
+ },
+ "tanitim-n111b": {
+  "iz": "45a28af2",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Siz hiç bir kın dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n111c": {
+  "iz": "e9e1c4a6",
+  "puan": 0.978,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "Orası bir kın yeridir. Orada yalnızca dinlenir. Bir kın durmadan sinyal yollar. Onu duyuyorsanız o band açıktır.",
+  "deneme": 1
+ },
+ "tanitim-n112a": {
+  "iz": "3ab68826",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.7,
+  "duyulan": "Amatörlerin ilk bantları ne zaman verildi?",
+  "deneme": 3
+ },
+ "tanitim-n112b": {
+  "iz": "e44a2d96",
+  "puan": 0.971,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Sizin ilk konuştuğunuz band hangisiydi?",
+  "deneme": 1
+ },
+ "tanitim-n113a": {
+  "iz": "c449dc93",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "15 metre bandı ne zaman eklendi?",
+  "deneme": 1
+ },
+ "tanitim-n113b": {
+  "iz": "8be0ada4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz 15 metrede konuştunuz mu?",
+  "deneme": 1
+ },
+ "tanitim-n114a": {
+  "iz": "170d48ce",
+  "puan": 0.966,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Hangi bantlarda Contest yapılmaz?",
+  "deneme": 1
+ },
+ "tanitim-n114b": {
+  "iz": "3145a181",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Siz bu 3 banttan hangisini kullanıyorsunuz?",
+  "deneme": 2
+ },
+ "tanitim-n115a": {
+  "iz": "a118937c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Kısa dalganın en genç bandı hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n115b": {
+  "iz": "f34129ff",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz 60 metreyi hiç dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n116a": {
+  "iz": "17bffcc7",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Bantları dünyada kim paylaştırır?",
+  "deneme": 1
+ },
+ "tanitim-n116b": {
+  "iz": "79ae8825",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Siz bu kuruluşu daha önce duymuş muydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n117a": {
+  "iz": "98ad860f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 1.8,
+  "duyulan": "Band planını kim yapar?",
+  "deneme": 2
+ },
+ "tanitim-n117b": {
+  "iz": "fad111e1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Siz planın dışında konuşan duyunca ne yapıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n118a": {
+  "iz": "de8ddf39",
+  "puan": 0.965,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Türkiye'de kaç wattla konuşacağınızı kim belirler?",
+  "deneme": 1
+ },
+ "tanitim-n118b": {
+  "iz": "4650803d",
+  "puan": 0.97,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz en çok kaç batla yayın yapıyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n119a": {
+  "iz": "648da739",
+  "puan": 0.95,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 3.0,
+  "duyulan": "100W'lık bir telsize hangi güç kaynağı gerekir?",
+  "deneme": 3
+ },
+ "tanitim-n119b": {
+  "iz": "2c916e8f",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin güç kaynağınız kaç amper?",
+  "deneme": 1
+ },
+ "tanitim-n120a": {
+  "iz": "0b1ee6fb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 2.2,
+  "duyulan": "Masada telsizin yeri neresi?",
+  "deneme": 3
+ },
+ "tanitim-n120b": {
+  "iz": "dbabe3cc",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 2.8,
+  "duyulan": "Sizin masanızda telsiz nerede duruyor?",
+  "deneme": 2
+ },
+ "tanitim-n121a": {
+  "iz": "39bc4521",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.4,
+  "duyulan": "Anteninizin iyi olduğunu ilk nereden görürsünüz?",
+  "deneme": 1
+ },
+ "tanitim-n121b": {
+  "iz": "b7a4e4c1",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.1,
+  "duyulan": "Sizin antende severek aç,",
+  "deneme": 1
+ },
+ "tanitim-n122a": {
+  "iz": "3a837bde",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Cihazla anten arasına hangi kablo takılır?",
+  "deneme": 1
+ },
+ "tanitim-n122b": {
+  "iz": "be4e02e4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.3,
+  "duyulan": "Sizin anten kablonuz kaç metre?",
+  "deneme": 1
+ },
+ "tanitim-n123a": {
+  "iz": "072ac7e5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 1.7,
+  "duyulan": "Anten nereye asılır?",
+  "deneme": 1
+ },
+ "tanitim-n123b": {
+  "iz": "b05b9fa5",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.9,
+  "duyulan": "Sizin anteniniz yerden kaç metre yukarıda?",
+  "deneme": 1
+ },
+ "tanitim-n124a": {
+  "iz": "5c9a918c",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Fırtına yaklaşırken cihazınızı nasıl korursunuz?",
+  "deneme": 1
+ },
+ "tanitim-n124b": {
+  "iz": "6fbec4a4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.5,
+  "duyulan": "Siz fırtınada kabloyu söküyor musunuz?",
+  "deneme": 1
+ },
+ "tanitim-n125a": {
+  "iz": "11be22c3",
+  "puan": 0.964,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.2,
+  "duyulan": "Anten telinin boyunu ne bilirler?",
+  "deneme": 1
+ },
+ "tanitim-n125b": {
+  "iz": "d81f1d4a",
+  "puan": 0.969,
+  "son": 0.857,
+  "tohum": 42,
+  "sure": 2.5,
+  "duyulan": "Sizin bahçenize kaç metrelik telsar?",
+  "deneme": 3
+ },
+ "tanitim-n125c": {
+  "iz": "732228fb",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "80 metre bandında yaklaşık 39 metre tel gerekir. 2 metre bandında 1 metre yeter.",
+  "deneme": 1
+ },
+ "tanitim-n126a": {
+  "iz": "7c3dba57",
+  "puan": 0.968,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Dipor antenin boyu nasıl hesaplanır?",
+  "deneme": 1
+ },
+ "tanitim-n126b": {
+  "iz": "9e2f9681",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.0,
+  "duyulan": "Sizin frekansınız kaç, teliniz kaç metre?",
+  "deneme": 1
+ },
+ "tanitim-n126c": {
+  "iz": "68c152a9",
+  "puan": 0.855,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.6,
+  "duyulan": "Örnek 7,1 MHz, 143 bölü 7,1, yaklaşık 20 metre.",
+  "deneme": 3
+ },
  "tanitim-n37a": {
   "iz": "3084dab8",
   "puan": 1.0,
@@ -7341,6 +7854,60 @@
   "tohum": 7,
   "sure": 2.4,
   "duyulan": "Siz geceleri hangi bantta oluyorsunuz?",
+  "deneme": 1
+ },
+ "tanitim-n97a": {
+  "iz": "483a6513",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.7,
+  "duyulan": "Uzun kış gecelerinde uzak ülkeler hangi bantta duyulur?",
+  "deneme": 1
+ },
+ "tanitim-n97b": {
+  "iz": "25ba48be",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz 160 metreyi hiç dinlediniz mi?",
+  "deneme": 1
+ },
+ "tanitim-n98a": {
+  "iz": "402e2eb5",
+  "puan": 0.968,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 2.4,
+  "duyulan": "Güneşle açılıp kapanan band hangisi?",
+  "deneme": 1
+ },
+ "tanitim-n98b": {
+  "iz": "5d0aeda8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.7,
+  "duyulan": "Siz 15 metrede en uzak nereyi duydunuz?",
+  "deneme": 1
+ },
+ "tanitim-n99a": {
+  "iz": "8f7dda7d",
+  "puan": 0.988,
+  "son": 0.929,
+  "tohum": 7,
+  "sure": 3.2,
+  "duyulan": "Küçük antenle bütün dünyaya hangi banta ulaşılır?",
+  "deneme": 1
+ },
+ "tanitim-n99b": {
+  "iz": "f8f8a840",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 2.6,
+  "duyulan": "Siz 10 metrenin açıldığına denk geldiniz mi?",
   "deneme": 1
  },
  "tanitim-swa": {
