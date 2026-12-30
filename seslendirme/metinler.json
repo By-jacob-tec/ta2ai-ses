@@ -3986,5 +3986,73 @@
  "rf-5": {
   "ekran": "El telsizinin antenini başınızdan uzak tutun. Kısa konuşun, yetiyorsa düşük güç seçin.",
   "okunan": "El telsizinin antenini başınızdan uzak tutun. Kısa konuşun, yetiyorsa düşük güç seçin."
+ },
+ "polar-01": {
+  "ekran": "Anten dikse dalga da dik gider. Buna dik polarizasyon denir. FM’de ve rölelerde dik anten kullanılır.",
+  "okunan": "Anten dikse dalga da dik gider. Buna dik polarizasyon denir. Ef emde ve rölelerde dik anten kullanılır."
+ },
+ "polar-02": {
+  "ekran": "Anten yataysa dalga da yatay gider. VHF’te uzak SSB ve FT8 görüşmeleri yatay antenle yapılır.",
+  "okunan": "Anten yataysa dalga da yatay gider. Vehafede uzak es es bi ve ef ti sekiz görüşmeleri yatay antenle yapılır."
+ },
+ "polar-03": {
+  "ekran": "Biri dik, öteki yataysa sinyal çok zayıflar. El telsiziyle konuşurken anteni dik tutun.",
+  "okunan": "Biri dik, öteki yataysa sinyal çok zayıflar. El telsiziyle konuşurken anteni dik tutun."
+ },
+ "polar-04": {
+  "ekran": "HF’te sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez.",
+  "okunan": "Ha fede sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez."
+ },
+ "polar-05": {
+  "ekran": "Anten gücü çoğaltmaz, bir yöne toplar. Buna kazanç denir, el fenerinin aynası gibidir.",
+  "okunan": "Anten gücü çoğaltmaz, bir yöne toplar. Buna kazanç denir, el fenerinin aynası gibidir."
+ },
+ "polar-06": {
+  "ekran": "Kazanç dBi ile yazılır. Dipolün kazancı 2,15 dBi’dir. dBd ise dipole göre ölçüdür, 2,15 daha küçük çıkar.",
+  "okunan": "Kazanç, de be i ile yazılır. Dipolün kazancı iki virgül on beş de be idir. De be de ise dipole göre ölçüdür, iki virgül on beş daha küçük çıkar."
+ },
+ "mikses-01": {
+  "ekran": "Mikrofonu ağzınızdan birkaç santimetre uzakta tutun. Her zamanki sesinizle konuşun, bağırmak sesi bozar.",
+  "okunan": "Mikrofonu ağzınızdan birkaç santimetre uzakta tutun. Her zamanki sesinizle konuşun, bağırmak sesi bozar."
+ },
+ "mikses-02": {
+  "ekran": "Konuşurken ALC göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın.",
+  "okunan": "Konuşurken a el si göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın."
+ },
+ "mikses-03": {
+  "ekran": "Kompresör, sesin zayıf yerlerini yükseltir. Uzaktaki sizi daha kolay anlar. Çok açılırsa odanın sesi de yükselir.",
+  "okunan": "Kompresör, sesin zayıf yerlerini yükseltir. Uzaktaki sizi daha kolay anlar. Çok açılırsa odanın sesi de yükselir."
+ },
+ "mikses-04": {
+  "ekran": "VOX açıkken konuşunca telsiz kendiliğinden yayına geçer. Mandala basmazsınız, ama evdeki ses de yayına çıkar.",
+  "okunan": "Voks açıkken konuşunca cihaz kendiliğinden yayına geçer. Mandala basmazsınız, ama evdeki ses de yayına çıkar."
+ },
+ "mikses-05": {
+  "ekran": "Yayındaki sesinizi siz duyamazsınız. Bir istasyona sorun: Ses ayarım nasıl?",
+  "okunan": "Yayındaki sesinizi siz duyamazsınız. Bir istasyona sorun: Ses ayarım nasıl?"
+ },
+ "mikses-06": {
+  "ekran": "CQ, CQ. Burası TA2AI, dinliyorum.",
+  "okunan": "Si kyu, si kyu. Burası Tango Alfa İki Alfa İndia, dinliyorum."
+ },
+ "loc-01": {
+  "ekran": "Locator, yerinizi birkaç harf ve rakamla anlatır. Bunun için bütün dünya karelere bölünmüştür.",
+  "okunan": "Lokeytır, yerinizi birkaç harf ve rakamla anlatır. Bunun için bütün dünya karelere bölünmüştür."
+ },
+ "loc-02": {
+  "ekran": "İlk iki harf büyük kareyi gösterir. Türkiye KN, KM, LN ve LM karelerindedir.",
+  "okunan": "İlk iki harf büyük kareyi gösterir. Türkiye, ka en, ka em, el en ve el em karelerindedir."
+ },
+ "loc-03": {
+  "ekran": "Sonraki iki rakam büyük kareyi yüze böler. Ankara’nın merkezi KM69’dadır.",
+  "okunan": "Sonraki iki rakam büyük kareyi yüze böler. Ankara’nın merkezi, ka em altmış dokuzdadır."
+ },
+ "loc-04": {
+  "ekran": "Sona iki harf daha eklenirse yeriniz birkaç kilometreye kadar daralır.",
+  "okunan": "Sona iki harf daha eklenirse yeriniz birkaç kilometreye kadar daralır."
+ },
+ "loc-05": {
+  "ekran": "FT8’de ve VHF contestlerinde locator verilir. İki kareden aradaki uzaklık hesaplanır.",
+  "okunan": "Ef ti sekizde ve vehafe kontestlerinde lokeytır verilir. İki kareden aradaki uzaklık hesaplanır."
  }
 }
