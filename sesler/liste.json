@@ -4166,6 +4166,51 @@
   "duyulan": "Multimetrenin problarını fişin orta ucuna ve gövdesine değdirin, bağlantı olmamalı. Sonra iki fişin orta uçlarını ölçün, bağlı olmalı.",
   "deneme": 1
  },
+ "loc-01": {
+  "iz": "0687fdce",
+  "puan": 0.956,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.2,
+  "duyulan": "Locator yerinizi birkaç harf ve rakamla anlatır. Bunun için bütün dünya karelere bölünmüştür.",
+  "deneme": 3
+ },
+ "loc-02": {
+  "iz": "008afc54",
+  "puan": 0.938,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.7,
+  "duyulan": "İlk iki harf büyük kareyi gösterir. Türkiye K, N, K, M, L, N ve L, M karelerindedir.",
+  "deneme": 3
+ },
+ "loc-03": {
+  "iz": "a0d3ebd3",
+  "puan": 0.986,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.1,
+  "duyulan": "Sonraki iki rakam büyük kareyi yüze böler. Ankara'nın merkezi KM69'dadır.",
+  "deneme": 1
+ },
+ "loc-04": {
+  "iz": "765a117a",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 3.9,
+  "duyulan": "Sona iki harf daha eklenirse yeriniz birkaç kilometreye kadar daralır.",
+  "deneme": 1
+ },
+ "loc-05": {
+  "iz": "2533cf87",
+  "puan": 0.911,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.3,
+  "duyulan": "FT8'de ve VHF Contestlerinde Locator verilir. 2 kareden aradaki uzaklık hesaplanır.",
+  "deneme": 3
+ },
  "log-1": {
   "iz": "3b56489b",
   "puan": 1.0,
@@ -4246,6 +4291,60 @@
   "sure": 5.4,
   "duyulan": "Contest için ayrı program kullanılır. Bitince kayıtları adif ile asıl defterinize alırsınız.",
   "deneme": 1
+ },
+ "mikses-01": {
+  "iz": "d6464ef4",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.0,
+  "duyulan": "Mikrofonu ağzınızdan birkaç santimetre uzakta tutun. Her zamanki sesinizle konuşun bağırmak sesi bozar.",
+  "deneme": 1
+ },
+ "mikses-02": {
+  "iz": "e6613e54",
+  "puan": 0.974,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Konuşurken ASC göstergesine bakın. Çizgi işaretli yeri aşıyorsa mikrofon kazancını kısın.",
+  "deneme": 1
+ },
+ "mikses-03": {
+  "iz": "93cdfde9",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 7.0,
+  "duyulan": "Kompresör, sesin zayıf yerlerini yükseltir. Uzaktaki sizi daha kolay anlar, çok açılırsa odanın sesi de yükselir.",
+  "deneme": 1
+ },
+ "mikses-04": {
+  "iz": "66442636",
+  "puan": 0.973,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 6.7,
+  "duyulan": "Box açıkken konuşunca cihaz kendiliğinden yayına geçer. Mandala basmazsınız ama evdeki ses de yayına çıkar.",
+  "deneme": 1
+ },
+ "mikses-05": {
+  "iz": "3ba68f8d",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Yayındaki sesinizi siz duyamazsınız. Bir istasyona sorun, ses ayarım nasıl?",
+  "deneme": 1
+ },
+ "mikses-06": {
+  "iz": "4cea5f98",
+  "puan": 0.989,
+  "son": 0.929,
+  "tohum": 21,
+  "sure": 4.1,
+  "duyulan": "Sikyu, sikyu. Burası tango alfa iki alfa indiya dinliyorum.",
+  "deneme": 2
  },
  "modlar-01": {
   "iz": "fed7dbf0",
@@ -4920,6 +5019,60 @@
   "tohum": 7,
   "sure": 5.5,
   "duyulan": "UTC günü Türkiye'de gece saat 3'te değişir. 10 görüşme aynı UTC gününde olmalı.",
+  "deneme": 3
+ },
+ "polar-01": {
+  "iz": "3085bb31",
+  "puan": 0.976,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Anten dikse dalga da dik gider. Buna dik polarizasyon denir. FM'de ve rolelerde dik anten kullanılır.",
+  "deneme": 1
+ },
+ "polar-02": {
+  "iz": "885f3355",
+  "puan": 0.943,
+  "son": 1.0,
+  "tohum": 42,
+  "sure": 6.4,
+  "duyulan": "Anten yataysa dalga da yatağa gider ve hafifede uzak SSB ve FT8 görüşmeleri yatay antenle yapılır.",
+  "deneme": 3
+ },
+ "polar-03": {
+  "iz": "aa9bf00b",
+  "puan": 0.979,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.2,
+  "duyulan": "Biri dik, öteki yataysa sinyağı çok zayıflar. El telsiziyle konuşurken anteni dik tutun.",
+  "deneme": 2
+ },
+ "polar-04": {
+  "iz": "a54da2d6",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.8,
+  "duyulan": "Hafe'de sinyal gökten dönerken yönü karışır. Bu yüzden dik ya da yatay olması pek fark etmez.",
+  "deneme": 1
+ },
+ "polar-05": {
+  "iz": "a0bdab44",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.6,
+  "duyulan": "Anten gücü çoğaltmaz, bir yöne toplar. Buna kazanç denir, el fenerinin aynası gibidir.",
+  "deneme": 1
+ },
+ "polar-06": {
+  "iz": "bf71eeb3",
+  "puan": 0.938,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 9.2,
+  "duyulan": "Kazanç debe i ile yazılır. Dipolün kazancı 2,15 debeyidir. Debede ise dipole göre ölçüdür. 2,15 daha küçük çıkar.",
   "deneme": 3
  },
  "programla-1": {
