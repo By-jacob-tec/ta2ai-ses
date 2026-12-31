@@ -5298,5 +5298,65 @@
  "acil-m3": {
   "ekran": "Tatbikat. Burası TA2AI. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat 21.10.",
   "okunan": "Tatbikat. Burası Tango Alfa İki Alfa İndia. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat yirmi bir on."
+ },
+ "uy-gorusme-01": {
+  "ekran": "CQ CQ, burası Tango Alfa İki Alfa Bravo Charlie. CQ, “duyan var mı” demektir. Çağrı işareti karışmasın diye harf harf söylenir.",
+  "okunan": "Si kyu, si kyu. Burası Tango Alfa İki Alfa Bravo Çarli. Si kyu, duyan var mı demektir. Çağrı işareti karışmasın diye harf harf söylenir."
+ },
+ "uy-gorusme-02": {
+  "ekran": "TA2ABC, burası TA2SA. Duyan istasyon önce sizi, sonra kendini söyler. TA Türkiye demektir, 2 bölgeyi gösterir.",
+  "okunan": "Tango Alfa İki Alfa Bravo Çarli, burası Tango Alfa İki Siyera Alfa. Duyan istasyon önce sizi, sonra kendini söyler. Tango Alfa, Türkiye demektir. İki, bölgeyi gösterir."
+ },
+ "uy-contest-wpx-01": {
+  "ekran": "CQ WPX’te amaç, en çok farklı ön eki toplamaktır. Ön ek, çağrı işaretinin son rakamına kadar olan kısmıdır: TA2ABC’nin ön eki TA2. Rapordan sonra sıra numarası verilir: 59 001. Bir istasyon seçin.",
+  "okunan": "Si kyu, dabılyu pi eks'te amaç, en çok farklı ön eki toplamaktır. Ön ek, çağrı işaretinin son rakamına kadar olan kısmıdır: Tango Alfa İki Alfa Bravo Çarli'nin ön eki, Tango Alfa iki. Rapordan sonra sıra numarası verilir: beş dokuz, sıfır sıfır bir. Bir istasyon seçin."
+ },
+ "uy-rgir-5": {
+  "ekran": "Mandala basın ve söyleyin: Burası TA2ABC, dinliyorum. Sizi duyan cevap verir.",
+  "okunan": "Mandala basın ve söyleyin: Burası Tango Alfa İki Alfa Bravo Çarli, dinliyorum. Sizi duyan cevap verir."
+ },
+ "uy-blg-s": {
+  "ekran": "Başka bir bölgeye gidince işaretinizin sonuna o bölgenin rakamı eklenir: TA2ABC/3.",
+  "okunan": "Başka bir bölgeye gidince, işaretinizin sonuna, o bölgenin rakamı eklenir. Tango Alfa İki Alfa Bravo Çarli, kesme üç."
+ },
+ "uy-ek-dl": {
+  "ekran": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da DL/TA2ABC.",
+  "okunan": "Başka ülkede ek başa gelir: o ülkenin ön eki. Almanya’da Delta Lima kesme Tango Alfa İki Alfa Bravo Çarli."
+ },
+ "uy-pd-0": {
+  "ekran": "CQ POTA, CQ POTA. Park TR-0198, burası TA2ABC.",
+  "okunan": "Si kyu pota, si kyu pota. Park, Tango Romeo sıfır bir dokuz sekiz. Burası, Tango Alfa İki Alfa Bravo Çarli."
+ },
+ "uy-pd-4": {
+  "ekran": "73. CQ POTA, burası TA2ABC.",
+  "okunan": "Yetmiş üç. Si kyu pota, burası Tango Alfa İki Alfa Bravo Çarli."
+ },
+ "uy-morskisa-1": {
+  "ekran": "TA2ABC çağırıyor. CQ herkese çağrı, DE burası, K buyurun demektir.",
+  "okunan": "Tango Alfa İki Alfa Bravo Çarli çağırıyor. Si kyu, herkese çağrı. Dee, burası. Ke, buyurun demektir."
+ },
+ "uy-mikses-06": {
+  "ekran": "CQ, CQ. Burası TA2ABC, dinliyorum.",
+  "okunan": "Si kyu, si kyu. Burası Tango Alfa İki Alfa Bravo Çarli, dinliyorum."
+ },
+ "uy-acil-m1": {
+  "ekran": "Tatbikat. Burası TA2ABC. Köy okulunun önünde iki yaralı var. Ambulans gerekiyor. Saat 14.20.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa Bravo Çarli. Köy okulunun önünde iki yaralı var. Ambulans gerekiyor. Saat on dört yirmi."
+ },
+ "uy-acil-m2": {
+  "ekran": "Tatbikat. Burası TA2ABC. Derenin yanındaki evde beş kişi mahsur kaldı. Bot gerekiyor. Saat 09.45.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa Bravo Çarli. Derenin yanındaki evde beş kişi mahsur kaldı. Bot gerekiyor. Saat dokuz kırk beş."
+ },
+ "uy-acil-m3": {
+  "ekran": "Tatbikat. Burası TA2ABC. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat 21.10.",
+  "okunan": "Tatbikat. Burası Tango Alfa İki Alfa Bravo Çarli. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat yirmi bir on."
+ },
+ "uy-cagri1": {
+  "ekran": "CQ CQ, burası Tango Alfa İki Alfa Bravo Charlie",
+  "okunan": "Si kyu, si kyu. Burası Tango Alfa İki Alfa Bravo Çarli."
+ },
+ "uy-cagri2": {
+  "ekran": "Tango Alfa İki Alfa Bravo Charlie, burası Tango Alfa İki Sierra Alfa",
+  "okunan": "Tango Alfa İki Alfa Bravo Çarli, burası Tango Alfa İki Siyera Alfa."
  }
 }
