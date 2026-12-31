@@ -5298,5 +5298,25 @@
  "acil-m3": {
   "ekran": "Tatbikat. Burası TA2AI. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat 21.10.",
   "okunan": "Tatbikat. Burası Tango Alfa İki Alfa İndia. Spor salonunda kırk kişi var, yaralı yok. Battaniye gerekiyor. Saat yirmi bir on."
+ },
+ "websdr-1": {
+  "ekran": "WebSDR, internetten dinlenen bir telsiz alıcısıdır. Sizde anten de telsiz de olması gerekmez.",
+  "okunan": "Veb es di ar, internetten dinlenen bir telsiz alıcısıdır. Sizde anten de telsiz de olması gerekmez."
+ },
+ "websdr-2": {
+  "ekran": "Anten ve alıcı, uzakta gönüllü bir telsizcinin yerinde durur. Bilgisayar, duyulanı internete verir.",
+  "okunan": "Anten ve alıcı, uzakta gönüllü bir telsizcinin yerinde durur. Bilgisayar, duyulanı internete verir."
+ },
+ "websdr-3": {
+  "ekran": "Aynı alıcıyı çok kişi birden kullanır. Herkes kendi frekansını seçer, kimse kimseyi bozmaz.",
+  "okunan": "Aynı alıcıyı çok kişi birden kullanır. Herkes kendi frekansını seçer, kimse kimseyi bozmaz."
+ },
+ "websdr-4": {
+  "ekran": "Akan renkli resme şelale denir. Parlak iz bir sinyaldir. Üstüne dokunun, sesi gelsin.",
+  "okunan": "Akan renkli resme şelale denir. Parlak iz bir sinyaldir. Üstüne dokunun, sesi gelsin."
+ },
+ "websdr-5": {
+  "ekran": "Orada yalnızca dinlenir. Belgeniz ve telsiziniz varsa çağrı yapın, kendi sesinizi uzaktan duyun.",
+  "okunan": "Orada yalnızca dinlenir. Belgeniz ve telsiziniz varsa çağrı yapın, kendi sesinizi uzaktan duyun."
  }
 }
