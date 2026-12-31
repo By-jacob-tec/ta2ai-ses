@@ -11897,6 +11897,51 @@
   "duyulan": "Güç düğmesi. Yakın role için düşük güç yeter, pil de uzun gider.",
   "deneme": 1
  },
+ "websdr-1": {
+  "iz": "4c0c9a3d",
+  "puan": 0.969,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 6.2,
+  "duyulan": "WebSDR, internetten dinlenen bir telsiz alıcısıdır. Sizde antende telsizde olması gerekmez.",
+  "deneme": 2
+ },
+ "websdr-2": {
+  "iz": "5933649c",
+  "puan": 0.982,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 5.3,
+  "duyulan": "Anten ve alıcı uzakta gönüllü bir testicinin yerinde durur. Bilgisayar duyulanı internete verir.",
+  "deneme": 1
+ },
+ "websdr-3": {
+  "iz": "4401c47c",
+  "puan": 0.98,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.8,
+  "duyulan": "Aynı alıcıyı çok kişi birden kullanmış. Herkes kendi frekansını seçer, kimse kimseyi bozmaz.",
+  "deneme": 1
+ },
+ "websdr-4": {
+  "iz": "2658c80c",
+  "puan": 0.971,
+  "son": 1.0,
+  "tohum": 7,
+  "sure": 4.6,
+  "duyulan": "Akan renkli resme şeylerle denir. Parlak iz bir sinyaldir. Üstüne dokunun, sesi gelsin.",
+  "deneme": 1
+ },
+ "websdr-5": {
+  "iz": "471f40e8",
+  "puan": 1.0,
+  "son": 1.0,
+  "tohum": 21,
+  "sure": 5.9,
+  "duyulan": "Orada yalnızca dinlenir. Belgeniz ve telsiziniz varsa çağrı yapın, kendi sesinizi uzaktan duyun.",
+  "deneme": 2
+ },
  "yansima-ay": {
   "iz": "84f14c12",
   "puan": 0.962,
